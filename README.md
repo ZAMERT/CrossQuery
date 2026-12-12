@@ -77,10 +77,10 @@ python -m si650_retrieval index --corpus data/cqadupstack/corpus.jsonl \
 
 默认模型 `BAAI/bge-m3`，doc max length=2048、query=256、batch=8；可用 `--device cpu`。模型接口使用 Sentence Transformers，显式关闭 query prompt，使用归一化向量及 FAISS `IndexFlatIP`。构建时记录实际模型 commit，查询时复用该 revision；也可显式传 `--revision <commit>`。[模型说明](https://huggingface.co/BAAI/bge-m3)、[编码接口](https://www.sbert.net/docs/package_reference/sentence_transformer/model.html)
 
-`data/query_variants.jsonl` 由下一节的翻译脚本生成，每个待运行查询一行，例如：
+原 dev 配置读取 `data/query_variants.jsonl`（v2）。新版脚本默认把 dev 译文写到 `data/query_variants_v3.jsonl`，每条查询一行，例如：
 
 ```json
-{"query_id":"unix:111650","zh_full":"如何为 wireshark 设置正确的权限？","zh_mixed":"如何为 wireshark 设置正确的 permissions？","mt_plain_full":"How to set up wireshark with correct permissions?","mt_plain_mixed":"How to set up the correct permissions for wireshark?"}
+{"query_id":"unix:111650","zh_full":"如何为 wireshark 设置正确的权限？","zh_mixed":"如何为 wireshark 设置正确的 permissions？","zh_natural":"wireshark 的权限要怎么设？","mt_plain_full":"How do I set the correct permissions for wireshark?","mt_plain_mixed":"How do I set the correct permissions for wireshark?","mt_plain_natural":"How do I set permissions for wireshark?"}
 ```
 
 这里仅展示字段格式。缺失或空变体会报错，不会静默回退为英文原标题。变体文件不能修改 `en_orig`、`forum`、`split` 等原始元数据。
@@ -93,13 +93,26 @@ python scripts/translate_queries.py --split dev \
   --back-model gemma3:12b --back-base-url http://localhost:11434/v1 --workers 4
 ```
 
-- **EN→ZH（模型 A）**：`en_orig` → `zh_full`（技术术语译成中文）和 `zh_mixed`（技术术语保留英文）。两版都要求原样保留命令、路径、标识符、报错信息、引号内文字、版本号和软件名。
-- **ZH→EN（模型 B）**：`zh_full` → `mt_plain_full`，`zh_mixed` → `mt_plain_mixed`。这一步看不到英文原题。按 proposal §5.3，两步必须用不同模型，以减轻回译偏差；脚本会拒绝两步使用同一模型。
-- 支持任何 OpenAI 兼容接口（`--*-base-url`，key 从 `FWD_API_KEY` / `BACK_API_KEY` 读取），`--rpm` 可限速，`--limit N` 可先试几条。
-- 每条结果写入 `data/translation_cache/` 后才继续，中断后重跑同一命令只会补缺失的条目。**改 prompt 或换模型时要先删掉缓存，并修改脚本中的 `PROMPT_VERSION`。**
-- 同时输出 QA 报告 `data/query_variants_report.jsonl`：标记原文中的字面字符串在译文里可能被改动的条目（`missing_literals`），并统计 `zh_mixed` 与 `zh_full` 完全相同的条数。模型输出的 JSON 引号未转义时会自动修复，修复过的条目在缓存中带 `json_repaired: true`。
+- **EN→ZH（模型 A）**生成三种译文。`zh_full` 优先使用中文技术术语，`zh_mixed` 只把 `zh_full` 中适合混用的术语换成英文，`zh_natural` 独立模拟用户会输入的中文搜索词。前两版保留需要精确匹配的技术标识符和报错。
+- **ZH→EN（模型 B）**将三种译文分别回译到 `mt_plain_full`、`mt_plain_mixed`、`mt_plain_natural`。模型 B 只看对应的中文输入。按 proposal §5.3，两步使用不同模型，以减轻回译偏差。
+- 本地 Ollama 和 OpenAI 兼容的云服务都使用 `--fwd-base-url`、`--back-base-url` 和各自的模型名。API key 从 `FWD_API_KEY`、`BACK_API_KEY` 读取。两步用同一个云服务时可以共用 key，但仍要选两个不同的模型。`--rpm` 可限速，`--limit N` 可先试几条。
+- v3 缓存写到 `data/translation_cache_v3/`。重跑时复用请求内容、模型、接口地址和 temperature 都相同的条目，选定的查询全部完成后才写输出文件。默认输出文件按版本区分，`test`、`all` 和 `--limit N` 也有各自的文件名，试跑可以共用缓存。
+- v3 的 dev QA 报告是 `data/query_variants_v3_report.jsonl`。报告包含三版译文和回译，`missing_literals` 提醒人工检查 `zh_full` 和 `zh_mixed` 中可能改动的字符串。`zh_natural` 可以转述报错，因此不纳入这项原样匹配检查。脚本会尝试修复 JSON 字符串里未转义的引号，修复过的条目在缓存中带 `json_repaired: true`。
 
-**当前使用的翻译设置**：Ollama 0.40.15 在 Great Lakes GPU 节点上本地运行，EN→ZH 用 `qwen2.5:14b`，ZH→EN 用 `gemma3:12b`，temperature 0，prompt `v2`。dev 与 test 必须用同一组模型和 prompt。Ollama 的安装方式（无需 sudo）：
+只用学校 Portkey API 试跑 FWD 时，可以在 Bash 中安全地输入 key，然后用 `--stage fwd`。`--fwd-provider portkey` 默认读取 `PORTKEY_API_KEY`，发送至 `https://api.portkey.ai/v1` 的 Responses API。模型参数使用学校网关给出的模型 ID，采样设置使用网关默认值。
+
+```bash
+read -rsp 'Portkey API Key: ' PORTKEY_API_KEY
+printf '\n'
+export PORTKEY_API_KEY
+
+python scripts/translate_queries.py --stage fwd --split dev --limit 3 \
+  --fwd-provider portkey --fwd-model gpt-5.6-terra --workers 1
+```
+
+试译的三版中文写到 `data/query_variants_v3_fwd_limit3.jsonl`，旁边的 `_report.jsonl` 包含原题。之后可以用 `--stage back --fwd-input data/query_variants_v3_fwd_limit3.jsonl` 读取试译文件，配合 `--back-provider portkey --back-model <不同的模型 ID>` 单独回译。省略 `--stage` 时会连续跑两步。
+
+**原 dev 结果使用的翻译设置**：Ollama 0.40.15 在 Great Lakes GPU 节点上本地运行，EN→ZH 用 `qwen2.5:14b`，ZH→EN 用 `gemma3:12b`，temperature 0，prompt `v2`。正式对比时，dev 与 test 使用同一组模型和 prompt。Ollama 的安装方式（无需 sudo）：
 
 ```bash
 mkdir -p ~/ollama && cd ~/ollama
@@ -142,6 +155,8 @@ Hybrid 用 `mt_plain_full` 检索英文 BM25，用 `zh_full` 做 direct dense，
 | Random | `method: "random"`，改变 `seed`，分别运行 5 次 |
 
 每次修改 `run_id` 和 `output`，保留所需 index 字段。**配置中的相对路径以配置文件所在目录为基准**。中文、译文共用同一英文语料索引，索引与 corpus hash 不匹配时拒绝运行。
+
+跑 v3 时，把新配置的 `variants` 指向 `data/query_variants_v3.jsonl`。比较自然中文直接检索和先翻译再检索时，分别使用 `dense_query: "zh_natural"` 和 `dense_query: "mt_plain_natural"`。
 
 可选重排：在配置加入以下对象，并将 revision 占位符换为真实模型 commit：
 
