@@ -1,0 +1,528 @@
+{"query_id": "android:10118", "zh_full": "除了我之外，还有其他人遇到 Google Talk for Android 总是“与服务器断开连接”的问题吗？", "zh_mixed": "除了我之外，还有其他人遇到 Google Talk for Android 总是“与 server 断开连接”的问题吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:11099", "zh_full": "如何检查我的应用（Android 版 Wireshark）发出的请求？", "zh_mixed": "如何检查我的应用（Android 版 Wireshark）发出的 requests？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:10523", "zh_full": "如何选择性地使联系人群组静音？", "zh_mixed": "如何选择性地使 contact groups 静音？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:10336", "zh_full": "Amazon 应用商店 - 下载的 APK 保存位置", "zh_mixed": "Amazon App Store - 下载的 APK 保存位置", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:11129", "zh_full": "短信内容显示为\"null\"", "zh_mixed": "短信内容显示为\"null\"", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:11333", "zh_full": "在 Android 手机中，下载的 .apk 文件会被放置在哪里？", "zh_mixed": "在 Android 手机中，下载的 .apk 文件会被放置在哪里？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:12129", "zh_full": "有没有浏览器可以查看源代码？", "zh_mixed": "有没有浏览器可以查看 source code？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:11884", "zh_full": "在智能手机（三星 Galaxy S 2）上，Class 10 微型 SDHC 卡是否值得使用？", "zh_mixed": "在智能手机（三星 Galaxy S 2）上，Class 10 MicroSDHC 卡是否值得使用？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:11546", "zh_full": "在 Android chroot Ubuntu 环境下，是否可以让 Ubuntu 识别 USB 设备？", "zh_mixed": "在 Android chroot Ubuntu 环境下，是否可以让 Ubuntu 识别 USB 设备？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:12265", "zh_full": "SNS 应用是什么？", "zh_mixed": "What is SNS App?", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:12347", "zh_full": "什么会导致“Android OS”进程大量消耗电池电量？", "zh_mixed": "什么会导致“Android OS”进程大量消耗 battery？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:12639", "zh_full": "使用语音识别时，我说什么可以换行？", "zh_mixed": "使用语音识别时，我说什么可以换行？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:12650", "zh_full": "什么是 ClockworkMod Recovery 闪存？", "zh_mixed": "什么是 Flash ClockworkMod Recovery？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:12729", "zh_full": "寻找通话记录应用", "zh_mixed": "寻找 Call list 应用", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:13368", "zh_full": "总是显示“本地日历无法与 Google 日历同步。您需要一个 Google 账户。”", "zh_mixed": "总是显示“本地日历无法与 Google 日历同步。您需要一个 Google 账户。”", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:14168", "zh_full": "我可以训练 Google 语音动作以更好地识别我的声音吗？", "zh_mixed": "我可以训练 Google Voice Actions 以更好地识别我的声音吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:14628", "zh_full": "AOSP ROM 和 stock ROM 之间有什么区别？", "zh_mixed": "AOSP ROM 和 stock ROM 之间有什么区别？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:14764", "zh_full": "模拟器重启后 Android 市场不见了", "zh_mixed": "模拟器重启后 Android Market 不见了", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:15404", "zh_full": "是否可以将 USB 麦克风连接到 Android 手机或平板电脑？", "zh_mixed": "是否可以将 USB 麦克风连接到 Android 手机或平板电脑？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:15701", "zh_full": "在 Android 手机中按下“home”键时，正在运行的程序会发生什么？", "zh_mixed": "在 Android 手机中按下“home”键时，正在运行的程序会发生什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:15943", "zh_full": "我可以在 Android 2.1 上将应用程序安装到 SD 卡上吗？", "zh_mixed": "我可以在 Android 2.1 上将应用程序安装到 sd 卡上吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:16186", "zh_full": "Android 上一款好的免费 PDF 阅读器，可以记住上次阅读的页面", "zh_mixed": "Android 上一款好的免费 PDF 阅读器，可以记住上次阅读的 last read page", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:16725", "zh_full": "下载应用时遇到的问题", "zh_mixed": "下载 apps 时遇到的问题", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:16836", "zh_full": "如何从 Android 市场应用中删除我写过的评论？", "zh_mixed": "如何从 Android 市场应用中删除我写过的 review？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:16962", "zh_full": "如何防止长短信自动转换为 MMS？", "zh_mixed": "如何防止长 SMS 自动转换为 MMS？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:17210", "zh_full": "在 Android 应用市场中应用旁边的 Wi-Fi 图标", "zh_mixed": "在 Android 应用市场中应用旁边的 Wi-Fi 图标", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:17642", "zh_full": "如何在 Kindle Fire 上获取 Android 应用商店？", "zh_mixed": "如何在 Kindle Fire 上获取 Android app store？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:18121", "zh_full": "如何开始或加入一个 G+ 视频通话？", "zh_mixed": "如何开始或加入一个 G+ Hangout？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:19184", "zh_full": "是否可以永久禁止应用更新？", "zh_mixed": "是否可以永久禁止 app 更新？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:20198", "zh_full": "如果我获取了 root 权限，是否必须安装自定义 ROM？", "zh_mixed": "如果我获取了 root 权限，是否必须安装 custom ROM？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:20317", "zh_full": "我可以更改 dalvik 缓存位置吗？例如使用符号链接？", "zh_mixed": "我可以更改 dalvik 缓存位置吗？例如使用符号链接？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:20440", "zh_full": "在安装新 ROM 后，应用程序如何恢复/下载所有市场应用？", "zh_mixed": "在安装新 ROM 后，应用程序如何恢复/下载所有 market 应用？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:21280", "zh_full": "Google Play 上的应用礼物", "zh_mixed": "Google Play 上的 app 礼物", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:21296", "zh_full": "如何从 Android 设置中查找 Wi-Fi 密码", "zh_mixed": "如何从 Android 设置中查找 Wi-Fi password", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:21556", "zh_full": "带有和不带国际区号的联系人", "zh_mixed": "带有和不带国际区号的 contact", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:21616", "zh_full": "可以在 Android 上安装额外的语言包吗？", "zh_mixed": "可以在 Android 上安装额外的 languages 吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:22028", "zh_full": "华为 MediaPad 上的手机通话", "zh_mixed": "华为 MediaPad 上的 mobile phone calls", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:2203", "zh_full": "如何关闭运行 2.2 Froyo 的 Droid X 手机的相机快门声音？", "zh_mixed": "如何关闭运行 2.2 Froyo 的 Droid X 手机的相机快门声音？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:22148", "zh_full": "如果我在热点中使用免费 WiFi，数据是否容易被嗅探？", "zh_mixed": "如果我在热点中使用免费 WiFi，数据是否容易被 sniffed？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:22357", "zh_full": "亚马逊 Android 应用商店的国际版本", "zh_mixed": "Amazon Android App Store 的国际版本", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:23055", "zh_full": "Google Play 和 YouTube 应用中的错误代码 495 是什么？", "zh_mixed": "Google Play 和 YouTube 应用中的 error code 495 是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:23440", "zh_full": "如何让 Youtube 链接在 YouTube 应用中打开而不是在浏览器中打开？", "zh_mixed": "如何让 Youtube 链接在 YouTube app 中打开而不是在浏览器中打开？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:2405", "zh_full": "在自动旋转关闭时，我可以手动旋转手机吗？", "zh_mixed": "在自动旋转关闭时，我可以手动旋转手机吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:24079", "zh_full": "铃声音量只能通过 hacks 或应用锁定吗，还是有简单的方法？", "zh_mixed": "铃声音量只能通过 hacks 或应用锁定吗，还是有简单的方法？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:24126", "zh_full": "如何获取 Coby Kyros - mid7016 平板的 root 权限？", "zh_mixed": "如何获取 Coby Kyros - mid7016 平板的 root 权限？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:24293", "zh_full": "将三星 Galaxy II 升级到 Android 4.0 吗？", "zh_mixed": "将 Samsung Galaxy II 升级到 Android 4.0 吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:2461", "zh_full": "如何将安卓手机用作无线摄像头？", "zh_mixed": "如何将 Android 手机用作无线摄像头？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:2466", "zh_full": "如何备份和恢复短信？", "zh_mixed": "如何备份和恢复 SMS？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:25193", "zh_full": "点击的网址存储在哪里？有没有办法将它们保存到文件中？", "zh_mixed": "点击的 URLs 存储在哪里？有没有办法将它们保存到文件中？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:25422", "zh_full": "如何在连接蓝牙键盘时自动禁用屏幕键盘？", "zh_mixed": "如何在连接 Bluetooth 键盘时自动禁用屏幕键盘？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:25750", "zh_full": "无法从已认证的服务器下载", "zh_mixed": "无法从已认证的 webserver 下载", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:26001", "zh_full": "在哪里可以找到 Ice Cream Sandwich 上 Galaxy S3 的“保持唤醒”选项？", "zh_mixed": "在哪里可以找到 Ice Cream Sandwich 上 Galaxy S3 的“Stay Awake”选项？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:27387", "zh_full": "如何为不同的通知设置不同的声音？", "zh_mixed": "如何为不同的 notifications 设置不同的声音？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:27417", "zh_full": "Galaxy 手机无缘无故每分钟自动开机", "zh_mixed": "Galaxy 手机无缘无故每分钟自动开机", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:27816", "zh_full": "无法将几个应用移动到 SD 卡", "zh_mixed": "无法将几个应用移动到 SD Card", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:27996", "zh_full": "更新 Android 4.1 失败 - Galaxy Nexus", "zh_mixed": "更新 Android 4.1 失败 - Galaxy Nexus", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:28551", "zh_full": "为什么 Android 无法连接到临时热点？", "zh_mixed": "为什么 Android 无法连接到 ad hoc 热点？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:28662", "zh_full": "如何对带有 NFC 的 GSII 手机的出厂固件进行 ROOT 操作？", "zh_mixed": "如何对带有 NFC 的 GSII 手机的出厂 firmware 进行 ROOT 操作？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:29223", "zh_full": "如何找出设备中芯片的制造商和型号？", "zh_mixed": "如何找出设备中芯片的 make 和 model？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:29845", "zh_full": "与朋友分享应用列表？", "zh_mixed": "与朋友分享 App 列表？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:30293", "zh_full": "如何更改我在 Nexus 7 上使用的 Chrome 发送的 User Agent 字符串？", "zh_mixed": "如何更改我在 Nexus 7 上使用的 Chrome 发送的 User Agent 字符串？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:30448", "zh_full": "如何将应用程序从手机移动到 SD 卡？", "zh_mixed": "如何将 Applications 从手机移动到 SD 卡？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:32878", "zh_full": "Google Play 应用不见了", "zh_mixed": "Google Play app 消失了", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:32974", "zh_full": "尝试恢复出厂设置，但根本没有这个选项。", "zh_mixed": "尝试恢复出厂设置，但根本没有 factory reset 选项。", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:33308", "zh_full": "Samsung Galaxy Tab 通过 USB 数据线充电的方法", "zh_mixed": "Samsung Galaxy Tab 通过 USB 数据线充电的方法", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:33728", "zh_full": "在哪里可以获取 Play 商店应用的二维码？", "zh_mixed": "在哪里可以获取 Play Store 应用的 QR code？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:36182", "zh_full": "可以更改股票时钟应用的定时器声音吗？", "zh_mixed": "可以更改股票 Clock 应用的定时器声音吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:36468", "zh_full": "如何消除虚假的“手机存储已满”消息（无法发送短信）", "zh_mixed": "如何消除虚假的“Phone storage full”消息（无法发送 SMS）", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:36899", "zh_full": "Google Play 商店中的“手动更新”是什么？", "zh_mixed": "Google Play 商店中的“Manual Updates”是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:37246", "zh_full": "如何进行3G视频通话？", "zh_mixed": "如何进行 3G video calls？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:37371", "zh_full": "如何在 Google Drive 中将多个文件或文件夹设置为离线可用？", "zh_mixed": "如何在 Google Drive 中将多个文件或文件夹设置为 offline 可用？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:37397", "zh_full": "在哪里可以看到开发者是否回复了我在 Google Play 上的评论？", "zh_mixed": "在哪里可以看到开发者是否回复了我在 Google Play 上的评论？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:37417", "zh_full": "如何更改相机默认保存位置？", "zh_mixed": "如何更改相机默认 save 位置？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:37599", "zh_full": "Flash Player 在 Android 4.0 及以上版本中无法工作", "zh_mixed": "Flash Player 在 Android 4.0 及以上版本中无法工作", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:38002", "zh_full": "USB 存储设备为空或文件系统不受支持", "zh_mixed": "USB 存储设备为空或 filesystem 不受支持", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:38010", "zh_full": "如何更改手机的锁屏，就像 Kindle Fire 一样？", "zh_mixed": "如何更改手机的 lock screen，就像 Kindle Fire 一样？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:38409", "zh_full": "编写 Android 脚本", "zh_mixed": "Scripting Android", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:39137", "zh_full": "Nexus 4 是否支持印度的网络？", "zh_mixed": "Nexus 4 是否支持印度的网络？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:39160", "zh_full": "获取具有短信权限的应用列表", "zh_mixed": "获取具有 SMS permission 的应用列表", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:40028", "zh_full": "无法在 Nexus 4 上截屏", "zh_mixed": "无法在 Nexus 4 上截图", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:40030", "zh_full": "是否可以在索尼 Xperia S 上安装未经修改的纯正 Android 系统？", "zh_mixed": "是否可以在索尼 Xperia S 上安装未经修改的 pure Android 系统？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:40446", "zh_full": "为什么“Android OS”上传这么多数据？", "zh_mixed": "为什么“Android OS”上传这么多数据？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:40917", "zh_full": "在已越狱的设备上找不到 wpa_cli？", "zh_mixed": "在已越狱的设备上找不到 wpa_cli？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:40963", "zh_full": "如何从我的 Google Play 账户中移除之前下载的应用？", "zh_mixed": "如何从我的 Google Play 账户中移除之前下载的 apps？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:43176", "zh_full": "离开应用时应该使用主页按钮还是返回按钮？", "zh_mixed": "离开应用时应该使用 home 按钮还是 back 按钮？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:43876", "zh_full": "解密 TitaniumBackup 文件", "zh_mixed": "解密 TitaniumBackup 文件", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:44620", "zh_full": "如何让 Android 将我的 WiFi 访问点视为有效（蓝色？）", "zh_mixed": "如何让 Android 将我的 WiFi 访问点视为有效（blue？）", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:45054", "zh_full": "忘记了 Google 账户的密码", "zh_mixed": "忘记了 Google 账户的密码", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:45446", "zh_full": "如何在 HTC Desire 上对 Android 2.3.3 进行 root 操作？", "zh_mixed": "如何在 HTC Desire 上对 Android 2.3.3 进行 root 操作？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:46186", "zh_full": "什么是 bootloader 解锁的手机？", "zh_mixed": "什么是 bootloader 解锁的手机？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:46552", "zh_full": "如何从 iCloud 复制联系人到 Android 手机？", "zh_mixed": "如何从 iCloud 复制 contacts 到 Android 手机？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:5005", "zh_full": "Android 市场停止工作", "zh_mixed": "Android Market 停止工作", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:50448", "zh_full": "平板电脑能否区分普通的 Wi-Fi 和移动热点？", "zh_mixed": "平板电脑能否区分普通的 Wi-Fi 和 mobile hot spot？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:50751", "zh_full": "你的安卓设备可以感染恶意软件吗？", "zh_mixed": "你的 android 设备可以感染恶意软件吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:52498", "zh_full": "如何在不获取 root 权限的情况下启用 tamil 字体？", "zh_mixed": "如何在不获取 root 权限的情况下启用 tamil 字体？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:53467", "zh_full": "我的手机上有病毒吗？一个 Android 应用程序发出了这样的消息", "zh_mixed": "我的手机上有病毒吗？一个 Android 应用程序发出了这样的消息", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:55010", "zh_full": "谷歌 Play 认证要求", "zh_mixed": "google play 认证要求", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:55067", "zh_full": "如何移除通知栏中的过时通知图标？", "zh_mixed": "如何移除通知栏中的 stale 通知图标？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:55366", "zh_full": "什么是 DiskCacheIndex.tmp", "zh_mixed": "什么是 DiskCacheIndex.tmp", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:56119", "zh_full": "如何在 KitKat 中将小部件添加到锁屏？", "zh_mixed": "如何在 KitKat 中将 widgets 添加到锁屏？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:57211", "zh_full": "是否可以在 Android 手机上发送和接收传真？", "zh_mixed": "是否可以在 Android 手机上发送和接收 faxes？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:58346", "zh_full": "使用证书和 WPA2 企业模式禁用 PIN 解锁", "zh_mixed": "使用证书和 WPA2 企业模式禁用 PIN 解锁", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:60940", "zh_full": "无法通过 WhatsApp 发送媒体文件", "zh_mixed": "无法通过 WhatsApp 发送 media 文件", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:61323", "zh_full": "我删除了图片但后来又想要恢复它们", "zh_mixed": "我删除了图片但后来又想要恢复它们", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:62120", "zh_full": "一个应用能否在后台拨打电话", "zh_mixed": "一个应用能否在后台 make phone calls", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:62349", "zh_full": "如何阻止恶意广告脚本将我重定向到应用商店？", "zh_mixed": "如何阻止恶意广告脚本将我重定向到 App Store/Google Store？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:6240", "zh_full": "2.1 可以作为一个安全接入点吗？", "zh_mixed": "2.1 可以作为一个 secure access point 吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:632", "zh_full": "Android 市场的替代方案有哪些？", "zh_mixed": "Android Market 的替代方案有哪些？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:64266", "zh_full": "Galaxy s2 数据恢复", "zh_mixed": "Galaxy s2 数据恢复", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:6494", "zh_full": "限制市场更新仅在 WiFi 网络下进行", "zh_mixed": "限制市场更新仅在 WiFi 网络下进行", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:65366", "zh_full": "安装 TextSecure，但缺少 Google Play", "zh_mixed": "安装 TextSecure，但缺少 Google Play", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:6557", "zh_full": "计算机上的消息？", "zh_mixed": "Messages on computer？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:65744", "zh_full": "在笔记本电脑上以全屏模式显示 Android 屏幕", "zh_mixed": "在笔记本电脑上以全屏模式显示 Android 屏幕", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:66538", "zh_full": "清除 Google Play 失败下载占用的空间", "zh_mixed": "清除 Google Play Failed Download 占用的空间", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:66595", "zh_full": "Android 平板电脑无法连接到 (路由器) Wi-Fi", "zh_mixed": "Android 平板电脑无法连接到 (路由器) Wi-Fi", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:6693", "zh_full": "同一设备支持多个用户", "zh_mixed": "同一设备支持多个 users", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:68459", "zh_full": "安装 eBay 时出现 Google Play 错误 -24", "zh_mixed": "安装 eBay 时出现 Google Play 错误 -24", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:69304", "zh_full": "Nexus 5 无法通过蓝牙连接到我的汽车收音机", "zh_mixed": "Nexus 5 无法通过 Bluetooth 连接到我的汽车收音机", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:69759", "zh_full": "如何将一个应用从文件扩展名中解除关联？", "zh_mixed": "如何将一个应用从文件扩展名中解除关联？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:7135", "zh_full": "Nexus S 的 Super LCD 屏幕和 Samsung Galaxy S 的 Super AMOLED 屏幕有什么区别？哪个更好？", "zh_mixed": "Nexus S 的 Super LCD 屏幕和 Samsung Galaxy S 的 Super AMOLED 屏幕有什么区别？哪个更好？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:7237", "zh_full": "是否可以更改 Froyo 中电话号码的连字符处理方式？", "zh_mixed": "是否可以更改 Froyo 中电话号码的 hyphenation 处理方式？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:73392", "zh_full": "Android 手机掉进了盐水里", "zh_mixed": "Android 手机掉进了盐水里", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:75030", "zh_full": "Android 升级到 v4.4.2 之后的文件删除问题？", "zh_mixed": "Android 升级到 v4.4.2 之后的 file 删除问题？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:75520", "zh_full": "我可以更改照片的编号方式吗？", "zh_mixed": "我可以更改照片的编号方式吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:75755", "zh_full": "Android Play 商店", "zh_mixed": "Android Play store", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:75848", "zh_full": "如何从我的 Android 设备远程访问我的 PC 上的文件？", "zh_mixed": "如何从我的 Android 设备远程访问我的 PC 上的文件？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:77106", "zh_full": "一个应用程序来阻止主页上应用图标的位置移动", "zh_mixed": "一个应用程序来阻止主页上应用图标的位置移动", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:78373", "zh_full": "Google Play 使用错误的账户进行应用内购买", "zh_mixed": "Google Play 使用错误的账户进行 in-app 购买", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:801", "zh_full": "越狱和解锁 Android 有什么区别？", "zh_mixed": "Jailbreaking 和解锁 Android 有什么区别？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:8025", "zh_full": "不同步其他 Google 数据的情况下，我可以使用 Google 市场吗？", "zh_mixed": "不同步其他 Google 数据的情况下，我可以使用 Google Market 吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:8082", "zh_full": "如何检查 Android 设备的操作系统版本？", "zh_mixed": "如何检查 Android 设备的 OS 版本？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:80901", "zh_full": "如何对 Android 设备进行 ROOT 操作？", "zh_mixed": "如何对 Android 设备进行 ROOT 操作？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:80943", "zh_full": "通知屏幕上出现用户 0", "zh_mixed": "通知屏幕上出现用户 0", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:81025", "zh_full": "安装的 Comodo SSL 证书没有显示在受信任凭据的用户中", "zh_mixed": "安装的 Comodo SSL 证书没有显示在 User 的 Trusted credentials 中", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:81210", "zh_full": "如何向 iPhone 用户发送群组短信？", "zh_mixed": "如何向 iPhone 用户发送 group messages？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:82474", "zh_full": "如何通过 adb 在 PC 上查看 Android 设备屏幕？", "zh_mixed": "如何通过 adb 在 PC 上查看 Android 设备屏幕？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:9237", "zh_full": "在 composer 中禁用 HTML 邮件", "zh_mixed": "在 composer 中禁用 HTML Emails", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:9361", "zh_full": "如何从默认浏览器下载不受支持的文件？", "zh_mixed": "如何从默认浏览器下载 unsupported 文件？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "android:941", "zh_full": "Android 日志文件位于何处？", "zh_mixed": "Android 日志文件位于何处？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:100095", "zh_full": "组织是否应该因为开发者所编写代码的缺陷报告数量而惩罚开发者？", "zh_mixed": "组织是否应该因为开发者所编写代码的 defect report 数量而惩罚开发者？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:103471", "zh_full": "如何处理无效的用户输入？", "zh_mixed": "如何处理无效的 user input？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:104111", "zh_full": "资深的 (插入语言) 开发者意味着什么？", "zh_mixed": "资深的 (insert language here) 开发者意味着什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:110270", "zh_full": "企业架构师、软件/解决方案架构师和资深开发人员有什么区别？", "zh_mixed": "Enterprise Architect、Software/Solution Architect 和资深开发人员有什么区别？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:110471", "zh_full": "开源项目 - 动机", "zh_mixed": "开源项目 - motivation", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:110595", "zh_full": "git / 其他版本控制系统 - 多久提交一次？", "zh_mixed": "git / 其他 VCS - 多久 commit 一次？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:111633", "zh_full": "SVN 有哪些方面比 Git 更好？", "zh_mixed": "SVN 有哪些方面比 Git 更好？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:111663", "zh_full": "为什么函数式编程没有被更广泛地接受？", "zh_mixed": "为什么 functional programming 没有被更广泛地接受？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:111881", "zh_full": "为了获得初级 asp.net 工作，我需要学习多少内容？", "zh_mixed": "为了获得初级 asp.net 工作，我需要学习多少内容？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:114258", "zh_full": "作为一个单独的开发者（目前），我应该如何使用 Git？", "zh_mixed": "作为一个单独的开发者（目前），我应该如何使用 Git？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:117030", "zh_full": "Java 的包命名约定有什么作用？", "zh_mixed": "Java 的 package 命名约定有什么作用？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:117766", "zh_full": "如何学习编写地道的 C++ 代码？", "zh_mixed": "如何学习编写 idiomatic C++ 代码？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:118301", "zh_full": "在RAD环境中提高发布质量的简单方法", "zh_mixed": "在RAD环境中提高 release 质量的简单方法", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:119466", "zh_full": "传统的 ASP.Net WebForms 与 ASP.Net MVC 的比较", "zh_mixed": "传统的 ASP.Net WebForms 与 ASP.Net MVC 的比较", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:119814", "zh_full": "JavaScript 应该测试什么？", "zh_mixed": "应该测试什么 JavaScript？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:121218", "zh_full": "将文件存储在 DB2 和文件夹中的优缺点是什么？", "zh_mixed": "将文件存储在 DB2 和文件夹中的优缺点是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:122437", "zh_full": "如何组织功能程序", "zh_mixed": "如何组织功能程序", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:125373", "zh_full": "我应该如何编写我的 if 语句？", "zh_mixed": "我应该如何编写我的 if 语句？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:125715", "zh_full": "我们还需要针对 goto 语句提出反对意见吗？", "zh_mixed": "我们还需要针对 goto 语句提出反对意见吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:127201", "zh_full": "你在多租户系统中如何管理可扩展性？", "zh_mixed": "你在多租户系统中如何管理 extensibility？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:130335", "zh_full": "为什么 Scala 比其他语言更具有可扩展性？", "zh_mixed": "为什么 Scala 比其他语言更具有 scalability？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:133664", "zh_full": "恢复编程热情的建议？", "zh_mixed": "恢复编程热情的建议？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:136449", "zh_full": "位操作思维的重要性", "zh_mixed": "Bitwise Thinking的重要性", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:136634", "zh_full": "程序员应该具备什么样的数学知识水平？", "zh_mixed": "程序员应该具备什么样的数学知识水平？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:137973", "zh_full": "如果设计正确，面向切面编程有用吗？", "zh_mixed": "如果设计正确，AOP 有用吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:138396", "zh_full": "如何指导初级开发人员", "zh_mixed": "如何指导初级开发人员", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:138642", "zh_full": "定义多个小的 DRY 类而不是大的重复类，是否存在缺点？", "zh_mixed": "定义多个小的 DRY 类而不是大的重复类，是否存在缺点？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:139037", "zh_full": "用于专有代码的简单且简短的许可声明", "zh_mixed": "用于专有代码的简单且简短的 license 声明", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:143722", "zh_full": "有没有一种语言可以转译成 C 语言，并且语法更好？", "zh_mixed": "有没有一种语言可以转译成 C 语言，并且语法更好？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:144058", "zh_full": "为什么不同的语言使用不同的代码行分隔符？", "zh_mixed": "为什么不同的语言使用不同的 code line delimiters？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:144556", "zh_full": "对于一个由两名开发人员组成的团队，如果他们编写了大量的代码，持续集成有用吗？", "zh_mixed": "对于一个由两名开发人员组成的团队，如果他们编写了大量的代码，持续集成有用吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:144892", "zh_full": "依赖现有的技术，还是自己开发？", "zh_mixed": "依赖现有的技术，还是自己开发？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:145722", "zh_full": "自由职业 - 分享源代码？", "zh_mixed": "Freelancing - 分享源代码？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:146272", "zh_full": "面向对象语言中的方法大小，例如在 Java 中", "zh_mixed": "OOP 语言中的 method 大小，例如在 Java 中", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:147185", "zh_full": "初学者程序员如何找到导师进行学习和实践？", "zh_mixed": "初学者程序员如何找到 mentor 进行学习和实践？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:152678", "zh_full": "将匹配详情保存到 SQLite 还是 XML？", "zh_mixed": "将匹配详情保存到 SQLite 还是 XML？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:15286", "zh_full": "学习 web 编程的最佳方法", "zh_mixed": "学习 web 编程的最佳方法", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:154339", "zh_full": "单人开发者使用 SCRUM 的建议", "zh_mixed": "单人开发者使用 SCRUM 的建议", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:155659", "zh_full": "经验丰富的程序员应该阅读哪本 Java 语言书籍？", "zh_mixed": "经验丰富的程序员应该阅读哪本 Java 语言书籍？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:15829", "zh_full": "对于即将扩编的团队中的独行程序员的建议", "zh_mixed": "对于即将扩编的团队中的 solo 程序员的建议", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:158397", "zh_full": "大型测试方法是否表示代码有质量问题？", "zh_mixed": "大型 test methods 是否表示代码有质量问题？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:158534", "zh_full": "将所有业务逻辑放在 Web 应用程序的存储过程中优缺点有哪些？", "zh_mixed": "将所有业务逻辑放在 Web 应用程序的 stored procedures 中优缺点有哪些？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:159089", "zh_full": "失败时返回魔术值、抛出异常还是返回 false？", "zh_mixed": "失败时返回 magic value、抛出异常还是返回 false？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:159373", "zh_full": "什么支持 C++ 可以比具有 JIT 的 JVM 或 CLR 更快的说法？", "zh_mixed": "什么支持 C++ 可以比具有 JIT 的 JVM 或 CLR 更快的说法？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:163924", "zh_full": "我可以在哪里找到穿孔卡模拟器？", "zh_mixed": "我可以在哪里找到 punched card simulator？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:163933", "zh_full": "现在游戏开发使用哪些技术？", "zh_mixed": "现在游戏开发使用哪些 technologies？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:166136", "zh_full": "切换许可证，或将现有 GNU GPL v3 软件交叉许可", "zh_mixed": "切换许可证，或将现有 GNU GPL v3 软件 cross licensing", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:166884", "zh_full": "我是否应该将特定功能提取到一个函数中并说明原因？", "zh_mixed": "我是否应该将特定功能提取到一个函数中并说明原因？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:16708", "zh_full": "如何保持对业余项目的积极性？", "zh_mixed": "如何保持对业余项目的积极性？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:167277", "zh_full": "如何用一种编程语言自身来编写该语言的编译器？", "zh_mixed": "如何用一种编程语言自身来编写该语言的 compiler？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:16732", "zh_full": "内部组件的单元测试", "zh_mixed": "内部组件的 unit testing", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:168685", "zh_full": "软件腐化主要指的是性能下降还是代码混乱？", "zh_mixed": "软件腐化主要指的是 performance 下降还是代码混乱？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:175014", "zh_full": "调用泛型对象的子类方法的策略有哪些？", "zh_mixed": "调用泛型对象的 subclass 方法的策略有哪些？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:175561", "zh_full": "何时开源一个正在开发的项目？", "zh_mixed": "何时开源一个正在开发的项目？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:179002", "zh_full": "IoC 容器和服务定位器模式", "zh_mixed": "IoC 容器和服务定位器模式", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:179554", "zh_full": "技术规范和设计文档有什么区别？", "zh_mixed": "技术规范和设计文档有什么区别？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:18059", "zh_full": "如何向非技术人员解释重构？", "zh_mixed": "如何向非技术人员解释 refactoring？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:182229", "zh_full": "为什么 Java 的 Collections.unmodifiableList 返回 List 接口而不是 UnmodifiableList 接口？", "zh_mixed": "为什么 Java 的 Collections.unmodifiableList 返回 List 接口而不是 UnmodifiableList 接口？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:18371", "zh_full": "如何面试一位比你更有经验的人？", "zh_mixed": "如何面试一位比你更有经验的人？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:186690", "zh_full": "手动测试与自动化测试的价值比较", "zh_mixed": "手动测试与 automated testing 的价值比较", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:188381", "zh_full": "工程面试候选人拒绝使用白板", "zh_mixed": "工程面试候选人拒绝使用 whiteboard", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:189824", "zh_full": "我想学习编写数据库驱动的 web 应用程序。我应该从哪里开始？", "zh_mixed": "我想学习编写数据库驱动的 web 应用程序。我应该从哪里开始？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:189983", "zh_full": "痴迷于寻找最优雅的解决方案", "zh_mixed": "痴迷于寻找最 elegant 的解决方案", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:191358", "zh_full": "如何为一个 web 应用程序创建沙箱环境？", "zh_mixed": "如何为一个 web 应用程序创建 sandbox 环境？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:191961", "zh_full": "为什么一些大型项目，如 Git 和 Debian，只使用邮件列表而不使用问题跟踪器？", "zh_mixed": "为什么一些大型项目，如 Git 和 Debian，只使用邮件列表而不使用 issue tracker？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:194106", "zh_full": "服务器端 Javascript 的优势是什么？什么时候会使用它？", "zh_mixed": "服务器端 Javascript 的优势是什么？什么时候会使用它？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:194646", "zh_full": "在递归算法中有哪些方法可以避免堆栈溢出？", "zh_mixed": "在递归算法中有哪些方法可以避免 stack overflow？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:195073", "zh_full": "如何正确设计 REST 接口", "zh_mixed": "如何正确设计 REST 接口", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:195416", "zh_full": "为什么我们仍然使用编程语言而不是仅仅使用 SQL？", "zh_mixed": "为什么我们仍然使用编程语言而不是仅仅使用 SQL？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:196260", "zh_full": "一种编程语言必须是编译型的才能被认为是编程语言吗？", "zh_mixed": "一种编程语言必须是编译型的才能被认为是 programming language 吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:197056", "zh_full": "每个类都需要添加接口吗？", "zh_mixed": "每个类都需要添加接口吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:19750", "zh_full": "如何在休整后重返软件工程？", "zh_mixed": "如何在休整后重返 Software Engineering？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:19842", "zh_full": "有哪些知名的用 F# 语言编写的应用程序？", "zh_mixed": "有哪些知名的用 F# 编写的应用程序？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:199827", "zh_full": "我不理解 TDD 如何帮助我获得良好的设计，如果我需要一个设计才能开始测试它。", "zh_mixed": "我不理解 TDD 如何帮助我获得良好的设计，如果我需要一个设计才能开始测试它。", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:200031", "zh_full": "在有数据库层的情况下，我是否需要为 MVC 的控制器层编写 JUnit 测试？", "zh_mixed": "在有数据库层的情况下，我是否需要为 MVC 的 controller 层编写 JUnit 测试？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:202889", "zh_full": "在小办公室里如何高效工作？", "zh_mixed": "在小办公室里如何高效工作？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:203469", "zh_full": "如果我的团队技术水平较低，我是否应该降低代码的技术难度？", "zh_mixed": "如果我的团队技术水平较低，我是否应该降低代码的 skill？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:204938", "zh_full": "什么时候可以开源某个项目？", "zh_mixed": "什么时候可以 open-source 某个项目？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:208698", "zh_full": "一个变量有多种含义吗？", "zh_mixed": "一个变量有多种含义吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:208867", "zh_full": "基于组件的软件工程与面向服务的架构有何不同？", "zh_mixed": "Component 基础的软件工程与 Service Oriented Architecture 有何不同？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:208976", "zh_full": "使用命名空间或前缀来表示文件功能来源是良好的实践吗？", "zh_mixed": "使用命名空间或前缀来表示文件功能来源是良好的实践吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:209479", "zh_full": "学校教育与自学的比较", "zh_mixed": "学校教育与自学的比较", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:210327", "zh_full": "从 Java 6 到 Java 7，有哪些主要的变化？JBoss 在 Java 5 上不能做到这些吗？", "zh_mixed": "从 Java 6 到 Java 7，有哪些主要的变化？JBoss 在 Java 5 上不能做到这些吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:210346", "zh_full": "经过多年独自工作，其他开发人员终于会看到我的（有缺陷的）代码了。我该怎么办？", "zh_mixed": "经过多年独自工作，其他开发人员终于会看到我的（buggy）代码了。我该怎么办？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:210623", "zh_full": "GPLv3 许可和 Software-as-a-Service 网页应用", "zh_mixed": "GPLv3 许可和 SaaS 网页应用", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:211276", "zh_full": "如果不使用事件，我为什么要使用委托？", "zh_mixed": "如果不使用 events，我为什么要使用 delegates？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:211319", "zh_full": "在 Java 中过度使用“this”关键字", "zh_mixed": "在 Java 中过度使用“this”关键字", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:213452", "zh_full": "在新的编程语言中，有没有理由零仍然等于 false？", "zh_mixed": "在新的编程语言中，有没有理由零仍然等于 false？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:213603", "zh_full": "处理服务器响应超时", "zh_mixed": "处理 server 响应超时", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:21403", "zh_full": "为什么大型 IT 项目往往失败或出现严重的成本/进度超支？", "zh_mixed": "为什么大型 IT 项目往往失败或出现严重的 cost/schedule 超支？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:214494", "zh_full": "当我的对象状态无效时，从属性中抛出异常", "zh_mixed": "当我的对象状态无效时，从属性中抛出 exception", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:214734", "zh_full": "分层编程是真实的吗？", "zh_mixed": "Layered programming 是真实的吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:215427", "zh_full": "如果我的天才团队领导不愿意分享，我该怎么办？", "zh_mixed": "如果我的天才团队领导不愿意分享，我该怎么办？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:220049", "zh_full": "详细的日志记录还是简洁的日志记录", "zh_mixed": "Verbose 或 concise 日志记录", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:220343", "zh_full": "编写自动化测试哪种方法更好？", "zh_mixed": "编写自动化测试哪种方法更好？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:221234", "zh_full": "是否存在一种许可证禁止分发并赋予 Github 仓库所有者全部权限？", "zh_mixed": "是否存在一种许可证禁止分发并赋予 Github repo 所有者全部权限？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:221619", "zh_full": "如何处理多个类似的项目？为什么？", "zh_mixed": "如何处理多个类似的项目？为什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:224434", "zh_full": "为什么我们仍然使用浮点数？", "zh_mixed": "为什么我们仍然使用 floats？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:225354", "zh_full": "类属性的 setter 和 getter 方法内部的逻辑", "zh_mixed": "类属性的 setter 和 getter 方法内部的逻辑", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:230145", "zh_full": "f(n) = O(g(n)) 的含义是什么？", "zh_mixed": "f(n) = O(g(n)) 的含义是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:230199", "zh_full": "如何识别软件中的性能瓶颈？", "zh_mixed": "如何识别软件中的 performance bottlenecks？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:230250", "zh_full": "Android 模拟器中出现 outOfMemoryException", "zh_mixed": "Android 模拟器中出现 outOfMemoryException", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:23276", "zh_full": "如何在一个程序员团队中成为领导者？", "zh_mixed": "如何在一个程序员团队中成为 leader？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:233038", "zh_full": "为什么很多 Ruby gems 在 Windows 上无法工作？", "zh_mixed": "为什么很多 Ruby gems 在 Windows 上无法工作？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:233503", "zh_full": "如何重用 C++ 代码？", "zh_mixed": "如何重用 C++ 代码？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:233592", "zh_full": "非原子方法的单元测试", "zh_mixed": "Non-atomic 方法的单元测试", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:234620", "zh_full": "在小型公司中开发大型系统", "zh_mixed": "在小型公司中开发大型系统", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:235468", "zh_full": "如何使我的日志更有用？", "zh_mixed": "如何使我的 logging 更有用？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:237157", "zh_full": "UML 类图 - 实例化依赖关系：谁依赖谁？", "zh_mixed": "UML 类图 - instantiation dependency relationship: who depends on who?", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:237593", "zh_full": "如何使用霍夫曼编码查找每个符号的平均比特数？", "zh_mixed": "如何使用 Huffman 编码查找每个符号的平均比特数？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:237738", "zh_full": "我们应该移除那些不会修复的失败单元测试吗？", "zh_mixed": "我们应该移除那些不会修复的 failing unit tests 吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:237935", "zh_full": "高层类和低层类", "zh_mixed": "High-Level 类和 Low-Level 类", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:238325", "zh_full": "完全不了解代码功能是否可以接受？", "zh_mixed": "完全不了解代码功能是否可以接受？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:245274", "zh_full": "如何为同一类型定义不同的名称并让编译器进行检查？", "zh_mixed": "如何为同一类型定义不同的名称并让编译器进行检查？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:24542", "zh_full": "选择一种函数式编程语言", "zh_mixed": "选择一种 functional programming 语言", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:250203", "zh_full": "重构前实习生的面条代码，为未来的实习生着想", "zh_mixed": "重构前实习生的 noodle code，为未来的实习生着想", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:253650", "zh_full": "如何为这种情况下特定的任务编写用户故事？", "zh_mixed": "如何为这种情况下特定的任务编写 user story？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:255912", "zh_full": "客户不愿意参与时，我能否使用敏捷方法？", "zh_mixed": "客户不愿意参与时，我能否使用 Agile 方法？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:257", "zh_full": "我在家编程。怎样才能更高效？", "zh_mixed": "我在家编程。怎样才能更高效？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:26030", "zh_full": "在项目进行过程中，什么阶段离开是不合理的？", "zh_mixed": "在项目进行过程中，什么阶段离开是不合理的？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:2654", "zh_full": "你的编码规范中哪些部分有助于生成高质量代码？", "zh_mixed": "你的编码规范中哪些部分有助于生成高质量代码？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:27410", "zh_full": "有没有关于 Ruby on Rails 的权威书籍？", "zh_mixed": "有没有关于 Ruby on Rails 的权威书籍？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:28050", "zh_full": "API/技术写作指南", "zh_mixed": "API/Technical Writing Guide", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:29513", "zh_full": "重新发明轮子真的那么糟糕吗？", "zh_mixed": "重新发明轮子真的那么糟糕吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:34485", "zh_full": "所有静态方法和应用单例模式有什么区别？", "zh_mixed": "所有静态方法和应用 singleton 模式有什么区别？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:36175", "zh_full": "在编写单元测试之前编写代码的缺点是什么？", "zh_mixed": "在编写 unit tests 之前编写代码的缺点是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:36731", "zh_full": "你在哪里划清完美的界限？", "zh_mixed": "你在哪里划清完美的界限？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:36925", "zh_full": "在面试中如何区分真正的敏捷和仅仅是流行语的敏捷", "zh_mixed": "在面试中如何区分真正的 agile 和仅仅是流行语的敏捷", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:37029", "zh_full": "测试中缺陷和错误的区别是什么？", "zh_mixed": "测试中 defect 和 bug 的区别是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:3766", "zh_full": "如何应对一个认为世界上除了他自己之外所有人都错的上司？", "zh_mixed": "如何应对一个认为世界上除了他自己之外所有人都错的 boss？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:38566", "zh_full": "javascript 的重要性以及学习它的最佳方式？", "zh_mixed": "JavaScript 的重要性以及学习它的最佳方式？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:41981", "zh_full": "我在哪里可以找到在线编程工作？", "zh_mixed": "我在哪里可以找到在线编程工作？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:43729", "zh_full": "同时学习多种语言", "zh_mixed": "同时学习多种语言", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:45378", "zh_full": "注释掉的代码真的总是不好吗？", "zh_mixed": "注释掉的代码真的总是不好吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:50755", "zh_full": "我是否应该继续投资于数据结构和算法？", "zh_mixed": "我是否应该继续投资于 data structures 和 algorithms？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:51987", "zh_full": "如何在我的开源代码中包含一个 apache 库？", "zh_mixed": "如何在我的开源代码中包含一个 apache 库？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:52158", "zh_full": "向程序员做演示时的最佳实践是什么？", "zh_mixed": "向程序员做演示时的最佳实践是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:55065", "zh_full": "如何计算软件项目的质量？", "zh_mixed": "如何计算软件项目的 quality？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:57068", "zh_full": "为什么通过引用传递对象？", "zh_mixed": "为什么通过引用传递对象？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:57243", "zh_full": "关于提高递归理解能力的资源有哪些？", "zh_mixed": "关于提高 recursion 理解能力的资源有哪些？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:58887", "zh_full": "你觉得是时候换一门编程语言学习了吗？", "zh_mixed": "你觉得是时候换一门编程语言学习了吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:59091", "zh_full": "计算机科学学位对专业程序员有何意义？", "zh_mixed": "Computer science degree 对专业程序员有何意义？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:59606", "zh_full": "类型安全值得权衡吗？", "zh_mixed": "Type safety 值得权衡吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:62060", "zh_full": "故意拼写错误以避免保留字", "zh_mixed": "故意拼写错误以避免 reserved words", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:71904", "zh_full": "单个程序员适合使用 Scrum 吗？", "zh_mixed": "单个程序员适合使用 Scrum 吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:7242", "zh_full": "Google 的 Go 成为主流语言的可能性有多大？", "zh_mixed": "Google 的 Go 成为主流语言的可能性有多大？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:73304", "zh_full": "如何应对信息囤积者？", "zh_mixed": "如何应对信息囤积者？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:73934", "zh_full": "CSS 是否应该列在简历的语言部分？", "zh_mixed": "CSS 是否应该列在简历的 Languages 部分？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:7536", "zh_full": "如果你更喜欢 'T *var'，你会写 'T*' 吗？", "zh_mixed": "如果你更喜欢 'T *var'，你会写 'T*' 吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:78176", "zh_full": "如何遵守欧盟 Cookie 指令？", "zh_mixed": "如何遵守 EU Cookie 指令？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:81062", "zh_full": "数据输入验证 - 在哪里进行？进行多少？", "zh_mixed": "数据输入验证 - 在哪里进行？进行多少？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:81478", "zh_full": "作为一名 SDET 开始职业生涯，这是否会在一年或两年后成为 SDE 的一大障碍？", "zh_mixed": "作为一名 SDET 开始职业生涯，这是否会在一年或两年后成为 SDE 的一大障碍？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:84778", "zh_full": "目录名末尾的正斜杠是否是良好的编程习惯？", "zh_mixed": "目录名末尾的正斜杠是否是良好的 programming habit？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:85019", "zh_full": "如何使实习对双方都有效、有用且有趣？", "zh_mixed": "如何使实习对双方都有效、有用且有趣？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:86904", "zh_full": "为什么我们大多数人使用 'i' 作为循环计数器变量？", "zh_mixed": "为什么我们大多数人使用 'i' 作为 loop 计数器变量？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:87452", "zh_full": "国际化：需要考虑哪些方面？", "zh_mixed": "国际化：需要考虑哪些方面？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:89554", "zh_full": "通过阅读书籍学习技术是否过时了？", "zh_mixed": "通过阅读书籍学习 technology 是否过时了？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:89819", "zh_full": "获得管理层批准以增加单元测试的投资", "zh_mixed": "获得管理层批准以增加 unit testing 的投资", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:90438", "zh_full": "监控屏幕大小和编程便捷性", "zh_mixed": "监控屏幕大小和编程便捷性", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:91064", "zh_full": "Mono 与商业项目", "zh_mixed": "Mono 与 Commercial 项目", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:91629", "zh_full": "迄今为止你读过的最好的 Java 书籍是哪本？", "zh_mixed": "迄今为止你读过的最好的 Java 书籍是哪本？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:93016", "zh_full": "寻找实习时，年龄是一个因素吗？", "zh_mixed": "寻找实习时，年龄是一个因素吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:9320", "zh_full": "为什么 Lisp 有用？", "zh_mixed": "为什么 Lisp 有用？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:93245", "zh_full": "软件测试技术", "zh_mixed": "Software Testing Techniques", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:93826", "zh_full": "如何向一个8岁的孩子解释“递归”？", "zh_mixed": "如何向一个8岁的孩子解释“recursion”？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:94780", "zh_full": "多样化的技能是促进专业化还是阻碍专业化？", "zh_mixed": "多样化的技能是促进专业化还是阻碍专业化？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:95363", "zh_full": "代码审查者应该作为审查的一部分进行测试吗？", "zh_mixed": "代码审查者应该作为审查的一部分进行测试吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:95626", "zh_full": "如何开始使用 Zend PHP 框架", "zh_mixed": "如何开始使用 Zend PHP framework", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:95637", "zh_full": "如何在面试中判断一个程序员是否对编程充满热情？", "zh_mixed": "如何在面试中判断一个程序员是否对 programming 充满热情？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:95786", "zh_full": "异常处理的概念是如何在编程语言中出现的？", "zh_mixed": "Exception-handling 的概念是如何在编程语言中出现的？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:97269", "zh_full": "如何处理一个认为自己是网页设计师的平面设计师？", "zh_mixed": "如何处理一个认为自己是 web 设计师的 graphic designer？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:98324", "zh_full": "什么时候测试驱动开发会失败？", "zh_mixed": "什么时候 TDD 会失败？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:98691", "zh_full": "在 Java 中过度使用 \"final\" 关键字", "zh_mixed": "在 Java 中过度使用 \"final\" 关键字", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:9948", "zh_full": "如何在面试中展示自己的高声誉值（SO 声誉）", "zh_mixed": "如何在面试中展示自己的高声誉值（SO reputation）", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "programmers:99499", "zh_full": "iOS 开发认证", "zh_mixed": "iOS Development Certifications", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:101326", "zh_full": "如何在 CentOS 6.4 中设置静态 IP？", "zh_mixed": "如何在 CentOS 6.4 中设置 static IP？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:101392", "zh_full": "为什么 halt 不会关闭机器？", "zh_mixed": "为什么 halt 不会关闭机器？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:102016", "zh_full": "如何以最小宽度列化一个项目列表？", "zh_mixed": "如何以最小宽度列化一个项目列表？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:1033", "zh_full": "如何更改终端的字体大小和行数/列数？", "zh_mixed": "如何更改终端的 font-size 和行数/列数？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:104791", "zh_full": "如何禁用我的光驱的按钮？", "zh_mixed": "如何禁用我的 CD/DVD 光驱的按钮？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:104797", "zh_full": "当我内存不足时，HDD指示灯闪烁，但没有配置交换空间", "zh_mixed": "当我 memory 不足时，HDD 指示灯闪烁，但没有配置 swap", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:105030", "zh_full": "Bash 语法高亮", "zh_mixed": "Bash Syntax Colouring", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:105220", "zh_full": "为什么学习命令行很重要？", "zh_mixed": "为什么学习 command line很重要？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:105840", "zh_full": "nohup: 忽略输入并将 stderr 重定向到 stdout", "zh_mixed": "nohup: ignoring input and redirecting stderr to stdout", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:107111", "zh_full": "vi 和 emacs 编辑模式指的是什么？", "zh_mixed": "What is meant by vi and emacs editing modes?", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:107138", "zh_full": "用户登录时，我想打印一行信息。", "zh_mixed": "用户登录时，我想 print 一行信息。", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:107168", "zh_full": "`command` 和 $(command) 之间的实际区别是什么？", "zh_mixed": "`command` 和 $(command) 之间的实际区别是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:107290", "zh_full": "从不同格式的变量中提取日期", "zh_mixed": "从不同格式的变量中提取 date", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:108222", "zh_full": "Linux - 通过 shell 脚本向一个 screen 会话发送命令？", "zh_mixed": "Linux - 通过 shell 脚本向一个 screen 发送命令？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:10825", "zh_full": "在我检查一些事情时记住一个半输入的命令", "zh_mixed": "在我检查一些事情时记住一个半输入的 command", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:10893", "zh_full": "肯·汤普森说“我会用 'e' 拼写 create”是什么意思？", "zh_mixed": "Ken Thompson 说“我会用 'e' 拼写 create”是什么意思？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:111118", "zh_full": "如何通过本地网络上的设备使用 ssh 与家里的路由器进行交互？", "zh_mixed": "如何通过本地网络上的设备使用 ssh 与家里的 router 进行交互？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:111355", "zh_full": "如何重定向任何命令的输出？", "zh_mixed": "如何重定向任何命令的输出？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:111631", "zh_full": "Windows 分区被隐藏了吗？", "zh_mixed": "Windows 分区被隐藏了吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:11182", "zh_full": "如何使用 xmodmap 映射键位组合？", "zh_mixed": "如何使用 xmodmap 映射 key combination？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:112326", "zh_full": "如何在 bash 中启动命令而不阻塞控制台？", "zh_mixed": "如何在 bash 中启动命令而不阻塞控制台？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:11406", "zh_full": "如何搜索文件内容", "zh_mixed": "如何搜索文件内容", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:114274", "zh_full": "一个 init 脚本在关机时没有被调用", "zh_mixed": "一个 init 脚本在关机时没有被调用", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:114613", "zh_full": "如何确定使用的初始化系统是哪个？", "zh_mixed": "如何确定使用的 init 系统是哪个？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:116070", "zh_full": "将写权限授予组到文件夹", "zh_mixed": "将 write permissions 授予组到文件夹", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:116210", "zh_full": "i7-4770K CPU 应该使用什么样的内核？", "zh_mixed": "i7-4770K CPU 应该使用什么样的 kernel？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:116498", "zh_full": "列出当前目录的文件权限", "zh_mixed": "列出当前目录的 file permissions", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:116847", "zh_full": "lsmod 输出：未被污染", "zh_mixed": "lsmod 输出：Not tainted", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:116849", "zh_full": "为什么负载很高，尽管 CPU 和磁盘都没有超负荷使用？", "zh_mixed": "为什么负载很高，尽管 CPU 和 disk 都没有超负荷使用？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:116989", "zh_full": "为什么 df -h 显示的大小、使用和可用空间不对应？", "zh_mixed": "为什么 df -h 显示的 size、util 和 dispo 不对应？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:119996", "zh_full": "如何使命令行在 (例如) top 和 htop 中不可见？", "zh_mixed": "如何使命令行在 (例如) top 和 htop 中不可见？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:120796", "zh_full": "删除用户没有写权限的文件背后的逻辑是什么？", "zh_mixed": "删除用户没有 write 权限的文件背后的逻辑是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:121130", "zh_full": "\"ls –alR /\" 和 \"ls –alR / &\" 之间的区别是什么？", "zh_mixed": "\"ls –alR /\" 和 \"ls –alR / &\" 之间的区别是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:12186", "zh_full": "除了 SeleniumRC 之外，有没有其他工具可以抓取包括 JavaScript 动态加载内容在内的网页？", "zh_mixed": "除了 SeleniumRC 之外，有没有其他工具可以抓取包括 JavaScript 动态加载内容在内的网页？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:122399", "zh_full": "当前系统中 \"In USE\" 的键盘布局值在哪里？", "zh_mixed": "当前系统中 \"In USE\" 的 keyboard layout 值在哪里？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:122824", "zh_full": "尝试更改 /usr/share/images 目录下的 Login-Background.png 后，我的 Kali 桌面乱了怎么办？", "zh_mixed": "尝试更改 /usr/share/images 目录下的 Login-Background.png 后，我的 Kali 桌面乱了怎么办？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:122971", "zh_full": "记录和控制系统更改", "zh_mixed": "Logging and 控制系统 changes", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:123652", "zh_full": "通过 apt-get 升级了 Openssl，但 `openssl version` 显示的是之前的版本", "zh_mixed": "通过 apt-get 升级了 Openssl，但 `openssl version` 显示的是之前的版本", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:124293", "zh_full": "为什么我重启后，fstrim 会修剪 mdraid 镜像上的所有空闲空间？", "zh_mixed": "为什么我重启后，fstrim 会修剪 mdraid 镜像上的所有 free space？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:124995", "zh_full": "将 TAR 备份到远程服务器", "zh_mixed": "将 TAR 备份到 remote server", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:12522", "zh_full": "在 Debian 或 Ubuntu 中并行安装两个 glibc 版本", "zh_mixed": "在 Debian 或 Ubuntu 中并行安装两个 glibc 版本", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:125683", "zh_full": "将 pacman 从根分区移动到 /home 分区", "zh_mixed": "将 pacman 从 root 分区移动到 /home 分区", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:126176", "zh_full": "Linux 机器的 VPN 客户端 + 支持 Checkpoint 网关", "zh_mixed": "Linux 机器的 VPN 客户端 + 支持 Checkpoint 网关", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:126349", "zh_full": "禁用用户的命令", "zh_mixed": "禁用用户的 commands", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:128118", "zh_full": "过滤某些脚本的部分输出", "zh_mixed": "过滤某些 script 的部分输出", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:12949", "zh_full": "sudo 命令在重定向操作符之后无法正常工作", "zh_mixed": "sudo 命令在重定向操作符之后无法正常工作", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:12976", "zh_full": "如何将一个包含数千文件的文件夹中的100个文件移动出来？", "zh_mixed": "如何将一个包含数千文件的文件夹中的100个文件移动出来？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:130824", "zh_full": "在使用 export 设置环境变量时，'.' 和 './' 之间有什么区别？", "zh_mixed": "在使用 export 设置环境变量时，'.' 和 './' 之间有什么区别？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:131918", "zh_full": "是否有可能让 zcat 即使不解压也输出文本？", "zh_mixed": "是否有可能让 zcat 即使不解压也输出文本？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:13208", "zh_full": "Linux 下 GCC 的安装前缀", "zh_mixed": "Linux 下 GCC 的安装前缀", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:132115", "zh_full": "如何查找笔记本唤醒的原因？", "zh_mixed": "如何查找笔记本唤醒的原因？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:132142", "zh_full": "安装 Drox Operative 时出现错误：加载共享库 libopenal.so.1 时出错", "zh_mixed": "安装 Drox Operative 时出现错误：加载共享库 libopenal.so.1 时出错", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:13251", "zh_full": "批量删除 exif 信息", "zh_mixed": "批量删除 EXIF 信息", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:132657", "zh_full": "如何避免使用 NSCD 进行 DNS 查询？", "zh_mixed": "如何避免使用 NSCD 进行 DNS 查询？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:132669", "zh_full": "什么是 bitwise.c~？", "zh_mixed": "什么是 bitwise.c~？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:13314", "zh_full": "SSD 硬盘的文件系统", "zh_mixed": "SSD 硬盘的 file system", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:134483", "zh_full": "为什么我的以太网接口是 enp0s10 而不是 eth0？", "zh_mixed": "为什么我的以太网接口是 enp0s10 而不是 eth0？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:134498", "zh_full": "mysql 数据库没有可用空间", "zh_mixed": "mysql 数据库没有可用空间", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:137955", "zh_full": "读写子目录的目录权限", "zh_mixed": "读写子目录的 directory permissions", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:138224", "zh_full": "远程访问 - 在 Debian 7 中背景变灰", "zh_mixed": "远程访问 - 在 Debian 7 中背景变灰", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:138376", "zh_full": "为什么 IntelliJ 中的所有文本都看不见？", "zh_mixed": "为什么 IntelliJ 中的所有文本都看不见？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:138592", "zh_full": "如何克隆一个 Debian 安装？", "zh_mixed": "如何克隆一个 Debian 安装？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:139154", "zh_full": "使用 grep 只显示两个单词都匹配的输出", "zh_mixed": "使用 grep 只显示两个单词都匹配的输出", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:140857", "zh_full": "i3 将笔记本屏幕镜像到显示器上，浪费了空间", "zh_mixed": "i3 将笔记本屏幕镜像到显示器上，浪费了空间", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:140902", "zh_full": "用于软件打包和分发的归档文件", "zh_mixed": "用于软件 packaging 和 distribution 的 archives", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:141402", "zh_full": "生产环境中SCP自动化", "zh_mixed": "生产环境中SCP自动化", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:144187", "zh_full": "计算单个进程的总磁盘 I/O", "zh_mixed": "计算单个进程的总 disk I/O", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:144271", "zh_full": "Unix - 带空格的文件名在脚本中的处理", "zh_mixed": "Unix - 带空格的 filename 在脚本中的处理", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:14560", "zh_full": "如何从坏的 SD 卡中恢复数据？", "zh_mixed": "如何从坏的 SD 卡中恢复数据？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:146773", "zh_full": "为什么 bash 自增 `n=0;((n++));` 返回错误？", "zh_mixed": "为什么 bash 自增 `n=0;((n++));` 返回错误？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:14680", "zh_full": "如何在当前目录包含匹配项时使用 find 命令和通配符？", "zh_mixed": "如何在当前目录包含匹配项时使用 find 命令和 wildcard？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:147309", "zh_full": "编译代码后，我可以移动源文件夹吗？", "zh_mixed": "编译代码后，我可以移动 source 文件夹吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:14815", "zh_full": "处理后代进程", "zh_mixed": "处理 descendant 进程", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:14971", "zh_full": "在文件中搜索字符串", "zh_mixed": "在文件中搜索字符串", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:150158", "zh_full": "如何创建一个 v.imrc 文件？", "zh_mixed": "如何创建一个 v.imrc 文件？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:153569", "zh_full": "SSH - 一个 SSH 会话是否可以完全控制客户端？", "zh_mixed": "SSH - 一个 SSH 会话是否可以完全控制 client？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:153587", "zh_full": "环境变量赋值后跟命令", "zh_mixed": "环境变量 assignment 后跟命令", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:15366", "zh_full": "newgrp 和 通过 pam_group.so 分配的 groups", "zh_mixed": "newgrp 和 通过 pam_group.so 分配的 groups", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:153977", "zh_full": "自动将别名放入~/.bashrc或~/.zshrc", "zh_mixed": "自动将 alias 放入~/.bashrc或~/.zshrc", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:154591", "zh_full": "重复最近的 N 条命令", "zh_mixed": "重复最近的 N 条 commands", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:16785", "zh_full": "'some_program <some_file' 比 'cat some_file | some_program' 更快吗？", "zh_mixed": "'some_program <some_file' 比 'cat some_file | some_program' 更快吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:16978", "zh_full": "如何实现无密码登录", "zh_mixed": "如何实现无密码 login", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:17122", "zh_full": "是否可以单独安装 linux 内核？", "zh_mixed": "是否可以单独安装 linux kernel？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:17263", "zh_full": "从终端启动应用程序", "zh_mixed": "从终端启动 application", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:17815", "zh_full": "使用 \".\" 和 \"source\" 运行脚本", "zh_mixed": "使用 \".\" 和 \"source\" 运行脚本", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:17949", "zh_full": "`grep`、`egrep` 和 `fgrep` 之间的区别是什么？", "zh_mixed": "`grep`、`egrep` 和 `fgrep` 之间的区别是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:1832", "zh_full": "为什么有些命令有 man 页面，而其他命令使用 --help？", "zh_mixed": "为什么有些命令有 man 页面，而其他命令使用 --help？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:18765", "zh_full": "从字符串中删除文件扩展名的最佳方法？", "zh_mixed": "从字符串中删除 file extension 的最佳方法？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:19871", "zh_full": "在 OSX 中执行应用程序时，是否必须输入完整路径？", "zh_mixed": "在 OSX 中执行应用程序时，是否必须输入完整路径？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:19915", "zh_full": "在 Linux 中有没有方法将一块内存挂载为文件系统？", "zh_mixed": "在 Linux 中有没有方法将一块 memory 挂载为文件系统？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:2038", "zh_full": "命令行 gstreamer 播放器", "zh_mixed": "命令行 gstreamer 播放器", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:20396", "zh_full": "使 cd 命令自动执行 ls", "zh_mixed": "使 cd 自动执行 ls", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:2059", "zh_full": "针对低端硬件和上网浏览的 Linux 系统", "zh_mixed": "针对低端硬件和上网浏览的 Linux 系统", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:20900", "zh_full": "推荐的适用于 Linux 的反向防火墙应用程序有哪些？", "zh_mixed": "推荐的适用于 Linux 的 reverse firewall 应用程序有哪些？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:20972", "zh_full": "哪个基于 KDE 的发行版最好？", "zh_mixed": "哪个基于 KDE 的发行版最好？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:2342", "zh_full": "为什么在互联网上提到 Unix 时会有 * 出现？", "zh_mixed": "为什么在互联网上提到 Unix 时会有 * 出现？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:23833", "zh_full": "如何判断我正在使用的 Linux 版本？", "zh_mixed": "如何判断我正在使用的 Linux 版本？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:2505", "zh_full": "哪个运行对话框", "zh_mixed": "哪个 run 对话框", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:25948", "zh_full": "并行化一个 for 循环", "zh_mixed": "并行化一个 for 循环", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:26006", "zh_full": "OS X 和 Ubuntu 中是否有 root 密码？", "zh_mixed": "OS X 和 Ubuntu 中是否有 root 密码？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:26350", "zh_full": "Mail 和 mail 有什么区别", "zh_mixed": "Mail 和 mail 有什么区别", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:26598", "zh_full": "如何增加 ext4 文件系统的 inode 数量？", "zh_mixed": "如何增加 ext4 文件系统的 inode 数量？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:28269", "zh_full": "如何在 vi 中获取 root 权限？", "zh_mixed": "如何在 vi 中获取 root 权限？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:28771", "zh_full": "如何在 bash 中删除路径的最后一部分？", "zh_mixed": "如何在 bash 中删除路径的最后一部分？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:29470", "zh_full": "通过 ssh 保持脚本运行", "zh_mixed": "通过 ssh 保持运行脚本", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:30111", "zh_full": "如何在 BusyBox 1.0 上递归地 grep 文本？", "zh_mixed": "如何在 BusyBox 1.0 上递归地 grep 文本？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:30303", "zh_full": "如何手动创建 DEB 文件？", "zh_mixed": "如何手动创建 DEB 文件？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:30621", "zh_full": "执行命令持续 x 秒？", "zh_mixed": "执行命令持续 x seconds？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:30676", "zh_full": "限制一个用户访问互联网", "zh_mixed": "限制一个用户访问 Internet", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:31187", "zh_full": "如何全局启用崩溃报告/核心转储/堆栈跟踪日志记录？", "zh_mixed": "如何全局启用 crash reports/core dumps/stack trace logging？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:32000", "zh_full": "如何使用 script 命令进行 stdout 、 stderr 和日志记录？", "zh_mixed": "如何使用 script 命令进行 stdout 、 stderr 和 logging？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:33030", "zh_full": "文件出现时处理目录中的文件", "zh_mixed": "文件出现时处理目录中的 files", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:33413", "zh_full": "在 shell 脚本中使用 -d 参数更改目录", "zh_mixed": "在 shell 脚本中使用 -d 参数更改目录", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:34004", "zh_full": "ssh 中的 tcp-keepalive 是如何工作的？", "zh_mixed": "ssh 中的 tcp-keepalive 是如何工作的？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:34174", "zh_full": "如何限制 stdout 的输出速度？", "zh_mixed": "如何限制 stdout 的输出速度？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:3431", "zh_full": "如何增强 Linux 系统的安全性？使用 AppArmor、SELinux、grsecurity、SMACK、chroot 吗？", "zh_mixed": "如何增强 Linux 系统的安全性？使用 AppArmor、SELinux、grsecurity、SMACK、chroot 吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:3515", "zh_full": "31 张 Debian CD -- 为什么？以及我需要哪些来安装一个纯净桌面环境？", "zh_mixed": "31 张 Debian CD -- 为什么？以及我需要哪些来安装一个纯净桌面环境？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:35338", "zh_full": "su vs sudo -s vs sudo bash", "zh_mixed": "su vs sudo -s vs sudo bash", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:35929", "zh_full": "如何更改 root 密码？", "zh_mixed": "如何更改 root password？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:36540", "zh_full": "为什么使用公钥认证的 ssh 仍然会提示输入密码？", "zh_mixed": "为什么使用 public key 认证的 ssh 仍然会提示输入密码？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:37313", "zh_full": "如何使用 grep 搜索多个模式？", "zh_mixed": "如何使用 grep 搜索多个 pattern？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:38737", "zh_full": "使用明文密码作为参数进行 SSH 登录？", "zh_mixed": "使用明文 password 作为参数进行 SSH 登录？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:3958", "zh_full": "FISH 和 SFTP 之间有什么区别？", "zh_mixed": "FISH 和 SFTP 之间有什么区别？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:41770", "zh_full": "如何复制文件并同时创建目标目录？", "zh_mixed": "如何复制文件并同时创建目标 directories？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:42543", "zh_full": "我可以限制用户使用特定程序吗？", "zh_mixed": "我可以限制用户使用 special programs 吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:43073", "zh_full": "自定义 xkb 布局，使一个按键生成两个 Unicode 编码点", "zh_mixed": "自定义 xkb 布局，使一个按键生成两个 Unicode code points", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:44040", "zh_full": "一个标准工具将字节计数转换为人类可读的 KiB MiB 等；类似于 du, ls 命令", "zh_mixed": "一个标准工具将字节计数转换为人类可读的 KiB MiB 等；类似于 du, ls 命令", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:44421", "zh_full": "一台机器配两个键盘、鼠标和显示器", "zh_mixed": "一台机器配两个 keyboard、mouse 和显示器", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:44853", "zh_full": "为什么在 Inittab 中进程无法启动？", "zh_mixed": "为什么在 Inittab 中 process 无法启动？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:4547", "zh_full": "NIS 和 autofs 错误", "zh_mixed": "NIS 和 autofs error", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:45626", "zh_full": "在文件内容发生变化时输出文件内容", "zh_mixed": "在文件内容发生变化时输出 file 内容", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:4595", "zh_full": "寻找一个支持图片的 mp3 和 ogg 命令行标签工具", "zh_mixed": "寻找一个支持图片的 mp3 和 ogg 命令行 tagging 工具", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:46645", "zh_full": "我的系统管理员拒绝让我更改登录 shell，我该如何使用 bash 作为登录 shell？", "zh_mixed": "我的系统管理员拒绝让我更改登录 shell，我该如何使用 bash 作为登录 shell？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:46796", "zh_full": "如何将变量传递给 sh 子进程？", "zh_mixed": "如何将变量传递给 sh 子进程？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:47344", "zh_full": "\"yes\" 命令", "zh_mixed": "\"yes\" 命令", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:47918", "zh_full": "如何使用 grep 查找特定行以及文件的第一行？", "zh_mixed": "如何使用 grep 查找特定行以及文件的 first line？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:49785", "zh_full": "老年人的分布情况", "zh_mixed": "老年人的分布情况", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:50101", "zh_full": "在哪里可以找到 \"sockets\"？", "zh_mixed": "在哪里可以找到 \"sockets\"？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:50150", "zh_full": "我可以将一个键（大写锁定键）映射为单独按下时执行一个操作，与另一个键同时按下时执行另一个操作吗？", "zh_mixed": "我可以将一个键（大写锁定键）映射为单独按下时执行一个操作，与另一个键同时按下时执行另一个操作吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:51911", "zh_full": "无法更改文件权限", "zh_mixed": "无法更改文件 permissions", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:52277", "zh_full": "Pacman 选项以假设对每个问题的回答都是 \"是\"？", "zh_mixed": "Pacman 选项以假设对每个问题的回答都是 \"是\"？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:5268", "zh_full": "如何将两个 *.avi 文件合并为一个文件？", "zh_mixed": "如何将两个 *.avi 文件合并为一个文件？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:53017", "zh_full": "如何进入名称仅为减号的目录？", "zh_mixed": "如何进入名称仅为 minus 的目录？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:53250", "zh_full": "在 home 目录下进行本地安装的包管理器", "zh_mixed": "在 home 目录下进行本地安装的 package manager", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:53542", "zh_full": "如何确定未挂载设备的文件系统类型？", "zh_mixed": "如何确定未挂载设备的 filesystem 类型？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:53591", "zh_full": "命令行发送电子邮件", "zh_mixed": "命令行发送 email", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:54975", "zh_full": "如何检查守护进程正在监听哪个接口？", "zh_mixed": "如何检查 daemon 正在监听哪个接口？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:55546", "zh_full": "如何从输出中移除颜色代码", "zh_mixed": "如何从输出中移除 color codes", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:55719", "zh_full": "如何使用 bash 脚本遍历 FTP 目录中的每个文件？", "zh_mixed": "如何使用 bash 脚本遍历 FTP 目录中的每个 file？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:55808", "zh_full": "如何使程序先从管道读取，然后从键盘读取？", "zh_mixed": "如何使程序先从 pipe 读取，然后从键盘读取？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:55875", "zh_full": "为什么即使文件系统为空，仍然会占用一些文件系统的空间？", "zh_mixed": "为什么即使文件系统为空，仍然会占用一些 filesystem 的空间？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:55954", "zh_full": "如何构建自定义内核？", "zh_mixed": "如何构建 custom kernel？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:56123", "zh_full": "删除包含特定字符串的行及其下一行", "zh_mixed": "删除包含特定字符串的行及其下一行", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:56473", "zh_full": "Linux 不确定一个文件是否存在", "zh_mixed": "Linux 不确定一个文件是否存在", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:56479", "zh_full": "如何在 BASH (Linux) 中将文件移到回收站？", "zh_mixed": "如何在 BASH (Linux) 中将文件移到回收站？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:56495", "zh_full": "以守护进程方式运行程序和使用 '&' 将其分叉到后台运行有什么区别？", "zh_mixed": "以守护进程方式运行程序和使用 '&' 将其分叉到后台运行有什么区别？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:56836", "zh_full": "可以为 cut 指定一个定界符吗？", "zh_mixed": "可以为 cut 指定一个 enclosure 吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:5711", "zh_full": "为什么 '/' 目录有一个 '..' 进入点？", "zh_mixed": "为什么 '/' 有一个 '..' 进入点？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:57570", "zh_full": "从局域网外部连接 SSH", "zh_mixed": "从局域网外部连接 SSH", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:58017", "zh_full": "Upstart 脚本生成带有问号结尾的文件夹。为什么？", "zh_mixed": "Upstart 脚本生成带有问号结尾的 folder。为什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:59098", "zh_full": "如何从同一网络中的 Windows 机器访问（包括读写）Linux 文件系统？", "zh_mixed": "如何从同一网络中的 Windows 机器访问（包括读写）Linux 文件系统？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:59171", "zh_full": "为什么 cd 不是 /bin 目录下的一个文件？", "zh_mixed": "为什么 cd 不是 /bin 目录下的一个文件？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:60257", "zh_full": "如何使用大括号扩展创建带有前导零的序列？", "zh_mixed": "如何使用大括号扩展创建带有前导零的序列？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:60459", "zh_full": "如何让 bash 在 cat 命令后将提示符放在新行？", "zh_mixed": "如何让 bash 在 cat 命令后将 prompt 放在新行？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:60544", "zh_full": "允许 ssh，但仅限执行特定脚本", "zh_mixed": "允许 ssh，但仅限执行特定 script", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:60710", "zh_full": "删除 Linux 分区后无法启动 Windows 7", "zh_mixed": "删除 Linux 分区后无法启动 Windows 7", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:61305", "zh_full": "未经授权访问后，我应该检查什么？", "zh_mixed": "未经授权访问后，我应该检查什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:61313", "zh_full": "根据模式重命名文件", "zh_mixed": "根据模式重命名文件", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:6199", "zh_full": "如何在 openSUSE 上安装 mercurial？", "zh_mixed": "如何在 openSUSE 上安装 mercurial？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:62355", "zh_full": "有没有工具或网站可以比较不同 Linux 发行版中的包状态？", "zh_mixed": "有没有工具或网站可以比较不同 Linux 发行版中的 package 状态？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:63284", "zh_full": "为什么当父目录的所有者不是同一用户时无法重命名子目录？", "zh_mixed": "为什么当父目录的 owner 不是同一用户时无法重命名子目录？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:63594", "zh_full": "如何在 zsh 中避免使用临时文件？", "zh_mixed": "如何在 zsh 中避免使用临时文件？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:6409", "zh_full": "Linux 内核与微内核架构有何不同？", "zh_mixed": "Linux 内核与 microkernel 架构有何不同？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:64203", "zh_full": "如何为 Xfce 获取更浅色（更白色）的主题？", "zh_mixed": "如何为 Xfce 获取更浅色（更白色）的主题？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:64762", "zh_full": "如何将 shell 脚本转换为二进制可执行文件？", "zh_mixed": "如何将 shell 脚本转换为 binary 可执行文件？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:65115", "zh_full": "总计与列出的目录", "zh_mixed": "Total vs 列出的目录", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:6551", "zh_full": "如何设置环境变量以便 KDE 识别它们？", "zh_mixed": "如何设置环境变量以便 KDE 识别它们？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:6686", "zh_full": "意外将归档文件解压到某个目录后，如何清理该目录？", "zh_mixed": "意外将归档文件解压到某个目录后，如何清理该目录？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:70630", "zh_full": "必须解析 ls -Al 输出并获取文件或目录名称", "zh_mixed": "必须解析 ls -Al 输出并获取 file 或 directory 名称", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:71121", "zh_full": "在运行时确定脚本中的 shell", "zh_mixed": "在运行时确定脚本中的 shell", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:72096", "zh_full": "如何从分离的屏幕中获取文本？", "zh_mixed": "如何从分离的 screen 中获取文本？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:73836", "zh_full": "使用 CA 根密钥签署 CSR 失败", "zh_mixed": "使用 CA 根密钥签署 CSR 失败", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:73989", "zh_full": "为什么 Unix man 页面使用双反引号而不是双引号？", "zh_mixed": "为什么 Unix man 页面使用 double backticks 而不是 double quotes？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:76151", "zh_full": "从文件名的特定位置移除随机字符串", "zh_mixed": "从文件名的特定位置移除 random string", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:77492", "zh_full": "一个导致 I/O 错误的特殊文件", "zh_mixed": "一个导致 I/O 错误的 special file", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:77852", "zh_full": "如何从 chmod -R 000 /bin 中恢复？", "zh_mixed": "如何从 chmod -R 000 /bin 中恢复？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:77934", "zh_full": "脚本的参数", "zh_mixed": "脚本的 parameters", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:80088", "zh_full": "如何根据文件名中的时间查找文件？", "zh_mixed": "如何根据文件名中的时间查找文件？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:80437", "zh_full": "如何在 Fedora 19 启动和恢复后运行 hdparm 命令？", "zh_mixed": "如何在 Fedora 19 启动和恢复后运行 hdparm 命令？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:8056", "zh_full": "如何在文本控制台上禁用屏幕变黑？", "zh_mixed": "如何在文本控制台上禁用 screen blanking？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:80692", "zh_full": "引用 `dirs` 中的项", "zh_mixed": "引用 `dirs` 中的项", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:81224", "zh_full": "如何在终端中切换到上一个工作目录？", "zh_mixed": "如何在终端中切换到上一个 working directory？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:83017", "zh_full": "如何查看符号链接的内容而不是其目标路径？", "zh_mixed": "如何查看符号链接的内容而不是其目标路径？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:83381", "zh_full": "如何在 Emacs 中正确可视化日志文件中的 ANSI 颜色转义码？", "zh_mixed": "如何在 Emacs 中正确可视化日志文件中的 ANSI color escape codes？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:84175", "zh_full": "创建相对于当前目录的符号链接", "zh_mixed": "创建相对于当前目录的 symbolic link", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:84233", "zh_full": "从终端复制当前命令到剪贴板的键盘快捷键", "zh_mixed": "从终端复制当前命令到剪贴板的键盘快捷键", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:85021", "zh_full": "在 Bash 脚本中，\" $! \" 的含义是什么？", "zh_mixed": "在 Bash 脚本中，\" $! \" 的含义是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:85678", "zh_full": "如何使用 echo 命令在文件中插入文本？", "zh_mixed": "如何使用 echo 命令在文件中插入文本？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:85728", "zh_full": "如何在文本编辑器中切换到编辑命令模式？", "zh_mixed": "如何在文本编辑器中切换到编辑 command 模式？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:85971", "zh_full": "使用 rsync 考虑名称和路径的变化", "zh_mixed": "使用 rsync 考虑 name 和 path 的变化", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:88675", "zh_full": "有没有办法检查 df -k 挂起的问题，以排查 nfs 挂载问题？", "zh_mixed": "有没有办法检查 df -k 挂起的问题，以排查 nfs 挂载问题？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:90244", "zh_full": "bash: 在后台运行命令并捕获 pid", "zh_mixed": "bash: 在后台运行命令并捕获 pid", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:92653", "zh_full": "正确删除目录内容的方法", "zh_mixed": "正确删除 directory 内容的方法", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:9361", "zh_full": "命令的参数中“-”代表什么含义？", "zh_mixed": "命令的参数中“-”代表什么含义？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:94345", "zh_full": "我可以使用 sed 中的 & 变量在 $() 内进行操作吗？", "zh_mixed": "我可以使用 sed 中的 & 变量在 $() 内进行操作吗？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:94780", "zh_full": "其他 shell（如 JavaScript、Ruby 等）？", "zh_mixed": "其他 shell（如 JavaScript、Ruby 等）？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:9605", "zh_full": "如何检测 shell 是否通过 SSH 控制？", "zh_mixed": "如何检测 shell 是否通过 SSH 控制？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:96700", "zh_full": "查看周围设备的 iwlist 等效命令是什么？", "zh_mixed": "查看周围设备的 iwlist 等效命令是什么？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:96965", "zh_full": "如何检查用户来自哪里？", "zh_mixed": "如何检查用户来自哪里？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:98103", "zh_full": "目录的硬链接", "zh_mixed": "Directory 的硬链接", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:99129", "zh_full": "如何从文本文件中提取标签之间的内容？", "zh_mixed": "如何从文本文件中提取标签之间的内容？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:99243", "zh_full": "如何使用 grep 搜索包含正则表达式元字符（如 $ 和 ?）的字符串？", "zh_mixed": "如何使用 grep 搜索包含正则表达式元字符（如 $ 和 ?）的字符串？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:9971", "zh_full": "如何查找 Linux 系统的安装时间？", "zh_mixed": "如何查找 Linux 系统的安装时间？", "model": "qwen2.5:14b", "prompt_version": "v2"}
+{"query_id": "unix:96579", "zh_full": "单引号 ' 和双引号 \" 有什么区别？", "zh_mixed": "单引号 ' 和双引号 \\\" 有什么区别？", "json_repaired": true, "model": "qwen2.5:14b", "prompt_version": "v2"}
