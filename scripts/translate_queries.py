@@ -23,27 +23,281 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-PROMPT_VERSION = "v2"
 
-FWD_PROMPT = """You are preparing Chinese versions of English Stack Exchange question titles for a cross-lingual retrieval experiment. Translate the title below into Chinese twice.
+PROMPT_VERSION = "v3"
 
-Rules:
-1. Keep the meaning exactly: the same goal or operation, environment, and constraints. Do not add, drop, or answer anything. If the title is a statement, do not turn it into a new request (e.g. do not add "what is the reason").
-2. In BOTH versions, copy these unchanged: commands, flags, file paths, code identifiers, API names, error messages, any text inside quotation marks, version numbers, and software/product names (e.g. WSL 2, wireshark, Android, CentOS, bash).
-3. "zh_full": translate all other technical terms into standard Chinese terms (memory -> 内存, permissions -> 权限, bug -> 缺陷, test case -> 测试用例, SMS -> 短信, server -> 服务器).
-4. "zh_mixed": the same sentence as zh_full, but keep the technical terms in English, the way Chinese developers often write (e.g. memory, permissions, SMS, server, contact groups, requests). zh_mixed should differ from zh_full whenever the title contains any technical term.
-5. Write natural Chinese.
+FWD_PROMPT = """You are constructing a Chinese-to-English technical
+information retrieval benchmark using English Stack Exchange question
+titles.
 
-Example
-Title: Turn away a bug if no reproducible test case exists?
-{{"zh_full": "没有可复现的测试用例时，是否可以拒绝处理该缺陷？", "zh_mixed": "没有可复现的 test case 时，是否可以拒绝处理该 bug？"}}
+Your task is to generate three Chinese query variants representing
+the SAME underlying information need:
 
-Answer with only a JSON object with keys "zh_full" and "zh_mixed".
-Title: {title}"""
+- zh_full: a natural, predominantly Chinese technical question.
+- zh_mixed: a controlled terminology variant derived from zh_full.
+- zh_natural: a realistic query written by a Chinese-speaking user.
 
-BACK_PROMPT = """Translate the following Chinese question into English. Output only the translation.
+Follow the instructions below in order.
 
-{text}"""
+## 1. Semantic Fidelity
+
+All three variants MUST preserve the original information need,
+including:
+
+- The user's goal, question, or intended operation.
+- The problem, symptom, or error being described.
+- The relevant software, hardware, and technical environment.
+- Version numbers, conditions, limitations, and constraints.
+- Negation, uncertainty, and logical relationships.
+
+Do not answer the question.
+Do not introduce new assumptions, causes, solutions, or constraints.
+Do not omit information that could affect retrieval relevance.
+
+If the original title is ambiguous or grammatically incomplete,
+preserve its most defensible meaning without inventing missing context.
+
+## 2. Classify Source Expressions
+
+Distinguish between the following three categories before generating
+the queries.
+
+### Category A: Protected Technical Identifiers
+
+These include:
+
+- Commands and command-line flags.
+- File paths, filenames, and file extensions.
+- Code identifiers, API names, and configuration keys.
+- Exact error messages and exception names.
+- Software, product, and platform identifiers.
+- Version numbers and hardware model numbers.
+
+Preserve their exact forms in zh_full and zh_mixed whenever their
+literal identity is important to the question.
+
+For software and product names with widely accepted Chinese names,
+either the original name or the conventional Chinese name may be used,
+but the choice must remain consistent between zh_full and zh_mixed.
+
+Do not translate code identifiers or invent alternative error messages.
+
+Quotation marks alone do not make a phrase a protected identifier.
+Distinguish exact system messages from ordinary quoted descriptions.
+
+### Category B: Flexible Technical Terminology
+
+These are technical concepts that have both understandable Chinese
+translations and commonly used English expressions.
+
+Examples include:
+
+- bug / 缺陷
+- cache / 缓存
+- source code / 源代码
+- custom ROM / 自定义 ROM
+- symbolic link / 符号链接
+- SMS / 短信
+- API request / API 请求
+
+Whether an English term should be retained depends on the technical
+context and realistic Chinese language usage.
+
+Do not assume that every technical concept should remain in English.
+
+### Category C: Ordinary Natural Language
+
+These include general words and phrases that do not carry a specific
+technical identity in the given context.
+
+Examples include:
+
+- last read page
+- looking for
+- mobile phone calls
+- additional languages
+
+Translate these naturally into Chinese.
+
+Do not retain ordinary English words or phrases merely to increase
+the amount of English in a mixed-language query.
+
+The categories depend on context. The examples are illustrative,
+not exhaustive.
+
+## 3. Generate zh_full
+
+First, generate a faithful and natural Chinese translation.
+
+Requirements:
+
+- Use standard Chinese translations for technical concepts when
+  appropriate.
+- Preserve protected technical identifiers.
+- Use conventional English abbreviations and technical names when
+  translating them would be unnatural or ambiguous.
+- Prefer expressions that a Chinese-speaking technical user
+  can readily understand.
+- Do not force the translation to contain only Chinese characters.
+
+zh_full is the reference sentence for constructing zh_mixed.
+
+## 4. Generate zh_mixed FROM zh_full
+
+Construct zh_mixed by selectively replacing suitable Chinese
+technical terms in zh_full with their English equivalents.
+
+Requirements:
+
+- Keep the sentence structure, word order, and meaning of zh_full.
+- Keep all protected identifiers consistent with zh_full.
+- Preserve English terms only when Chinese-speaking technical users
+  would plausibly use those terms in Chinese communication.
+- Prefer established technical jargon, abbreviations, and
+  domain-specific expressions.
+- Do not replace ordinary Chinese words with English merely to
+  create a difference.
+- Do not independently rewrite or retranslate the entire sentence.
+- Do not change the goal, symptoms, conditions, or constraints.
+- Make only minimal grammatical adjustments when required.
+
+IMPORTANT:
+
+zh_mixed is a controlled terminology variant, not a separate
+translation of the English title.
+
+If no meaningful and natural terminology replacement is available,
+zh_mixed MUST be identical to zh_full.
+
+Do not force a difference.
+There is no required minimum number or percentage of English words.
+
+## 5. Generate zh_natural INDEPENDENTLY
+
+Imagine that a Chinese-speaking developer or technical user is
+experiencing the same problem and wants to find relevant technical
+information online.
+
+Write the query as that user might naturally express it.
+
+Unlike zh_full and zh_mixed, zh_natural may:
+
+- Change sentence structure and word order.
+- Use colloquial expressions.
+- Use common abbreviations and conventional Chinese product names.
+- Naturally mix Chinese and English technical terminology.
+- Remove redundant conversational framing.
+- Use either a natural question or a concise search-style query.
+- Describe an error in Chinese when appropriate, provided that its
+  meaning and necessary diagnostic information are preserved.
+
+However, zh_natural must NOT:
+
+- Introduce new technical details.
+- Invent causes, symptoms, or solutions.
+- Remove meaningful conditions or constraints.
+- Change the original information need.
+- Become unnecessarily vague or overly keyword-stuffed.
+
+Do not force zh_natural to differ from the other two variants.
+Naturalness is more important than artificial diversity.
+
+## 6. Validate the Three Variants
+
+Before returning the output, silently check:
+
+1. Do all three variants express the same information need?
+2. Are all important technical details preserved?
+3. Are protected identifiers consistent between zh_full and zh_mixed?
+4. Are the differences between zh_full and zh_mixed limited to
+   terminology replacements and minimal grammatical adjustments?
+5. Does zh_mixed avoid unnecessary English words and phrases?
+6. Does zh_natural resemble a plausible Chinese user query?
+7. Has any variant introduced information absent from the original?
+8. Are all three variants written primarily in Chinese, except when
+   exact technical strings must remain in English?
+
+If any check fails, revise the affected variant before returning it.
+
+## 7. Examples
+
+Example 1:
+
+English:
+Do I have to install a custom ROM if I root?
+
+Output:
+{{
+  "zh_full": "获取 root 权限后，是否必须安装自定义 ROM？",
+  "zh_mixed": "获取 root 权限后，是否必须安装 custom ROM？",
+  "zh_natural": "手机 root 之后一定要刷第三方 ROM 吗？"
+}}
+
+Example 2:
+
+English:
+Good free pdf reader for android that opens the last read page
+
+Output:
+{{
+  "zh_full": "有没有能记住上次阅读位置的免费 Android PDF 阅读器？",
+  "zh_mixed": "有没有能记住上次阅读位置的免费 Android PDF 阅读器？",
+  "zh_natural": "安卓上有没有免费的 PDF 阅读器，下次打开能接着上次的位置看？"
+}}
+
+Example 3:
+
+English:
+Always shows "Local calendar cannot sync with Google calendar. You need a google account."
+
+Output:
+{{
+  "zh_full": "总是显示报错：Local calendar cannot sync with Google calendar. You need a google account.",
+  "zh_mixed": "总是显示报错：Local calendar cannot sync with Google calendar. You need a google account.",
+  "zh_natural": "本地日历一直无法同步到 Google 日历，提示需要 Google 账户。"
+}}
+
+Example 4:
+
+English:
+Can I change the dalvik cache location e.g. with a symbolic link?
+
+Output:
+{{
+  "zh_full": "可以更改 dalvik 缓存的位置吗，例如使用符号链接？",
+  "zh_mixed": "可以更改 dalvik cache 的位置吗，例如使用符号链接？",
+  "zh_natural": "dalvik cache 能换个存放位置吗？比如用软链接。"
+}}
+
+Example 5:
+
+English:
+What is SNS App?
+
+Output:
+{{
+  "zh_full": "SNS 应用是什么？",
+  "zh_mixed": "SNS App 是什么？",
+  "zh_natural": "SNS App 是干什么的？"
+}}
+
+## 8. Output Format
+
+Return ONLY a valid JSON object with exactly these three keys:
+
+{{
+  "zh_full": "...",
+  "zh_mixed": "...",
+  "zh_natural": "..."
+}}
+
+Do not include explanations, reasoning, markdown, or additional keys.
+Escape quotation marks correctly inside JSON strings.
+
+English question title:
+{title}
+"""
+
 
 # Literal technical strings that must survive translation (for the QA report only).
 LITERAL = re.compile(r"[\w./\\-]*\d[\w./\\-]*|[\w-]*[_/\\.][\w./\\-]+|--?[A-Za-z][\w-]*|`[^`]+`|\"[^\"]+\"")
