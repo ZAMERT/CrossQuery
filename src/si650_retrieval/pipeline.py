@@ -13,6 +13,7 @@ from .data import read_qrels, validate
 from .evaluation import evaluate
 from .indexing import Index
 from .io import file_hash, object_hash, read_jsonl, unique, write_json, write_jsonl
+from .reranking import CrossEncoderReranker, RerankPlan, resolve_dense_query
 from .retrieval import rrf
 
 
@@ -65,13 +66,16 @@ def execute(config_path, allow_test=False):
     required_fields = []
     if method in {"bm25", "hybrid"}:
         required_fields.append(config["lexical_query"])
+    dense_query = None
     if method in {"dense", "hybrid"}:
-        required_fields.append(config["dense_query"])
+        dense_query = resolve_dense_query(config)
+        required_fields.append(dense_query)
     reranker = config.get("reranker")
+    plan = RerankPlan.from_config(reranker, top_k) if reranker else None
     if reranker:
-        required_fields.append(reranker["query"])
-        if not 1 <= reranker.get("depth", 100) <= top_k:
-            raise ValueError("Rerank depth must be between 1 and top_k")
+        required_fields.extend(plan.queries.values())
+        if plan.weights.get("dense") and method != "dense":
+            raise ValueError("Dense score fusion requires a dense first stage")
     for q in queries:
         for field in required_fields:
             if not isinstance(q.get(field), str) or not q[field].strip():
@@ -89,14 +93,7 @@ def execute(config_path, allow_test=False):
             if not {q["forum"] for q in queries} <= set(idx.manifest["forums"]):
                 raise ValueError("Index does not cover all query forums")
             indexes[key] = idx
-    model = None
-    if reranker:
-        from sentence_transformers import CrossEncoder
-        if not reranker.get("revision"):
-            raise ValueError("Pin reranker.revision to an immutable model revision")
-        model = CrossEncoder(reranker.get("model", "BAAI/bge-reranker-v2-m3"),
-                             revision=reranker["revision"], device=config.get("device"),
-                             max_length=reranker.get("max_length", 1024), trust_remote_code=False)
+    scorer = CrossEncoderReranker(reranker, plan, config.get("device")) if reranker else None
     docs = unique(corpus, "doc_id")
     forum_ids = {f: sorted(d["doc_id"] for d in corpus if d["forum"] == f)
                  for f in {d["forum"] for d in corpus}}
@@ -112,7 +109,7 @@ def execute(config_path, allow_test=False):
             stage_times["lexical_ms"] = (time.perf_counter() - t) * 1000
         if "dense" in indexes:
             t = time.perf_counter()
-            dense = indexes["dense"].search(query[config["dense_query"]], forum, top_k)
+            dense = indexes["dense"].search(query[dense_query], forum, top_k)
             stage_times["dense_encode_search_ms"] = (time.perf_counter() - t) * 1000
         if method == "random":
             pool = forum_ids[forum]
@@ -125,24 +122,24 @@ def execute(config_path, allow_test=False):
         else:
             hits = lexical if method == "bm25" else dense
         first_stage = list(hits)
-        rerank_scores = {}
-        if model is not None and hits:
+        rerank_scores, rerank_signals = {}, {}
+        if scorer is not None and hits:
             t = time.perf_counter()
-            head = hits[:reranker.get("depth", 100)]
-            pairs = [(query[reranker["query"]], docs[did]["contents"]) for did, _ in head]
-            scores = np.asarray(model.predict(pairs, batch_size=reranker.get("batch_size", 8))).reshape(-1)
-            if len(scores) != len(head) or not np.isfinite(scores).all():
-                raise ValueError("Invalid reranker scores")
-            rerank_scores = {did: float(score) for (did, _), score in zip(head, scores)}
-            head = sorted(head, key=lambda h: -rerank_scores[h[0]])  # Stable ties.
-            hits = head + hits[len(head):]
+            hits, rerank_signals, rerank_timings = scorer.rank(query, hits, docs)
+            if len(rerank_signals) == 1:
+                rerank_scores = next(iter(rerank_signals.values()))
+            if plan.method != "ce" or "queries" in reranker:
+                stage_times.update(rerank_timings)
             stage_times["reranking_ms"] = (time.perf_counter() - t) * 1000
         if any(did not in docs or docs[did]["forum"] != forum for did, _ in hits):
             raise ValueError(f"Retriever returned invalid document for {qid}")
         rankings[qid] = hits
         timings.append({"query_id": qid, "total_ms": (time.perf_counter() - started) * 1000, **stage_times})
-        details.append({"query_id": qid, "first_stage": first_stage, "lexical": lexical,
-                        "dense": dense, "rerank_scores": rerank_scores, "final": hits})
+        row = {"query_id": qid, "first_stage": first_stage, "lexical": lexical,
+               "dense": dense, "rerank_scores": rerank_scores, "final": hits}
+        if plan and (plan.method != "ce" or "queries" in reranker):
+            row["rerank_signals"] = rerank_signals
+        details.append(row)
     summary, per_query = evaluate(queries, qrels, rankings)
     summary["latency"] = {"mean_ms": mean(t["total_ms"] for t in timings),
                           "p95_ms": float(np.percentile([t["total_ms"] for t in timings], 95)),

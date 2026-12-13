@@ -1,0 +1,34 @@
+{
+  "run_id": "v3_p2_quality_dev",
+  "data": "../../data/cqadupstack",
+  "split": "dev",
+  "top_k": 1000,
+  "seed": 650,
+  "output": "../../runs/repro-v3/p2/final/runs/quality",
+  "method": "dense",
+  "dense_index": "../../indexes/cqadupstack_dense",
+  "variants": "../../data/query_variants_v3_back.jsonl",
+  "translation_strategy": "plain",
+  "query_max_length": 256,
+  "device": "cuda",
+  "reranker": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "depth": 50,
+    "queries": {
+      "zh": "zh_natural",
+      "en": "mt_plain_natural"
+    },
+    "score_mode": "sigmoid",
+    "max_length": 1024,
+    "batch_size": 4,
+    "fusion": {
+      "method": "minmax",
+      "weights": {
+        "dense": 0.4,
+        "zh": 0.45,
+        "en": 0.15
+      }
+    }
+  }
+}

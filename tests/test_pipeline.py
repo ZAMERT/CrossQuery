@@ -234,6 +234,50 @@ def test_reranker_preserves_tail_and_trec_order(tmp_path, prepared, monkeypatch)
         assert float(fields[4]) == -int(fields[3])
 
 
+@pytest.mark.parametrize("en_weight", [0, 0.15])
+def test_fused_reranker_uses_plain_translation_and_active_signals(tmp_path, prepared, monkeypatch, en_weight):
+    import types
+
+    data, index = prepared
+    variants = tmp_path / "variants.jsonl"
+    write_jsonl(variants, [{"query_id": q["query_id"], "zh_natural": "中文", "mt_plain_natural": "plain english"}
+                           for q in read_jsonl(data / "queries.jsonl") if q["split"] == "dev"])
+
+    class ControlledIndex:
+        backend = "dense"
+        manifest = {"forums": ["android", "unix"]}
+
+        def __init__(self, *args, **kwargs):
+            pass
+
+        def search(self, text, forum, top_k):
+            assert text == "plain english"
+            return [(f"{forum}:d2", 30), (f"{forum}:d1", 20), (f"{forum}:d3", 10)]
+
+    class ControlledReranker:
+        def __init__(self, *args, **kwargs):
+            pass
+
+        def predict(self, pairs, **kwargs):
+            assert len(pairs) == 2
+            if pairs[0][0] == "中文":
+                return [0.1, 0.9]
+            assert en_weight > 0 and pairs[0][0] == "plain english"
+            return [0.8, 0.2]
+
+    monkeypatch.setattr("si650_retrieval.pipeline.Index", ControlledIndex)
+    monkeypatch.setitem(sys.modules, "sentence_transformers", types.SimpleNamespace(CrossEncoder=ControlledReranker))
+    config = configuration(tmp_path, data, index, method="dense", dense_index=str(index), variants=str(variants),
+                           reranker={"revision": "test-commit", "depth": 2,
+                                     "queries": {"zh": "zh_natural", "en": "mt_plain_natural"},
+                                     "fusion": {"method": "minmax",
+                                                "weights": {"dense": 0.2, "zh": 0.8 - en_weight, "en": en_weight}}})
+    assert execute(config)["macro"]["MRR@10"] == 1
+    for row in read_jsonl(tmp_path / "run/scores.jsonl"):
+        assert set(row["rerank_signals"]) == ({"zh", "en"} if en_weight else {"zh"})
+        assert [did.split(":")[1] for did, _ in row["final"]] == ["d1", "d2", "d3"]
+
+
 def test_dense_adapter_roundtrip_with_controlled_dependencies(tmp_path, prepared, monkeypatch):
     import types
 
