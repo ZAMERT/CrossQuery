@@ -1,0 +1,18 @@
+{
+  "run_id": "v3_dev_hybrid_natural",
+  "data": "../../../../data/cqadupstack",
+  "split": "dev",
+  "top_k": 1000,
+  "seed": 650,
+  "output": "../../runs/dev/hybrid_natural",
+  "method": "hybrid",
+  "lexical_index": "../../../../indexes/cqadupstack_pyserini",
+  "dense_index": "../../../../indexes/cqadupstack_dense",
+  "lexical_query": "mt_plain_natural",
+  "dense_query": "zh_natural",
+  "alpha": 0.5,
+  "rrf_c": 60,
+  "query_max_length": 256,
+  "device": "cuda",
+  "variants": "../../../../data/query_variants_v3_back.jsonl"
+}
