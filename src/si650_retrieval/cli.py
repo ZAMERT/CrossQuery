@@ -1,10 +1,51 @@
 import argparse
 import json
 import sys
+from pathlib import Path
 
 from .data import FORUMS, export_beir, prepare
+from .experiment_catalog import DEFAULT_CATALOG, ExperimentCatalog
 from .indexing import build_index
 from .pipeline import execute
+
+
+def experiment_command(args):
+    if args.action == "run" and args.config:
+        if args.split or args.variant or args.system or args.tag or args.device:
+            raise ValueError("A standalone config specifies its own split, fields, device, and output")
+        return execute(args.config, args.allow_test)
+    catalog = ExperimentCatalog(args.catalog, args.index, args.tag, getattr(args, "device", None))
+    if args.action == "list":
+        print("Variants: " + ", ".join(catalog.settings["variants"]))
+        print("Index profiles: " + ", ".join(catalog.settings["indexes"]))
+        for name in catalog.systems:
+            print(f"{name:20} {catalog.describe(name)} ({catalog.systems[name]['scope']})")
+        return
+    jobs = catalog.select(args.variant, args.system)
+    if args.action == "plan":
+        if (index := catalog.dense_index()) is None:
+            paths = catalog.settings["indexes"][catalog.index]["paths"]
+            print(f"Dense index {catalog.index}: not found ({', '.join(paths)})")
+        else:
+            print(f"Dense index {catalog.index}: {catalog.display(index)}")
+        for variant, name in jobs:
+            state, path = catalog.result(args.split, variant, name)
+            spec = catalog.systems[name]
+            sources = spec.get("sources") or ([spec["source"]] if "source" in spec else [])
+            dependencies = f" · uses {', '.join(sources)}" if sources else ""
+            print(f"{args.split}/{variant}/{name} · {state} · {catalog.display(path)}{dependencies}")
+        return
+    if args.action == "status":
+        print(catalog.table([args.split] if args.split else catalog.settings["splits"], jobs))
+        if args.write_report:
+            print(f"\nReport: {catalog.display(catalog.write_report())}")
+        return
+    if not args.split:
+        raise ValueError("Choose --split dev or --split test, or provide --config")
+    from .experiment_runs import ExperimentRuns
+
+    ExperimentRuns(catalog, args.split, args.allow_test).run(jobs)
+    print(f"Report: {catalog.display(catalog.write_report())}")
 
 
 def main():
@@ -30,6 +71,24 @@ def main():
     run = sub.add_parser("run", help="Retrieve, optionally fuse/rerank, and evaluate")
     run.add_argument("--config", required=True)
     run.add_argument("--allow-test", action="store_true")
+    experiment = sub.add_parser("experiment", help="List, plan, run, and review registered experiments")
+    actions = experiment.add_subparsers(dest="action", required=True)
+    for action, help_text in (("list", "Show registered experiment names"), ("plan", "Preview selected runs"),
+                              ("status", "Show saved metrics and pending runs"), ("run", "Run or resume experiments")):
+        command = actions.add_parser(action, help=help_text)
+        command.add_argument("--catalog", type=Path, default=DEFAULT_CATALOG)
+        command.add_argument("--index", default="bge-m3-2048")
+        command.add_argument("--tag", help="Use a separate output namespace")
+        if action != "list":
+            command.add_argument("--split", choices=("dev", "test"), required=action == "plan")
+            command.add_argument("--variant", choices=("natural", "full", "mixed", "english"), nargs="+")
+            command.add_argument("--system", nargs="+", help="System IDs from experiment list")
+        if action == "run":
+            command.add_argument("--allow-test", action="store_true")
+            command.add_argument("--device", choices=("cpu", "cuda"))
+            command.add_argument("--config", type=Path, help="Run a standalone pipeline JSON config")
+        if action == "status":
+            command.add_argument("--write-report", action="store_true")
     args = parser.parse_args()
     try:
         if args.command == "export":
@@ -40,9 +99,12 @@ def main():
         elif args.command == "index":
             result = build_index(args.corpus, args.output, args.backend, args.model, args.revision,
                                  args.device, args.max_length, args.batch_size)
-        else:
+        elif args.command == "run":
             result = execute(args.config, args.allow_test)
-        print(json.dumps(result, ensure_ascii=False, indent=2))
+        else:
+            result = experiment_command(args)
+        if result is not None:
+            print(json.dumps(result, ensure_ascii=False, indent=2))
     except (ValueError, RuntimeError, ImportError, OSError, KeyError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         raise SystemExit(2) from exc

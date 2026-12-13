@@ -2,6 +2,8 @@
 
 SI650 基础检索 pipeline：数据准备 → BM25 / BGE-M3 → RRF → 可选 reranker → 评估。任务来自 [proposal](SI650_Project_Proposal.pdf)，完整研究设计见 [设计文档](docs/retrieval_pipeline.md)。
 
+正式 v3 dev、test 和小规模探索从[统一实验入口](docs/experiments.md)开始。用 `PYTHONPATH=src python -m si650_retrieval experiment list` 查系统名，使用 `experiment status` 查现有结果。下文保留原始建索引、翻译和旧版复现实验的命令。
+
 已实现 JSONL/BEIR 数据导入、论坛内固定 dev/test 划分、query variant 导入、random/BM25/dense/hybrid 检索、可选 cross-encoder 重排、TREC run、逐查询与论坛 macro 指标，以及配置和产物哈希记录。中文 query 和回译由 `scripts/translate_queries.py` 生成后从文件读取，检索代码本身不调用翻译服务。
 
 **当前进度（2026-11-09）**：dev 集（528 条 query）上的英文参照、translate + BM25、direct CLIR、translate + dense、hybrid 和 random 已全部跑完，结果见下文「当前 dev 结果」。

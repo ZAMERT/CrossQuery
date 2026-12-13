@@ -1,0 +1,54 @@
+{
+  "name": "v3",
+  "project_root": "../..",
+  "data": "data/cqadupstack",
+  "outputs": "runs/experiments",
+  "lexical_index": "indexes/cqadupstack_pyserini",
+  "indexes": {
+    "bge-m3-2048": {"max_length": 2048, "paths": ["indexes/cqadupstack_dense_2048", "indexes/cqadupstack_dense"]},
+    "bge-m3-512": {"max_length": 512, "paths": ["indexes/cqadupstack_dense_512", "indexes/cqadupstack_dense"]}
+  },
+  "splits": {
+    "dev": {"queries": 528, "variants": "data/query_variants_v3_back.jsonl"},
+    "test": {"queries": 2119, "variants": "data/query_variants_v3_test_back.jsonl"}
+  },
+  "variants": {
+    "natural": {"zh": "zh_natural", "en": "mt_plain_natural"},
+    "full": {"zh": "zh_full", "en": "mt_plain_full"},
+    "mixed": {"zh": "zh_mixed", "en": "mt_plain_mixed"},
+    "english": {"en": "en_orig"}
+  },
+  "retrieval": {"top_k": 1000, "seed": 650, "query_max_length": 256, "device": "cuda"},
+  "reranker": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "score_mode": "sigmoid",
+    "max_length": 1024,
+    "batch_size": 4,
+    "block_size": 1024
+  },
+  "systems": {
+    "translate-bm25": {"method": "bm25", "query": "en", "scope": "chinese", "legacy": "bm25_mt_{variant}", "suite_legacy": "bm25_mt"},
+    "dense-direct": {"method": "dense", "query": "zh", "scope": "chinese", "legacy": "dense_zh_{variant}", "suite_legacy": "dense_zh"},
+    "dense-translated": {"method": "dense", "query": "en", "scope": "chinese", "legacy": "dense_mt_{variant}", "suite_legacy": "dense_mt"},
+    "hybrid-rrf": {"method": "rrf", "sources": ["translate-bm25", "dense-direct"], "bm25_weight": 0.5, "c": 60, "scope": "chinese", "legacy": "hybrid_{variant}", "suite_legacy": "hybrid"},
+    "hybrid-rrf-tuned": {"method": "rrf", "sources": ["translate-bm25", "dense-direct"], "bm25_weight": 0.25, "c": 60, "scope": "chinese", "legacy": "hybrid_{variant}_a025", "suite_legacy": "hybrid_a025"},
+    "rerank-chinese": {"method": "rerank", "source": "dense-translated", "depth": 100, "weights": {"dense": 0.55, "zh": 0.45}, "scope": "chinese", "legacy_test": "chinese_ce", "suite_legacy": "chinese_ce"},
+    "crossquery-fast": {"method": "rerank", "source": "dense-translated", "depth": 20, "weights": {"dense": 0.40, "zh": 0.60}, "scope": "chinese", "legacy_test": "fast", "suite_legacy": "fast"},
+    "crossquery-balanced": {"method": "rerank", "source": "dense-translated", "depth": 20, "weights": {"dense": 0.30, "zh": 0.45, "en": 0.25}, "scope": "chinese", "legacy_test": "balanced", "suite_legacy": "balanced"},
+    "crossquery-quality": {"method": "rerank", "source": "dense-translated", "depth": 50, "weights": {"dense": 0.40, "zh": 0.45, "en": 0.15}, "scope": "chinese", "legacy": "../../p2/final/runs/quality", "legacy_test": "quality", "suite_legacy": "quality"},
+    "bm25-english": {"method": "bm25", "query": "en", "scope": "english", "legacy": "bm25_en"},
+    "dense-english": {"method": "dense", "query": "en", "scope": "english", "legacy": "dense_en"},
+    "rerank-english": {"method": "rerank", "source": "dense-english", "depth": 100, "weights": {"dense": 0.50, "en": 0.50}, "batch_size": 16, "scope": "english", "legacy_test": "english_ce"}
+  },
+  "history": {
+    "v3 dev baseline runs": "runs/repro-v3/runs/dev",
+    "P0 scores and ablations": "runs/repro-v3/results/p0_optimization_dev.md",
+    "P1 reranking report": "runs/repro-v3/p1/results/summary.md",
+    "P2 translation strategies": "runs/repro-v3/p2/summary.md",
+    "P2 optimization and latency": "runs/repro-v3/p2/final/summary.md",
+    "Natural test report": "runs/repro-v3/p2/test/summary.md",
+    "Earlier dev runs": "runs/dev",
+    "Earlier local reproduction": "runs/repro-local"
+  }
+}
