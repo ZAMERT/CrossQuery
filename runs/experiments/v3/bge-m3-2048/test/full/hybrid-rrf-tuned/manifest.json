@@ -1,0 +1,127 @@
+{
+  "split": "test",
+  "variant": "full",
+  "experiment": {
+    "method": "rrf",
+    "sources": [
+      "translate-bm25",
+      "dense-direct"
+    ],
+    "bm25_weight": 0.25,
+    "c": 60,
+    "scope": "chinese",
+    "legacy": "hybrid_{variant}_a025",
+    "suite_legacy": "hybrid_a025"
+  },
+  "input_hashes": {
+    "corpus.jsonl": "44cc2bbb5613f28596c95ae509379d02c0165a10b852a0804ef4be2f46822ee1",
+    "queries.jsonl": "657701c3bc77a6256524798f90afe3ea67597be10e4e0a06c153972fb4f7235c",
+    "qrels.tsv": "2fea00ef01cff5702ff769a9aea1b5c12e944c73ccafb18e730475b14654265f",
+    "variants": "e8df3a65adf4788e244e2ad20889ba955510d32cbaa1c583d88a0bf2738cfe5c"
+  },
+  "indexes": {
+    "lexical": {
+      "backend": "pyserini",
+      "corpus_sha256": "44cc2bbb5613f28596c95ae509379d02c0165a10b852a0804ef4be2f46822ee1",
+      "forums": [
+        "android",
+        "programmers",
+        "unix"
+      ],
+      "k1": 0.9,
+      "b": 0.4,
+      "max_length": 2048,
+      "artifacts": {
+        "android/_0.fdm": "6861477ae8120fab68503d39050e2ea260ad1df5983eb9934bfc5e105ec73793",
+        "android/_0.fdt": "7708bba1800659a8c5843053b4d9d82cfcb61bfafeacaa2fc51e306ce2893963",
+        "android/_0.fdx": "2b8896924f46de6c724aa269df8fdbb9ab74e58dc7aa19851cc4dd99e6335fa6",
+        "android/_0.fnm": "c217f894ad91ef2f8f456a983c1810576c6d63bc7deb15403fdea9b3a7b06122",
+        "android/_0.nvd": "ba8225af5f1d175b90be0326d46db2ca44af598abc4607b4aeac18b95e4963ac",
+        "android/_0.nvm": "1b5cd3d0d9a321e7b1a9be13bc2660c6777fa7b675fb6bb87e38bc827f1f681d",
+        "android/_0.si": "60609722e5e6f857029a4f891360aa9c2f1244492c865df472728c363bed4a0b",
+        "android/_0.tvd": "352da66e05ef79f27e0d4efebb92d3cedcf62f596443ed0a6aa309ec5d91a9ed",
+        "android/_0.tvm": "3b5fcb89a91c061139a91223708c1875b1e90a03ac8b201c4a1bd749735f6535",
+        "android/_0.tvx": "3d6d2ab5dc044f384669489e7f61d01dc574baa1585118957552d1ccc080d033",
+        "android/_0_Lucene90_0.dvd": "e79b3e12f337347d90049f3dfceb6b2a940a49d5dd46baddafa98bc9462424c2",
+        "android/_0_Lucene90_0.dvm": "59c2d52f43d052bd8669c52bf24e1a9e3bb6a3ecba87510f238ff03b941087bd",
+        "android/_0_Lucene99_0.doc": "cd3bcd70732e5aef89de6a228601b0aefc04b33a2e2f6baeaba42d26ad5d8c77",
+        "android/_0_Lucene99_0.pos": "a6ad36b7ffaa7abe98437c67b641b6e83f297e94e61caa714c4b7eeb7f9372ab",
+        "android/_0_Lucene99_0.tim": "89da3ec6667b60165ab60c9347fa323a44804d7165b23bb2ace4424aa5bcd396",
+        "android/_0_Lucene99_0.tip": "513838dea2187ea82cabc2cf1e0c6a1eba20bf6e6ad4e9a540279d779bcecbb3",
+        "android/_0_Lucene99_0.tmd": "75bd176bddea029d477b362a60904f40a2b370e5d4feb0b2c95c82de652c5c07",
+        "android/segments_1": "8d8cb134d92763d315355581c2d812f2e7f692b7289dd33f8bcf450a1d08809f",
+        "android/write.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "android_collection/docs.jsonl": "714a8b96343b373ef698719d204525f3c521b91d87e2140b8719763aa3895012",
+        "programmers/_0.fdm": "6317ba73c25a0317d71d61d36a002a8937f0255a5c25f9c23d166cc1ed145fe6",
+        "programmers/_0.fdt": "a060e3551b37a241d9dfdc0afe7cfe163dfe1a5c0e5f5e5a548c02a731243ade",
+        "programmers/_0.fdx": "26ba9bfc04f6f22b928bd6cb9368287be60cb89a30b08618ff92cf27cbdb270e",
+        "programmers/_0.fnm": "1eb8115414e3ad5cd25f39925a09b96c2c2bffec1ca68fbc0c72dea2934d1c99",
+        "programmers/_0.nvd": "2f7088c2576908b4916b826a77f9668bb7bf241d3703acb7d088064846e866db",
+        "programmers/_0.nvm": "6666ac8ee719579f4bd41691c027da14a0e1fc0dc6f4f1164a6e7ab0df5eef88",
+        "programmers/_0.si": "9f00748708e9cd7ac5a878fa53ab195d9265251f4d419cfcc1546287a72c856c",
+        "programmers/_0.tvd": "2d92c58f38ac97c25e3eed8fbf3d901d0d456db6c0641246d456c4f6c4cd6774",
+        "programmers/_0.tvm": "a941942c9bd9b2609e4f87113d8159ebaf524616902888c693c615ab804e6f75",
+        "programmers/_0.tvx": "bb1b224d9ab83d88ede0a982bf70c12b2a2017996867ff4734bda3857a0968b2",
+        "programmers/_0_Lucene90_0.dvd": "181c71762d7b16069e853d47e5f4f680524db89a891cbb13b0b66bf2a64366bf",
+        "programmers/_0_Lucene90_0.dvm": "a6bcb80fedb53461e6adc341cbf7f16132a88477282293f8df508f08f33154f3",
+        "programmers/_0_Lucene99_0.doc": "2028ee67ae7bebaf1cdc13bd3273de60a75d2d55c8548c04d0e423c4ff98ffb3",
+        "programmers/_0_Lucene99_0.pos": "49acb8879224cfc15d2a275ad445b4e4ce6aaa0e71ee468be12cfa21854cbf0e",
+        "programmers/_0_Lucene99_0.tim": "0e574f55c40cea1cd3593dc7771428b896f58a371a0ce2afd86fcb0a272e2640",
+        "programmers/_0_Lucene99_0.tip": "e98fb9ac01d5702d8d771c8414cd7cff8c46b481ba402fc2a94851478b518d74",
+        "programmers/_0_Lucene99_0.tmd": "2950abedc8436770369727e54702cdf0f3af71e4d665817feb12d63d20829e21",
+        "programmers/segments_1": "15915ebe525cd4e672090ae080eb82f119638397077c1e07a24cb6c673d91fd1",
+        "programmers/write.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "programmers_collection/docs.jsonl": "0ca4dcccca17f1e1f060ea66bfaf514132ef8cdb32e181a7d0ea4dd6c3ae335a",
+        "unix/_0.fdm": "331a05dfb893a1b96e67f46b1320d4271a0ac41a0b83aadacee6ce2a846ed2a8",
+        "unix/_0.fdt": "fee5fb87bcc5ab0a13dc7f2c0c834ef5257c00ddd0c7560d3ba812663c1e82f8",
+        "unix/_0.fdx": "9431e44a516d3497c5e5b70f799899d8f8b4296fd5e355fffef6956ffa5a6589",
+        "unix/_0.fnm": "f0350c146477bb53786aeb89dddf0bf58bd13f6bec3ab4c90d4459f94b7af721",
+        "unix/_0.nvd": "e20d08b429186a320b39888bb92d6f87bb1652034ec2a755aa5cd0a30229ad57",
+        "unix/_0.nvm": "0e878ce331c59ad6dd2e8edf72f5f866ba0e6210d35f51272b3da9ca4595642d",
+        "unix/_0.si": "5fcc522f32bc5370e7eb5cd6556a69febf0cfebfc05a2eba32a87a91aa599966",
+        "unix/_0.tvd": "43f674c12e9a66f149e9adf444c8f6972385e0af4dea50c5298f65ae98d69102",
+        "unix/_0.tvm": "4b7310d60d42a4474c1fd4c99001e846b5afa83c56bb3510eb079223ad6f6003",
+        "unix/_0.tvx": "407e5bac35cc8011be568bd544a12facb1d6067efddd7267043cdcbd89c44e78",
+        "unix/_0_Lucene90_0.dvd": "2f4424258894f0a67efb444c6769041fe60040abb6323dfc7ccc953dbf9da161",
+        "unix/_0_Lucene90_0.dvm": "10490fd57b9ad161f26e9142e810c4c363c9b8d2ed2806c09f0c9d7c47ba48dd",
+        "unix/_0_Lucene99_0.doc": "9f4640523d71daa22f8b06135ef20c28f9f4b17c88f88b6ab17c6cb8d9a492a2",
+        "unix/_0_Lucene99_0.pos": "926cc6a164f1a386148a7a9901a688328e43b644e390ebb1f988caa841daf83d",
+        "unix/_0_Lucene99_0.tim": "e2270e7589b4e5bf65afcdec3c12676677511a5bf759921c90159434ed0166b1",
+        "unix/_0_Lucene99_0.tip": "6deae17fbd79dae3ae0c0ae04b12bc556da4c6348ac333aea4a94264d16ea7fb",
+        "unix/_0_Lucene99_0.tmd": "56cc6cea73d81f39e311f9529623ebf975f5d7dcb4a7588b770850f5251039f3",
+        "unix/segments_1": "88fc15dcf4853e3398539740e7da1e9f53b3c2c5be656394f40707eabb7859b1",
+        "unix/write.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "unix_collection/docs.jsonl": "fe8abaec0078e432004db97353c96425060fead3d96c08086196e8ab256f1c13"
+      }
+    },
+    "dense": {
+      "backend": "dense",
+      "corpus_sha256": "44cc2bbb5613f28596c95ae509379d02c0165a10b852a0804ef4be2f46822ee1",
+      "forums": [
+        "android",
+        "programmers",
+        "unix"
+      ],
+      "k1": 0.9,
+      "b": 0.4,
+      "max_length": 2048,
+      "model": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "batch_size": 8,
+      "normalized": true,
+      "index_type": "IndexFlatIP",
+      "artifacts": {
+        "android.faiss": "d7b2b8e87d42b51acbfa374d37af95de4b47d2697da065d5663b499a67dd871f",
+        "android.ids.json": "ed9c8aab4ebcb95979438c40f5023426abf23337a219ef70a036c764da1f4b51",
+        "programmers.faiss": "d63e6ea4b5ae68135a718516c8437c17d59791f86ab4eece0cbcbc460878143a",
+        "programmers.ids.json": "999ef77956246155ff3689a4d6eac9b47968e9a86ea116f8b00af0f928f23aeb",
+        "unix.faiss": "1f4badbf47480aa977232360435651a21363917ccc705d9178adeafac9250635",
+        "unix.ids.json": "c4498313f65454fce8c603530b560a7abb52112b92597077bd9b6d0e9ad94a03"
+      }
+    }
+  },
+  "candidate_scores_sha256": {
+    "translate-bm25": "7bbe323eace41792e5192e86fa2fdd8bb743981214d356a2be4020f9eb7e54b3",
+    "dense-direct": "7a7abb62569cacae1ce2eea028dc2465ed79808c2e7a0ff388107700adaf6def"
+  }
+}
