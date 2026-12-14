@@ -64,7 +64,12 @@ def test_named_runs_share_candidates_and_resume_scores(tmp_path, monkeypatch):
     engine.run(catalog.select(["mixed"], ["crossquery-quality", "crossquery-balanced", "rerank-chinese"]))
     assert len(executed) == 1 and executed[0]["dense_query"] == "mt_plain_mixed"
     assert scored == [("zh_mixed", 50, 50), ("mt_plain_mixed", 50, 50), ("zh_mixed", 100, 50)]
-    assert "mixed | crossquery-quality | complete | 1.0000" in catalog.write_report().read_text()
+    report = catalog.write_report().read_text()
+    assert "mixed | crossquery-quality | complete | 1.0000" in report
+    assert "(dev/mixed/crossquery-quality/metrics.json)" in report
+    assert "(dev/mixed/crossquery-quality/per_query.jsonl)" in report
+    assert "| test | mixed | crossquery-quality | pending | — | — | — | — |" in report
+    assert "Archived analyses" not in report
 
 
 def test_previous_blocks_can_be_resumed_without_modifying_originals(tmp_path):
