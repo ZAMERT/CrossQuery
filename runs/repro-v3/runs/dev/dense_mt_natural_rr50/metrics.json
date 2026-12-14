@@ -1,0 +1,30 @@
+{
+  "query_count": 528,
+  "per_forum": {
+    "android": {
+      "nDCG@10": 0.5323464699205264,
+      "MRR@10": 0.5183224848692475,
+      "Recall@100": 0.8736641456065917
+    },
+    "programmers": {
+      "nDCG@10": 0.4014711265831831,
+      "MRR@10": 0.3896893424036281,
+      "Recall@100": 0.759037851037851
+    },
+    "unix": {
+      "nDCG@10": 0.4290981496087218,
+      "MRR@10": 0.42303627058299953,
+      "Recall@100": 0.7489569425901201
+    }
+  },
+  "macro": {
+    "nDCG@10": 0.45430524870414374,
+    "MRR@10": 0.4436826992852917,
+    "Recall@100": 0.7938863130781876
+  },
+  "latency": {
+    "mean_ms": 1441.293867356094,
+    "p95_ms": 2226.603017900015,
+    "scope": "sequential query processing; excludes model/index loading and offline translation; no warmup"
+  }
+}

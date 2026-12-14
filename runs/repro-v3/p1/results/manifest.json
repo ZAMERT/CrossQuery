@@ -1,0 +1,164 @@
+{
+  "split": "dev",
+  "query_count": 528,
+  "input_hashes": {
+    "corpus.jsonl": "44cc2bbb5613f28596c95ae509379d02c0165a10b852a0804ef4be2f46822ee1",
+    "queries.jsonl": "657701c3bc77a6256524798f90afe3ea67597be10e4e0a06c153972fb4f7235c",
+    "qrels.tsv": "2fea00ef01cff5702ff769a9aea1b5c12e944c73ccafb18e730475b14654265f",
+    "variants": "44f5ffba5282c62f167b3a55f94b2c0e09c750d426dd4590dfecdf98eded29d9"
+  },
+  "dense_source_hashes": {
+    "translated_en": "03f02a9c7ebc280181ac0cc239c6ff51e8846f3f1e4e8a5e2f8a03e1c1540eec",
+    "english_reference": "a7acc9157ef3ca7b4fc272fb0c641e530ac32717ccdf3ea3f136051c2267bb80"
+  },
+  "cached_chinese_ce": {
+    "10": {
+      "run": "dense_mt_natural_rr10",
+      "hash": "79affee2d4aa6b187e33ed7ebfaf30162434fcff69fa852a5f8ac071e3b91758",
+      "config": {
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "query": "zh_natural",
+        "depth": 10,
+        "max_length": 1024,
+        "batch_size": 4
+      }
+    },
+    "20": {
+      "run": "dense_mt_natural_rr20",
+      "hash": "75b9b7bf1d4a3615f1a711a1e2ac67943e417c5ec522386c3a0483ebd8b60933",
+      "config": {
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "query": "zh_natural",
+        "depth": 20,
+        "max_length": 1024,
+        "batch_size": 4
+      }
+    },
+    "50": {
+      "run": "dense_mt_natural_rr50",
+      "hash": "6429fd456a8d2a32bb397d9816d42c7ab5f83568170fca9611ec5143e1e6f48e",
+      "config": {
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "query": "zh_natural",
+        "depth": 50,
+        "max_length": 1024,
+        "batch_size": 4
+      }
+    },
+    "100": {
+      "run": "dense_mt_natural_rr100",
+      "hash": "9c53858c09810d01aaf2ca5a47af1b4ea02b544b4fccf52d8f1db91d037effe7",
+      "config": {
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "query": "zh_natural",
+        "depth": 100,
+        "max_length": 1024,
+        "batch_size": 4
+      }
+    }
+  },
+  "cached_english_ce": {
+    "translated_en": {
+      "config": {
+        "task": "translated_en",
+        "source_run": "v3_dev_dense_mt_natural",
+        "source_scores_sha256": "03f02a9c7ebc280181ac0cc239c6ff51e8846f3f1e4e8a5e2f8a03e1c1540eec",
+        "input_hashes": {
+          "corpus.jsonl": "44cc2bbb5613f28596c95ae509379d02c0165a10b852a0804ef4be2f46822ee1",
+          "queries.jsonl": "657701c3bc77a6256524798f90afe3ea67597be10e4e0a06c153972fb4f7235c",
+          "qrels.tsv": "2fea00ef01cff5702ff769a9aea1b5c12e944c73ccafb18e730475b14654265f",
+          "variants": "44f5ffba5282c62f167b3a55f94b2c0e09c750d426dd4590dfecdf98eded29d9"
+        },
+        "query_field": "mt_plain_natural",
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "max_length": 1024,
+        "depth": 100,
+        "device": "cuda",
+        "activation": "Sigmoid",
+        "batch_size": 16,
+        "block_size": 1024,
+        "dtype": "torch.float32"
+      },
+      "query_count": 528,
+      "pair_count": 52800,
+      "inference_seconds": 1601.097415901022,
+      "scores_sha256": "3478949463395522046c5e209e7e8efc98ee4554dbbe4266bb53c5a64d2df521"
+    },
+    "english_reference": {
+      "config": {
+        "task": "english_reference",
+        "source_run": "v3_dev_dense_en",
+        "source_scores_sha256": "a7acc9157ef3ca7b4fc272fb0c641e530ac32717ccdf3ea3f136051c2267bb80",
+        "input_hashes": {
+          "corpus.jsonl": "44cc2bbb5613f28596c95ae509379d02c0165a10b852a0804ef4be2f46822ee1",
+          "queries.jsonl": "657701c3bc77a6256524798f90afe3ea67597be10e4e0a06c153972fb4f7235c",
+          "qrels.tsv": "2fea00ef01cff5702ff769a9aea1b5c12e944c73ccafb18e730475b14654265f"
+        },
+        "query_field": "en_orig",
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "max_length": 1024,
+        "depth": 100,
+        "device": "cuda",
+        "activation": "Sigmoid",
+        "batch_size": 16,
+        "block_size": 1024,
+        "dtype": "torch.float32"
+      },
+      "query_count": 528,
+      "pair_count": 52800,
+      "inference_seconds": 1618.8624404299626,
+      "scores_sha256": "932031510a62241a34d5f4a716af5db747d080016aa5af471af310e3826bd292"
+    }
+  },
+  "depths": [
+    10,
+    20,
+    50,
+    100
+  ],
+  "dense_weights_percent": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100
+  ],
+  "rrf_constants": [
+    1,
+    10,
+    30,
+    60
+  ],
+  "fixed_reference": {
+    "depth": 100,
+    "method": "minmax",
+    "dense_weight": 0.55
+  },
+  "experiment_count": 2186,
+  "per_query_file": "per_query.csv.gz",
+  "failure_cases_file": "failure_cases.csv",
+  "ce_language_comparison_file": "ce_language_comparison.csv",
+  "bilingual_cases_file": "bilingual_cases.csv"
+}

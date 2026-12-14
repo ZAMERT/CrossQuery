@@ -1,0 +1,77 @@
+{
+  "config": {
+    "run_id": "v3_test_dense_en",
+    "data": "/home/always1020/SI650/Project/data/cqadupstack",
+    "split": "test",
+    "top_k": 1000,
+    "seed": 650,
+    "output": "/home/always1020/SI650/Project/runs/repro-v3/p2/test/dense_en",
+    "method": "dense",
+    "dense_index": "/home/always1020/SI650/Project/indexes/cqadupstack_dense",
+    "dense_query": "en_orig",
+    "query_max_length": 256,
+    "device": "cuda"
+  },
+  "config_sha256": "5446e1305d377c2a92085645fb6ba998d34b0ebf99a18ad0ea2d0f86c5b44af1",
+  "git_commit": "cb14c3dbe0de0101c44d16577da71dd29f75f83e",
+  "source_hashes": {
+    "__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "retrieval.py": "cab579655bbf87c531a3625cd3f908d7633d4e057cf6d7b9fcc93c86f379305b",
+    "data.py": "5a543692d9ebadd2f6328816dea1677d0ae9b75e99ed2b17a12aa7803e5717ca",
+    "cli.py": "e7174d15878da68db0f56537e4c8f028c56819d730af0eaed56236cc6c75e7ad",
+    "evaluation.py": "05a706b8272d0725daa39ce734c6eb171625210fc29c31bd5ffee0ce92862c5b",
+    "indexing.py": "086a966a2bbf683049d27e9df72d6715fc13575ee2c4d8e65781d5eb28a3846d",
+    "io.py": "2cc5d7cb4ee38c24d4e1f74ba0548a49570fbbf5e666e48587060ce3a2f7a796",
+    "__init__.py": "9477da94e437ca0f07b31803070b23477da3593213f567e437db951678448540",
+    "reranking.py": "60133d3665922242db206d9b8f9062d58c0d93dcbd270fe051b624dcfd08f729",
+    "pipeline.py": "e880c428ab4d9680aac092600cf94034af7ebe92f1fb40595c633bf14ca42efd"
+  },
+  "input_hashes": {
+    "corpus.jsonl": "44cc2bbb5613f28596c95ae509379d02c0165a10b852a0804ef4be2f46822ee1",
+    "queries.jsonl": "657701c3bc77a6256524798f90afe3ea67597be10e4e0a06c153972fb4f7235c",
+    "qrels.tsv": "2fea00ef01cff5702ff769a9aea1b5c12e944c73ccafb18e730475b14654265f"
+  },
+  "packages": {
+    "numpy": "2.4.6",
+    "sentence-transformers": "5.7.0",
+    "faiss-cpu": "1.15.1",
+    "pyserini": "1.6.0",
+    "ir-datasets": "0.5.11"
+  },
+  "created_at": "2026-12-13T22:25:26.633778+00:00",
+  "indexes": {
+    "dense": {
+      "backend": "dense",
+      "corpus_sha256": "44cc2bbb5613f28596c95ae509379d02c0165a10b852a0804ef4be2f46822ee1",
+      "forums": [
+        "android",
+        "programmers",
+        "unix"
+      ],
+      "k1": 0.9,
+      "b": 0.4,
+      "max_length": 2048,
+      "model": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "batch_size": 8,
+      "normalized": true,
+      "index_type": "IndexFlatIP",
+      "artifacts": {
+        "android.faiss": "d7b2b8e87d42b51acbfa374d37af95de4b47d2697da065d5663b499a67dd871f",
+        "android.ids.json": "ed9c8aab4ebcb95979438c40f5023426abf23337a219ef70a036c764da1f4b51",
+        "programmers.faiss": "d63e6ea4b5ae68135a718516c8437c17d59791f86ab4eece0cbcbc460878143a",
+        "programmers.ids.json": "999ef77956246155ff3689a4d6eac9b47968e9a86ea116f8b00af0f928f23aeb",
+        "unix.faiss": "1f4badbf47480aa977232360435651a21363917ccc705d9178adeafac9250635",
+        "unix.ids.json": "c4498313f65454fce8c603530b560a7abb52112b92597077bd9b6d0e9ad94a03"
+      }
+    }
+  },
+  "evaluation": "binary positive qrels; linear gain; macro across forums",
+  "outputs": {
+    "timings.jsonl": "3ea44adf40ab52542ec1d2c8ec024b3d4efe5880d180e8650b3449db80177588",
+    "per_query.jsonl": "09a40ae772ad75828711cdd241d8e13cb31aa80e40706311f7217447337c8861",
+    "scores.jsonl": "dfa5780fff771ca7e7f5400979fcfbf9a8eadc0be36a0e1f5be93ba38e9fc9b2",
+    "metrics.json": "781fbc063b86c09b4d165426c2fad343eb95606ab5d11568806502b201cbf543",
+    "run.trec": "d5dc264fd29af9760b656e6413e2e9b63e62ad77225d52050ed1becfd6a516ed"
+  }
+}

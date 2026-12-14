@@ -1,0 +1,29 @@
+{
+  "split": "test",
+  "reranker": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "depth": 100,
+    "queries": {
+      "ce": "en_orig"
+    },
+    "score_mode": "sigmoid",
+    "max_length": 1024,
+    "batch_size": 16,
+    "fusion": {
+      "method": "minmax",
+      "weights": {
+        "dense": 0.5,
+        "ce": 0.5
+      }
+    }
+  },
+  "input_hashes": {
+    "corpus.jsonl": "44cc2bbb5613f28596c95ae509379d02c0165a10b852a0804ef4be2f46822ee1",
+    "queries.jsonl": "657701c3bc77a6256524798f90afe3ea67597be10e4e0a06c153972fb4f7235c",
+    "qrels.tsv": "2fea00ef01cff5702ff769a9aea1b5c12e944c73ccafb18e730475b14654265f"
+  },
+  "source_scores_sha256": "dfa5780fff771ca7e7f5400979fcfbf9a8eadc0be36a0e1f5be93ba38e9fc9b2",
+  "reused_depth": 0,
+  "additional_scores_sha256": "a61b1d748ae839b1f2a0d7609ebd12e183dacd958d7103954b1e6b8017cf05af"
+}

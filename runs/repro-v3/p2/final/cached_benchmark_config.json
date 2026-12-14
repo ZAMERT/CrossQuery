@@ -1,0 +1,153 @@
+{
+  "seed": 650,
+  "sample_per_forum": 10,
+  "warmup_queries": 3,
+  "query_ids": [
+    "programmers:78176",
+    "unix:35929",
+    "programmers:15286",
+    "android:27417",
+    "unix:111355",
+    "programmers:111633",
+    "unix:123652",
+    "android:7237",
+    "programmers:81478",
+    "unix:36540",
+    "unix:125683",
+    "android:52498",
+    "unix:26350",
+    "programmers:110595",
+    "android:65744",
+    "android:24079",
+    "android:78373",
+    "unix:9605",
+    "android:66595",
+    "android:36468",
+    "android:61323",
+    "programmers:189824",
+    "unix:12522",
+    "unix:80437",
+    "programmers:62060",
+    "unix:105220",
+    "programmers:213603",
+    "programmers:188381",
+    "android:21280",
+    "programmers:175561"
+  ],
+  "warmup_ids": [
+    "android:40030",
+    "programmers:136449",
+    "unix:147309"
+  ],
+  "torch_version": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "configs": {
+    "fast": {
+      "run_id": "v3_p2_fast_dev",
+      "data": "../../data/cqadupstack",
+      "split": "dev",
+      "top_k": 1000,
+      "seed": 650,
+      "output": "../../runs/repro-v3/p2/final/runs/fast",
+      "method": "dense",
+      "dense_index": "../../indexes/cqadupstack_dense",
+      "variants": "../../data/query_variants_v3_back.jsonl",
+      "translation_strategy": "plain",
+      "query_max_length": 256,
+      "device": "cuda",
+      "reranker": {
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "depth": 20,
+        "queries": {
+          "zh": "zh_natural",
+          "en": "mt_plain_natural"
+        },
+        "score_mode": "sigmoid",
+        "max_length": 1024,
+        "batch_size": 4,
+        "fusion": {
+          "method": "minmax",
+          "weights": {
+            "dense": 0.4,
+            "zh": 0.6,
+            "en": 0
+          }
+        }
+      }
+    },
+    "balanced": {
+      "run_id": "v3_p2_balanced_dev",
+      "data": "../../data/cqadupstack",
+      "split": "dev",
+      "top_k": 1000,
+      "seed": 650,
+      "output": "../../runs/repro-v3/p2/final/runs/balanced",
+      "method": "dense",
+      "dense_index": "../../indexes/cqadupstack_dense",
+      "variants": "../../data/query_variants_v3_back.jsonl",
+      "translation_strategy": "plain",
+      "query_max_length": 256,
+      "device": "cuda",
+      "reranker": {
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "depth": 20,
+        "queries": {
+          "zh": "zh_natural",
+          "en": "mt_plain_natural"
+        },
+        "score_mode": "sigmoid",
+        "max_length": 1024,
+        "batch_size": 4,
+        "fusion": {
+          "method": "minmax",
+          "weights": {
+            "dense": 0.3,
+            "zh": 0.45,
+            "en": 0.25
+          }
+        }
+      }
+    },
+    "quality": {
+      "run_id": "v3_p2_quality_dev",
+      "data": "../../data/cqadupstack",
+      "split": "dev",
+      "top_k": 1000,
+      "seed": 650,
+      "output": "../../runs/repro-v3/p2/final/runs/quality",
+      "method": "dense",
+      "dense_index": "../../indexes/cqadupstack_dense",
+      "variants": "../../data/query_variants_v3_back.jsonl",
+      "translation_strategy": "plain",
+      "query_max_length": 256,
+      "device": "cuda",
+      "reranker": {
+        "model": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "depth": 50,
+        "queries": {
+          "zh": "zh_natural",
+          "en": "mt_plain_natural"
+        },
+        "score_mode": "sigmoid",
+        "max_length": 1024,
+        "batch_size": 4,
+        "fusion": {
+          "method": "minmax",
+          "weights": {
+            "dense": 0.4,
+            "zh": 0.45,
+            "en": 0.15
+          }
+        }
+      }
+    }
+  },
+  "config_sha256": {
+    "fast": "70ab4da6ffa4b2dc889d81aa2e9abc299f57ca4931a8e7c87af98619c091fcea",
+    "balanced": "964716a6aa9f0800eeb4cda551402f2fa52487eecb372795196a841c83098989",
+    "quality": "dd73f9a05558a11ec8c12bc61a8137eaf70e4cdb291e946f87375a8076c71d03"
+  }
+}

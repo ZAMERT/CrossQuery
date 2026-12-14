@@ -1,0 +1,43 @@
+{
+  "prompt_version": "retrieval-v1",
+  "prompt": "Rewrite this Chinese technical search query as one concise, natural English query that could find an equivalent English technical question. Keep the original operation or question, symptom, environment, negation, uncertainty, limitations, and ambiguity. Use conventional English technical terms where the equivalence is clear. Keep diagnostic strings and identifiers when present, including commands, flags, paths, product names, versions, and exact error messages. Remove conversational filler only. Do not answer the question, give keyword lists, invent diagnostic details or error strings, or add causes, solutions, assumptions, or constraints. Output only the English query.\n\n{text}",
+  "baseline": {
+    "split": "dev",
+    "query_field": "zh_natural",
+    "query_count": 528,
+    "matching_request_hashes": 528,
+    "model": "gemma3:12b",
+    "base_url": "http://127.0.0.1:11434/v1/",
+    "temperature": 0.0,
+    "baseline_prompt": "Translate the following Chinese question into English. Output only the translation.\n\n{text}",
+    "fwd_sha256": "0ffa639f46416036221530f1d272a9c3628aa3e5d3c4d13f184c65bdb2b81869",
+    "plain_sha256": "44f5ffba5282c62f167b3a55f94b2c0e09c750d426dd4590dfecdf98eded29d9",
+    "baseline_cache_sha256": "9ee3b980fcdff405404d171e5335f22815bac1012cc0cab1af370f4585fb01c7",
+    "baseline_digest_recorded_in_v3_cache": false,
+    "local_model": {
+      "ollama_version": "0.40.22",
+      "digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+      "model_parameters": "temperature                    1\ntop_k                          64\ntop_p                          0.95\nstop                           \"<end_of_turn>\"",
+      "model_template": "{{- range $i, $_ := .Messages }}\n{{- $last := eq (len (slice $.Messages $i)) 1 }}\n{{- if or (eq .Role \"user\") (eq .Role \"system\") }}<start_of_turn>user\n{{ .Content }}<end_of_turn>\n{{ if $last }}<start_of_turn>model\n{{ end }}\n{{- else if eq .Role \"assistant\" }}<start_of_turn>model\n{{ .Content }}{{ if not $last }}<end_of_turn>\n{{ end }}\n{{- end }}\n{{- end }}"
+    },
+    "plain_controls": {
+      "android:10118": {
+        "cached": "Does Google Talk on Android also always prompt a disconnection from the server?",
+        "replayed": "Does Google Talk on Android also always prompt a disconnection from the server?",
+        "exact_match": true
+      },
+      "android:10336": {
+        "cached": "Where are the APKs downloaded from the Amazon App Store located?",
+        "replayed": "In which directory are APKs downloaded from the Amazon App Store?",
+        "exact_match": false
+      },
+      "android:10523": {
+        "cached": "How can I mute specific contacts into groups?",
+        "replayed": "How can I mute specific contacts into groups?",
+        "exact_match": true
+      }
+    },
+    "workers": 2
+  },
+  "variant_field": "mt_retrieval_natural"
+}

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "run_id": "v3_dev_random_s5",
+    "data": "../../../../data/cqadupstack",
+    "split": "dev",
+    "top_k": 1000,
+    "seed": 5,
+    "output": "../../runs/dev/random_s5",
+    "method": "random"
+  },
+  "config_sha256": "091562c729508bb2e5c76495dcf9e97f46ebd6ac026401d6d1e98c0df30978c5",
+  "git_commit": "f0e7c5cf1a075f51969d31961daa2cb1532a24c5",
+  "source_hashes": {
+    "__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "retrieval.py": "cab579655bbf87c531a3625cd3f908d7633d4e057cf6d7b9fcc93c86f379305b",
+    "data.py": "5a543692d9ebadd2f6328816dea1677d0ae9b75e99ed2b17a12aa7803e5717ca",
+    "cli.py": "e7174d15878da68db0f56537e4c8f028c56819d730af0eaed56236cc6c75e7ad",
+    "evaluation.py": "05a706b8272d0725daa39ce734c6eb171625210fc29c31bd5ffee0ce92862c5b",
+    "indexing.py": "086a966a2bbf683049d27e9df72d6715fc13575ee2c4d8e65781d5eb28a3846d",
+    "io.py": "2cc5d7cb4ee38c24d4e1f74ba0548a49570fbbf5e666e48587060ce3a2f7a796",
+    "__init__.py": "9477da94e437ca0f07b31803070b23477da3593213f567e437db951678448540",
+    "pipeline.py": "26db52459718c44c3b7d10882a1588cee0e81aee0a19271aea3d2151fca2ef83"
+  },
+  "input_hashes": {
+    "corpus.jsonl": "44cc2bbb5613f28596c95ae509379d02c0165a10b852a0804ef4be2f46822ee1",
+    "queries.jsonl": "657701c3bc77a6256524798f90afe3ea67597be10e4e0a06c153972fb4f7235c",
+    "qrels.tsv": "2fea00ef01cff5702ff769a9aea1b5c12e944c73ccafb18e730475b14654265f"
+  },
+  "packages": {
+    "numpy": "2.4.6",
+    "sentence-transformers": "5.7.0",
+    "faiss-cpu": "1.15.1",
+    "pyserini": "1.6.0",
+    "ir-datasets": "0.5.11"
+  },
+  "created_at": "2026-12-13T01:06:41.976349+00:00",
+  "indexes": {},
+  "evaluation": "binary positive qrels; linear gain; macro across forums",
+  "outputs": {
+    "timings.jsonl": "965564427e0f02ec4f30cb934342fdf73b836dd7a923cafa3c19a5788e930b3a",
+    "per_query.jsonl": "26db0688ebc9a82acc6b6f26099d08e539722f63c0cd7377d1d872f159cf4baf",
+    "scores.jsonl": "9f6e5f638db7681c412cfa9c915c660bb67a502b06c0117254bc7d9d22628386",
+    "metrics.json": "448e039a7b7ab4c2c2b052cab6270e7627e0edb698f7f1e76f565c9c3a3d5bb7",
+    "run.trec": "a67eeda8119a28f331a94cd94049179212638c58b7fb3272175bc06772c3665f"
+  }
+}

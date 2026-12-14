@@ -1,0 +1,86 @@
+{
+  "config": {
+    "run_id": "v3_dev_dense_mt_natural_rr10",
+    "data": "../../../../data/cqadupstack",
+    "split": "dev",
+    "top_k": 1000,
+    "seed": 650,
+    "output": "../../runs/dev/dense_mt_natural_rr10",
+    "method": "dense",
+    "dense_index": "../../../../indexes/cqadupstack_dense",
+    "dense_query": "mt_plain_natural",
+    "query_max_length": 256,
+    "device": "cuda",
+    "variants": "../../../../data/query_variants_v3_back.jsonl",
+    "reranker": {
+      "model": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "query": "zh_natural",
+      "depth": 10,
+      "max_length": 1024,
+      "batch_size": 4
+    }
+  },
+  "config_sha256": "cfc2aa200c4a0463c5a00f7747fd986bc4bb45826c700139bfc12d4e73e056dc",
+  "git_commit": "f0e7c5cf1a075f51969d31961daa2cb1532a24c5",
+  "source_hashes": {
+    "__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "retrieval.py": "cab579655bbf87c531a3625cd3f908d7633d4e057cf6d7b9fcc93c86f379305b",
+    "data.py": "5a543692d9ebadd2f6328816dea1677d0ae9b75e99ed2b17a12aa7803e5717ca",
+    "cli.py": "e7174d15878da68db0f56537e4c8f028c56819d730af0eaed56236cc6c75e7ad",
+    "evaluation.py": "05a706b8272d0725daa39ce734c6eb171625210fc29c31bd5ffee0ce92862c5b",
+    "indexing.py": "086a966a2bbf683049d27e9df72d6715fc13575ee2c4d8e65781d5eb28a3846d",
+    "io.py": "2cc5d7cb4ee38c24d4e1f74ba0548a49570fbbf5e666e48587060ce3a2f7a796",
+    "__init__.py": "9477da94e437ca0f07b31803070b23477da3593213f567e437db951678448540",
+    "pipeline.py": "26db52459718c44c3b7d10882a1588cee0e81aee0a19271aea3d2151fca2ef83"
+  },
+  "input_hashes": {
+    "corpus.jsonl": "44cc2bbb5613f28596c95ae509379d02c0165a10b852a0804ef4be2f46822ee1",
+    "queries.jsonl": "657701c3bc77a6256524798f90afe3ea67597be10e4e0a06c153972fb4f7235c",
+    "qrels.tsv": "2fea00ef01cff5702ff769a9aea1b5c12e944c73ccafb18e730475b14654265f",
+    "variants": "44f5ffba5282c62f167b3a55f94b2c0e09c750d426dd4590dfecdf98eded29d9"
+  },
+  "packages": {
+    "numpy": "2.4.6",
+    "sentence-transformers": "5.7.0",
+    "faiss-cpu": "1.15.1",
+    "pyserini": "1.6.0",
+    "ir-datasets": "0.5.11"
+  },
+  "created_at": "2026-12-13T03:05:11.038534+00:00",
+  "indexes": {
+    "dense": {
+      "backend": "dense",
+      "corpus_sha256": "44cc2bbb5613f28596c95ae509379d02c0165a10b852a0804ef4be2f46822ee1",
+      "forums": [
+        "android",
+        "programmers",
+        "unix"
+      ],
+      "k1": 0.9,
+      "b": 0.4,
+      "max_length": 2048,
+      "model": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "batch_size": 8,
+      "normalized": true,
+      "index_type": "IndexFlatIP",
+      "artifacts": {
+        "android.faiss": "d7b2b8e87d42b51acbfa374d37af95de4b47d2697da065d5663b499a67dd871f",
+        "android.ids.json": "ed9c8aab4ebcb95979438c40f5023426abf23337a219ef70a036c764da1f4b51",
+        "programmers.faiss": "d63e6ea4b5ae68135a718516c8437c17d59791f86ab4eece0cbcbc460878143a",
+        "programmers.ids.json": "999ef77956246155ff3689a4d6eac9b47968e9a86ea116f8b00af0f928f23aeb",
+        "unix.faiss": "1f4badbf47480aa977232360435651a21363917ccc705d9178adeafac9250635",
+        "unix.ids.json": "c4498313f65454fce8c603530b560a7abb52112b92597077bd9b6d0e9ad94a03"
+      }
+    }
+  },
+  "evaluation": "binary positive qrels; linear gain; macro across forums",
+  "outputs": {
+    "timings.jsonl": "ba7b7b478790276f381c3d1cbccc0e73d38a5e235e89d20420c69a87959f5026",
+    "per_query.jsonl": "c7d3f747038255f728158b30786e76203fe7eaebbc15bf5368dea74a2fd1dbb2",
+    "scores.jsonl": "79affee2d4aa6b187e33ed7ebfaf30162434fcff69fa852a5f8ac071e3b91758",
+    "metrics.json": "c0f961eaff011a47649a930ff13f60b0ca5281cb8698d6aea1db76b05375161f",
+    "run.trec": "03a4b9d3049b859e8ca37555cdeedf85a7f8c68db9fe36b2d80894e0c39bb103"
+  }
+}

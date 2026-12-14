@@ -1,0 +1,10 @@
+{
+  "mode": "replay",
+  "depth": 10,
+  "query_count": 528,
+  "source_scores": "runs/repro-v3/runs/dev/dense_mt_natural_rr50/scores.jsonl",
+  "source_scores_sha256": "6429fd456a8d2a32bb397d9816d42c7ab5f83568170fca9611ec5143e1e6f48e",
+  "model": "BAAI/bge-reranker-v2-m3",
+  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "latency": "not measured in replay"
+}
