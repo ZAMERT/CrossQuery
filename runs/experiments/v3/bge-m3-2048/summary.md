@@ -1,67 +1,69 @@
 # v3 · bge-m3-2048 experiment results
 
-| Split | Variant | System | Status | nDCG@10 | MRR@10 | Recall@100 | Location |
+Result links are relative to this report. Use `experiment plan` to see planned output directories.
+
+| Split | Variant | System | Status | nDCG@10 | MRR@10 | Recall@100 | Result files |
 |---|---|---|---|---:|---:|---:|---|
-| dev | natural | translate-bm25 | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/natural/translate-bm25` |
-| dev | natural | dense-direct | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/natural/dense-direct` |
-| dev | natural | dense-translated | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/natural/dense-translated` |
-| dev | natural | hybrid-rrf | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/natural/hybrid-rrf` |
-| dev | natural | hybrid-rrf-tuned | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/natural/hybrid-rrf-tuned` |
-| dev | natural | rerank-chinese | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/natural/rerank-chinese` |
-| dev | natural | crossquery-fast | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/natural/crossquery-fast` |
-| dev | natural | crossquery-balanced | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/natural/crossquery-balanced` |
-| dev | natural | crossquery-quality | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/natural/crossquery-quality` |
-| dev | full | translate-bm25 | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/full/translate-bm25` |
-| dev | full | dense-direct | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/full/dense-direct` |
-| dev | full | dense-translated | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/full/dense-translated` |
-| dev | full | hybrid-rrf | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/full/hybrid-rrf` |
-| dev | full | hybrid-rrf-tuned | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/full/hybrid-rrf-tuned` |
-| dev | full | rerank-chinese | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/full/rerank-chinese` |
-| dev | full | crossquery-fast | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/full/crossquery-fast` |
-| dev | full | crossquery-balanced | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/full/crossquery-balanced` |
-| dev | full | crossquery-quality | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/full/crossquery-quality` |
-| dev | mixed | translate-bm25 | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/mixed/translate-bm25` |
-| dev | mixed | dense-direct | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/mixed/dense-direct` |
-| dev | mixed | dense-translated | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/mixed/dense-translated` |
-| dev | mixed | hybrid-rrf | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/mixed/hybrid-rrf` |
-| dev | mixed | hybrid-rrf-tuned | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/mixed/hybrid-rrf-tuned` |
-| dev | mixed | rerank-chinese | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/mixed/rerank-chinese` |
-| dev | mixed | crossquery-fast | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/mixed/crossquery-fast` |
-| dev | mixed | crossquery-balanced | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/mixed/crossquery-balanced` |
-| dev | mixed | crossquery-quality | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/mixed/crossquery-quality` |
-| dev | english | bm25-english | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/english/bm25-english` |
-| dev | english | dense-english | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/english/dense-english` |
-| dev | english | rerank-english | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/dev/english/rerank-english` |
-| test | natural | translate-bm25 | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/test/natural/translate-bm25` |
-| test | natural | dense-direct | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/test/natural/dense-direct` |
-| test | natural | dense-translated | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/test/natural/dense-translated` |
-| test | natural | hybrid-rrf | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/test/natural/hybrid-rrf` |
-| test | natural | hybrid-rrf-tuned | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/test/natural/hybrid-rrf-tuned` |
-| test | natural | rerank-chinese | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/test/natural/rerank-chinese` |
-| test | natural | crossquery-fast | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/test/natural/crossquery-fast` |
-| test | natural | crossquery-balanced | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/test/natural/crossquery-balanced` |
-| test | natural | crossquery-quality | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/test/natural/crossquery-quality` |
-| test | full | translate-bm25 | complete | 0.2613 | 0.2552 | 0.5586 | [runs/experiments/v3/bge-m3-2048/test/full/translate-bm25](test/full/translate-bm25/metrics.json) |
-| test | full | dense-direct | complete | 0.3555 | 0.3427 | 0.7176 | [runs/experiments/v3/bge-m3-2048/test/full/dense-direct](test/full/dense-direct/metrics.json) |
-| test | full | dense-translated | complete | 0.4042 | 0.3938 | 0.7634 | [runs/experiments/v3/bge-m3-2048/test/full/dense-translated](test/full/dense-translated/metrics.json) |
-| test | full | hybrid-rrf | complete | 0.3540 | 0.3471 | 0.7280 | [runs/experiments/v3/bge-m3-2048/test/full/hybrid-rrf](test/full/hybrid-rrf/metrics.json) |
-| test | full | hybrid-rrf-tuned | complete | 0.3772 | 0.3652 | 0.7317 | [runs/experiments/v3/bge-m3-2048/test/full/hybrid-rrf-tuned](test/full/hybrid-rrf-tuned/metrics.json) |
-| test | full | rerank-chinese | complete | 0.4415 | 0.4300 | 0.7634 | [runs/experiments/v3/bge-m3-2048/test/full/rerank-chinese](test/full/rerank-chinese/metrics.json) |
-| test | full | crossquery-fast | complete | 0.4335 | 0.4245 | 0.7634 | [runs/experiments/v3/bge-m3-2048/test/full/crossquery-fast](test/full/crossquery-fast/metrics.json) |
-| test | full | crossquery-balanced | complete | 0.4332 | 0.4246 | 0.7634 | [runs/experiments/v3/bge-m3-2048/test/full/crossquery-balanced](test/full/crossquery-balanced/metrics.json) |
-| test | full | crossquery-quality | complete | 0.4394 | 0.4283 | 0.7634 | [runs/experiments/v3/bge-m3-2048/test/full/crossquery-quality](test/full/crossquery-quality/metrics.json) |
-| test | mixed | translate-bm25 | complete | 0.2723 | 0.2678 | 0.5763 | [runs/experiments/v3/bge-m3-2048/test/mixed/translate-bm25](test/mixed/translate-bm25/metrics.json) |
-| test | mixed | dense-direct | complete | 0.3874 | 0.3781 | 0.7470 | [runs/experiments/v3/bge-m3-2048/test/mixed/dense-direct](test/mixed/dense-direct/metrics.json) |
-| test | mixed | dense-translated | complete | 0.4065 | 0.3987 | 0.7647 | [runs/experiments/v3/bge-m3-2048/test/mixed/dense-translated](test/mixed/dense-translated/metrics.json) |
-| test | mixed | hybrid-rrf | complete | 0.3691 | 0.3664 | 0.7463 | [runs/experiments/v3/bge-m3-2048/test/mixed/hybrid-rrf](test/mixed/hybrid-rrf/metrics.json) |
-| test | mixed | hybrid-rrf-tuned | complete | 0.3965 | 0.3869 | 0.7585 | [runs/experiments/v3/bge-m3-2048/test/mixed/hybrid-rrf-tuned](test/mixed/hybrid-rrf-tuned/metrics.json) |
-| test | mixed | rerank-chinese | complete | 0.4449 | 0.4376 | 0.7647 | [runs/experiments/v3/bge-m3-2048/test/mixed/rerank-chinese](test/mixed/rerank-chinese/metrics.json) |
-| test | mixed | crossquery-fast | complete | 0.4383 | 0.4337 | 0.7647 | [runs/experiments/v3/bge-m3-2048/test/mixed/crossquery-fast](test/mixed/crossquery-fast/metrics.json) |
-| test | mixed | crossquery-balanced | complete | 0.4378 | 0.4328 | 0.7647 | [runs/experiments/v3/bge-m3-2048/test/mixed/crossquery-balanced](test/mixed/crossquery-balanced/metrics.json) |
-| test | mixed | crossquery-quality | complete | 0.4433 | 0.4359 | 0.7647 | [runs/experiments/v3/bge-m3-2048/test/mixed/crossquery-quality](test/mixed/crossquery-quality/metrics.json) |
-| test | english | bm25-english | complete | 0.3068 | 0.3071 | 0.5872 | [runs/experiments/v3/bge-m3-2048/test/english/bm25-english](test/english/bm25-english/metrics.json) |
-| test | english | dense-english | complete | 0.4195 | 0.4131 | 0.7753 | [runs/experiments/v3/bge-m3-2048/test/english/dense-english](test/english/dense-english/metrics.json) |
-| test | english | rerank-english | pending | — | — | — | `runs/experiments/v3/bge-m3-2048/test/english/rerank-english` |
+| dev | natural | translate-bm25 | saved | 0.2735 | 0.2662 | 0.5727 | [runs/repro-v3/runs/dev/bm25_mt_natural/metrics.json](../../../repro-v3/runs/dev/bm25_mt_natural/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/bm25_mt_natural/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/bm25_mt_natural/manifest.json) |
+| dev | natural | dense-direct | saved | 0.3890 | 0.3735 | 0.7507 | [runs/repro-v3/runs/dev/dense_zh_natural/metrics.json](../../../repro-v3/runs/dev/dense_zh_natural/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/dense_zh_natural/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/dense_zh_natural/manifest.json) |
+| dev | natural | dense-translated | saved | 0.4269 | 0.4162 | 0.7939 | [runs/repro-v3/runs/dev/dense_mt_natural/metrics.json](../../../repro-v3/runs/dev/dense_mt_natural/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/dense_mt_natural/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/dense_mt_natural/manifest.json) |
+| dev | natural | hybrid-rrf | saved | 0.3698 | 0.3629 | 0.7653 | [runs/repro-v3/runs/dev/hybrid_natural/metrics.json](../../../repro-v3/runs/dev/hybrid_natural/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/hybrid_natural/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/hybrid_natural/manifest.json) |
+| dev | natural | hybrid-rrf-tuned | complete | 0.4020 | 0.3919 | 0.7710 | [runs/experiments/v3/bge-m3-2048/dev/natural/hybrid-rrf-tuned/metrics.json](dev/natural/hybrid-rrf-tuned/metrics.json) · [per_query.jsonl](dev/natural/hybrid-rrf-tuned/per_query.jsonl) · [manifest.json](dev/natural/hybrid-rrf-tuned/manifest.json) |
+| dev | natural | rerank-chinese | pending | — | — | — | — |
+| dev | natural | crossquery-fast | pending | — | — | — | — |
+| dev | natural | crossquery-balanced | pending | — | — | — | — |
+| dev | natural | crossquery-quality | pending | — | — | — | — |
+| dev | full | translate-bm25 | saved | 0.3002 | 0.2979 | 0.5685 | [runs/repro-v3/runs/dev/bm25_mt_full/metrics.json](../../../repro-v3/runs/dev/bm25_mt_full/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/bm25_mt_full/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/bm25_mt_full/manifest.json) |
+| dev | full | dense-direct | saved | 0.3904 | 0.3758 | 0.7392 | [runs/repro-v3/runs/dev/dense_zh_full/metrics.json](../../../repro-v3/runs/dev/dense_zh_full/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/dense_zh_full/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/dense_zh_full/manifest.json) |
+| dev | full | dense-translated | saved | 0.4373 | 0.4254 | 0.7954 | [runs/repro-v3/runs/dev/dense_mt_full/metrics.json](../../../repro-v3/runs/dev/dense_mt_full/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/dense_mt_full/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/dense_mt_full/manifest.json) |
+| dev | full | hybrid-rrf | saved | 0.3859 | 0.3837 | 0.7533 | [runs/repro-v3/runs/dev/hybrid_full/metrics.json](../../../repro-v3/runs/dev/hybrid_full/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/hybrid_full/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/hybrid_full/manifest.json) |
+| dev | full | hybrid-rrf-tuned | complete | 0.4047 | 0.3941 | 0.7658 | [runs/experiments/v3/bge-m3-2048/dev/full/hybrid-rrf-tuned/metrics.json](dev/full/hybrid-rrf-tuned/metrics.json) · [per_query.jsonl](dev/full/hybrid-rrf-tuned/per_query.jsonl) · [manifest.json](dev/full/hybrid-rrf-tuned/manifest.json) |
+| dev | full | rerank-chinese | pending | — | — | — | — |
+| dev | full | crossquery-fast | pending | — | — | — | — |
+| dev | full | crossquery-balanced | pending | — | — | — | — |
+| dev | full | crossquery-quality | pending | — | — | — | — |
+| dev | mixed | translate-bm25 | saved | 0.3099 | 0.3058 | 0.5939 | [runs/repro-v3/runs/dev/bm25_mt_mixed/metrics.json](../../../repro-v3/runs/dev/bm25_mt_mixed/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/bm25_mt_mixed/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/bm25_mt_mixed/manifest.json) |
+| dev | mixed | dense-direct | saved | 0.4282 | 0.4171 | 0.7884 | [runs/repro-v3/runs/dev/dense_zh_mixed/metrics.json](../../../repro-v3/runs/dev/dense_zh_mixed/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/dense_zh_mixed/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/dense_zh_mixed/manifest.json) |
+| dev | mixed | dense-translated | saved | 0.4480 | 0.4361 | 0.7974 | [runs/repro-v3/runs/dev/dense_mt_mixed/metrics.json](../../../repro-v3/runs/dev/dense_mt_mixed/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/dense_mt_mixed/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/dense_mt_mixed/manifest.json) |
+| dev | mixed | hybrid-rrf | saved | 0.4085 | 0.4063 | 0.7895 | [runs/repro-v3/runs/dev/hybrid_mixed/metrics.json](../../../repro-v3/runs/dev/hybrid_mixed/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/hybrid_mixed/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/hybrid_mixed/manifest.json) |
+| dev | mixed | hybrid-rrf-tuned | complete | 0.4291 | 0.4192 | 0.8059 | [runs/experiments/v3/bge-m3-2048/dev/mixed/hybrid-rrf-tuned/metrics.json](dev/mixed/hybrid-rrf-tuned/metrics.json) · [per_query.jsonl](dev/mixed/hybrid-rrf-tuned/per_query.jsonl) · [manifest.json](dev/mixed/hybrid-rrf-tuned/manifest.json) |
+| dev | mixed | rerank-chinese | pending | — | — | — | — |
+| dev | mixed | crossquery-fast | pending | — | — | — | — |
+| dev | mixed | crossquery-balanced | pending | — | — | — | — |
+| dev | mixed | crossquery-quality | pending | — | — | — | — |
+| dev | english | bm25-english | saved | 0.3314 | 0.3329 | 0.6238 | [runs/repro-v3/runs/dev/bm25_en/metrics.json](../../../repro-v3/runs/dev/bm25_en/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/bm25_en/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/bm25_en/manifest.json) |
+| dev | english | dense-english | saved | 0.4564 | 0.4509 | 0.7963 | [runs/repro-v3/runs/dev/dense_en/metrics.json](../../../repro-v3/runs/dev/dense_en/metrics.json) · [per_query.jsonl](../../../repro-v3/runs/dev/dense_en/per_query.jsonl) · [manifest.json](../../../repro-v3/runs/dev/dense_en/manifest.json) |
+| dev | english | rerank-english | pending | — | — | — | — |
+| test | natural | translate-bm25 | saved | 0.2427 | 0.2354 | 0.5562 | [runs/experiments/v3/bge-m3-2048/test/natural/translate-bm25/metrics.json](test/natural/translate-bm25/metrics.json) · [per_query.jsonl](test/natural/translate-bm25/per_query.jsonl) · [manifest.json](test/natural/translate-bm25/manifest.json) |
+| test | natural | dense-direct | saved | 0.3635 | 0.3498 | 0.7183 | [runs/experiments/v3/bge-m3-2048/test/natural/dense-direct/metrics.json](test/natural/dense-direct/metrics.json) · [per_query.jsonl](test/natural/dense-direct/per_query.jsonl) · [manifest.json](test/natural/dense-direct/manifest.json) |
+| test | natural | dense-translated | saved | 0.3990 | 0.3855 | 0.7609 | [runs/experiments/v3/bge-m3-2048/test/natural/dense-translated/metrics.json](test/natural/dense-translated/metrics.json) · [per_query.jsonl](test/natural/dense-translated/per_query.jsonl) · [manifest.json](test/natural/dense-translated/manifest.json) |
+| test | natural | hybrid-rrf | pending | — | — | — | — |
+| test | natural | hybrid-rrf-tuned | pending | — | — | — | — |
+| test | natural | rerank-chinese | saved | 0.4331 | 0.4233 | 0.7609 | [runs/experiments/v3/bge-m3-2048/test/natural/rerank-chinese/metrics.json](test/natural/rerank-chinese/metrics.json) · [per_query.jsonl](test/natural/rerank-chinese/per_query.jsonl) · [manifest.json](test/natural/rerank-chinese/manifest.json) |
+| test | natural | crossquery-fast | saved | 0.4288 | 0.4209 | 0.7609 | [runs/experiments/v3/bge-m3-2048/test/natural/crossquery-fast/metrics.json](test/natural/crossquery-fast/metrics.json) · [per_query.jsonl](test/natural/crossquery-fast/per_query.jsonl) · [manifest.json](test/natural/crossquery-fast/manifest.json) |
+| test | natural | crossquery-balanced | saved | 0.4272 | 0.4191 | 0.7609 | [runs/experiments/v3/bge-m3-2048/test/natural/crossquery-balanced/metrics.json](test/natural/crossquery-balanced/metrics.json) · [per_query.jsonl](test/natural/crossquery-balanced/per_query.jsonl) · [manifest.json](test/natural/crossquery-balanced/manifest.json) |
+| test | natural | crossquery-quality | saved | 0.4325 | 0.4224 | 0.7609 | [runs/experiments/v3/bge-m3-2048/test/natural/crossquery-quality/metrics.json](test/natural/crossquery-quality/metrics.json) · [per_query.jsonl](test/natural/crossquery-quality/per_query.jsonl) · [manifest.json](test/natural/crossquery-quality/manifest.json) |
+| test | full | translate-bm25 | complete | 0.2613 | 0.2552 | 0.5586 | [runs/experiments/v3/bge-m3-2048/test/full/translate-bm25/metrics.json](test/full/translate-bm25/metrics.json) · [per_query.jsonl](test/full/translate-bm25/per_query.jsonl) · [manifest.json](test/full/translate-bm25/manifest.json) |
+| test | full | dense-direct | complete | 0.3555 | 0.3427 | 0.7176 | [runs/experiments/v3/bge-m3-2048/test/full/dense-direct/metrics.json](test/full/dense-direct/metrics.json) · [per_query.jsonl](test/full/dense-direct/per_query.jsonl) · [manifest.json](test/full/dense-direct/manifest.json) |
+| test | full | dense-translated | complete | 0.4042 | 0.3938 | 0.7634 | [runs/experiments/v3/bge-m3-2048/test/full/dense-translated/metrics.json](test/full/dense-translated/metrics.json) · [per_query.jsonl](test/full/dense-translated/per_query.jsonl) · [manifest.json](test/full/dense-translated/manifest.json) |
+| test | full | hybrid-rrf | complete | 0.3540 | 0.3471 | 0.7280 | [runs/experiments/v3/bge-m3-2048/test/full/hybrid-rrf/metrics.json](test/full/hybrid-rrf/metrics.json) · [per_query.jsonl](test/full/hybrid-rrf/per_query.jsonl) · [manifest.json](test/full/hybrid-rrf/manifest.json) |
+| test | full | hybrid-rrf-tuned | complete | 0.3772 | 0.3652 | 0.7317 | [runs/experiments/v3/bge-m3-2048/test/full/hybrid-rrf-tuned/metrics.json](test/full/hybrid-rrf-tuned/metrics.json) · [per_query.jsonl](test/full/hybrid-rrf-tuned/per_query.jsonl) · [manifest.json](test/full/hybrid-rrf-tuned/manifest.json) |
+| test | full | rerank-chinese | complete | 0.4415 | 0.4300 | 0.7634 | [runs/experiments/v3/bge-m3-2048/test/full/rerank-chinese/metrics.json](test/full/rerank-chinese/metrics.json) · [per_query.jsonl](test/full/rerank-chinese/per_query.jsonl) · [manifest.json](test/full/rerank-chinese/manifest.json) |
+| test | full | crossquery-fast | complete | 0.4335 | 0.4245 | 0.7634 | [runs/experiments/v3/bge-m3-2048/test/full/crossquery-fast/metrics.json](test/full/crossquery-fast/metrics.json) · [per_query.jsonl](test/full/crossquery-fast/per_query.jsonl) · [manifest.json](test/full/crossquery-fast/manifest.json) |
+| test | full | crossquery-balanced | complete | 0.4332 | 0.4246 | 0.7634 | [runs/experiments/v3/bge-m3-2048/test/full/crossquery-balanced/metrics.json](test/full/crossquery-balanced/metrics.json) · [per_query.jsonl](test/full/crossquery-balanced/per_query.jsonl) · [manifest.json](test/full/crossquery-balanced/manifest.json) |
+| test | full | crossquery-quality | complete | 0.4394 | 0.4283 | 0.7634 | [runs/experiments/v3/bge-m3-2048/test/full/crossquery-quality/metrics.json](test/full/crossquery-quality/metrics.json) · [per_query.jsonl](test/full/crossquery-quality/per_query.jsonl) · [manifest.json](test/full/crossquery-quality/manifest.json) |
+| test | mixed | translate-bm25 | complete | 0.2723 | 0.2678 | 0.5763 | [runs/experiments/v3/bge-m3-2048/test/mixed/translate-bm25/metrics.json](test/mixed/translate-bm25/metrics.json) · [per_query.jsonl](test/mixed/translate-bm25/per_query.jsonl) · [manifest.json](test/mixed/translate-bm25/manifest.json) |
+| test | mixed | dense-direct | complete | 0.3874 | 0.3781 | 0.7470 | [runs/experiments/v3/bge-m3-2048/test/mixed/dense-direct/metrics.json](test/mixed/dense-direct/metrics.json) · [per_query.jsonl](test/mixed/dense-direct/per_query.jsonl) · [manifest.json](test/mixed/dense-direct/manifest.json) |
+| test | mixed | dense-translated | complete | 0.4065 | 0.3987 | 0.7647 | [runs/experiments/v3/bge-m3-2048/test/mixed/dense-translated/metrics.json](test/mixed/dense-translated/metrics.json) · [per_query.jsonl](test/mixed/dense-translated/per_query.jsonl) · [manifest.json](test/mixed/dense-translated/manifest.json) |
+| test | mixed | hybrid-rrf | complete | 0.3691 | 0.3664 | 0.7463 | [runs/experiments/v3/bge-m3-2048/test/mixed/hybrid-rrf/metrics.json](test/mixed/hybrid-rrf/metrics.json) · [per_query.jsonl](test/mixed/hybrid-rrf/per_query.jsonl) · [manifest.json](test/mixed/hybrid-rrf/manifest.json) |
+| test | mixed | hybrid-rrf-tuned | complete | 0.3965 | 0.3869 | 0.7585 | [runs/experiments/v3/bge-m3-2048/test/mixed/hybrid-rrf-tuned/metrics.json](test/mixed/hybrid-rrf-tuned/metrics.json) · [per_query.jsonl](test/mixed/hybrid-rrf-tuned/per_query.jsonl) · [manifest.json](test/mixed/hybrid-rrf-tuned/manifest.json) |
+| test | mixed | rerank-chinese | complete | 0.4449 | 0.4376 | 0.7647 | [runs/experiments/v3/bge-m3-2048/test/mixed/rerank-chinese/metrics.json](test/mixed/rerank-chinese/metrics.json) · [per_query.jsonl](test/mixed/rerank-chinese/per_query.jsonl) · [manifest.json](test/mixed/rerank-chinese/manifest.json) |
+| test | mixed | crossquery-fast | complete | 0.4383 | 0.4337 | 0.7647 | [runs/experiments/v3/bge-m3-2048/test/mixed/crossquery-fast/metrics.json](test/mixed/crossquery-fast/metrics.json) · [per_query.jsonl](test/mixed/crossquery-fast/per_query.jsonl) · [manifest.json](test/mixed/crossquery-fast/manifest.json) |
+| test | mixed | crossquery-balanced | complete | 0.4378 | 0.4328 | 0.7647 | [runs/experiments/v3/bge-m3-2048/test/mixed/crossquery-balanced/metrics.json](test/mixed/crossquery-balanced/metrics.json) · [per_query.jsonl](test/mixed/crossquery-balanced/per_query.jsonl) · [manifest.json](test/mixed/crossquery-balanced/manifest.json) |
+| test | mixed | crossquery-quality | complete | 0.4433 | 0.4359 | 0.7647 | [runs/experiments/v3/bge-m3-2048/test/mixed/crossquery-quality/metrics.json](test/mixed/crossquery-quality/metrics.json) · [per_query.jsonl](test/mixed/crossquery-quality/per_query.jsonl) · [manifest.json](test/mixed/crossquery-quality/manifest.json) |
+| test | english | bm25-english | pending | — | — | — | — |
+| test | english | dense-english | saved | 0.4195 | 0.4131 | 0.7753 | [runs/repro-v3/p2/test/dense_en/metrics.json](../../../repro-v3/p2/test/dense_en/metrics.json) · [per_query.jsonl](../../../repro-v3/p2/test/dense_en/per_query.jsonl) · [manifest.json](../../../repro-v3/p2/test/dense_en/manifest.json) |
+| test | english | rerank-english | saved | 0.4426 | 0.4358 | 0.7753 | [runs/repro-v3/p2/test/english_ce/metrics.json](../../../repro-v3/p2/test/english_ce/metrics.json) · [per_query.jsonl](../../../repro-v3/p2/test/english_ce/per_query.jsonl) · [manifest.json](../../../repro-v3/p2/test/english_ce/manifest.json) |
 
 ## Archived analyses
 

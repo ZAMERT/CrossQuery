@@ -19,5 +19,6 @@ logs/
 outputs/
 **/**.sbatch
 runs/
+docs/full_mixed_test_**
 
 # Keep reviewed tables and figures under reports/ for version control.
