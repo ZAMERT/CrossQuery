@@ -1,0 +1,34 @@
+{
+  "split": "test",
+  "query_count": 2119,
+  "top_k": 1000,
+  "seed": 650,
+  "data": "../../data/cqadupstack",
+  "variants": "../../data/query_variants_v3_test_back.jsonl",
+  "lexical_index": "../../indexes/cqadupstack_pyserini",
+  "dense_index": "../../indexes/cqadupstack_dense_2048",
+  "output": "../../runs/repro-v3/p2/test_variants_2048",
+  "device": "cuda",
+  "query_max_length": 256,
+  "hybrid": {
+    "rrf_c": 60,
+    "bm25_weights": {
+      "hybrid": 0.5,
+      "hybrid_a025": 0.25
+    }
+  },
+  "reranker": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "score_mode": "sigmoid",
+    "max_length": 1024,
+    "batch_size": 4,
+    "block_size": 1024
+  },
+  "presets": {
+    "chinese_ce": {"depth": 100, "weights": {"dense": 0.55, "zh": 0.45, "en": 0}},
+    "fast": {"depth": 20, "weights": {"dense": 0.4, "zh": 0.6, "en": 0}},
+    "balanced": {"depth": 20, "weights": {"dense": 0.30, "zh": 0.45, "en": 0.25}},
+    "quality": {"depth": 50, "weights": {"dense": 0.40, "zh": 0.45, "en": 0.15}}
+  }
+}
