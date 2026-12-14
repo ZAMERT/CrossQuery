@@ -40,6 +40,12 @@ def experiment_command(args):
         if args.write_report:
             print(f"\nReport: {catalog.display(catalog.write_report())}")
         return
+    if args.action == "import":
+        from .experiment_import import import_results
+
+        count = import_results(catalog, args.source, [args.split] if args.split else catalog.settings["splits"], jobs)
+        print(f"Imported {count} result(s). Report: {catalog.display(catalog.write_report())}")
+        return
     if not args.split:
         raise ValueError("Choose --split dev or --split test, or provide --config")
     from .experiment_runs import ExperimentRuns
@@ -71,10 +77,11 @@ def main():
     run = sub.add_parser("run", help="Retrieve, optionally fuse/rerank, and evaluate")
     run.add_argument("--config", required=True)
     run.add_argument("--allow-test", action="store_true")
-    experiment = sub.add_parser("experiment", help="List, plan, run, and review registered experiments")
+    experiment = sub.add_parser("experiment", help="List, plan, run, import, and review experiments")
     actions = experiment.add_subparsers(dest="action", required=True)
     for action, help_text in (("list", "Show registered experiment names"), ("plan", "Preview selected runs"),
-                              ("status", "Show saved metrics and pending runs"), ("run", "Run or resume experiments")):
+                              ("status", "Show saved metrics and pending runs"), ("run", "Run or resume experiments"),
+                              ("import", "Validate and import results from another machine")):
         command = actions.add_parser(action, help=help_text)
         command.add_argument("--catalog", type=Path, default=DEFAULT_CATALOG)
         command.add_argument("--index", default="bge-m3-2048")
@@ -89,6 +96,8 @@ def main():
             command.add_argument("--config", type=Path, help="Run a standalone pipeline JSON config")
         if action == "status":
             command.add_argument("--write-report", action="store_true")
+        if action == "import":
+            command.add_argument("--source", type=Path, required=True, help="Extracted result directory")
     args = parser.parse_args()
     try:
         if args.command == "export":

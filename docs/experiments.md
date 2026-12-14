@@ -11,7 +11,7 @@ python -m si650_retrieval experiment status --split test
 python -m si650_retrieval experiment plan --split test --variant full mixed
 ```
 
-`list` 查系统名和参数。`plan` 显示会跑什么、输出在哪、依赖哪个检索结果。`status` 显示已有指标、待跑项和可继续的旧缓存。加 `--write-report` 可以刷新 Markdown 总表。
+`list` 查系统名和参数。`plan` 显示会跑什么、输出在哪、依赖哪个检索结果。`status` 显示已有指标、待跑项和可继续的旧缓存。加 `--write-report` 可以刷新 Markdown 总表。总表的 `Result files` 只列已完成的文件，待跑项的预定目录在 `plan` 里查。
 
 ## 常用命令
 
@@ -34,6 +34,30 @@ python -m si650_retrieval experiment run --split test --variant full mixed --all
 队友拉取这版代码后，实验入口、参数表和 v3 test 回译都来自仓库。在各自机器上放好 `data/cqadupstack/` 下的 prepared corpus、queries 和 qrels，以及 `indexes/cqadupstack_pyserini/` 和选定的 dense 索引。拿到共享的 2048-token 索引时，解压到仓库根目录下的 `indexes/cqadupstack_dense_2048/`。在已有 CUDA PyTorch 和 Java 21 的环境中，检索依赖可用 `python -m pip install -e '.[dense,lucene]'` 补齐。
 
 重排会自动准备对应的 dense 候选。同一查询组的多个重排系统共享 CE 分数；分块缓存支持重复原命令续跑。程序能读取历史结果，也能把旧 natural RR100 的已完成分块复制到新的缓存后接着算。若旧命令还在终端里跑，让它完成后再调用统一入口查看结果。
+
+## 汇总队友的结果
+
+队友只需回传每项结果目录里的 `metrics.json`、`per_query.jsonl` 和 `manifest.json`，保留 `full/<system>/`、`mixed/<system>/` 这两层目录。旧的 full/mixed 启动脚本也可导入，用它跑时一并回传这组的检索 manifest，供 RRF 和重排核对候选来源。
+
+如果队友用统一入口跑完了两组，可以从仓库根目录打包这三种文件：
+
+```bash
+base=runs/experiments/v3/bge-m3-2048/test
+find "$base/full" "$base/mixed" -mindepth 2 -maxdepth 2 -type f \
+  \( -name metrics.json -o -name per_query.jsonl -o -name manifest.json \) -print0 |
+  tar -czf full-mixed-results.tar.gz --null -T -
+```
+
+只跑一组时，`find` 只保留对应目录。在自己的仓库里解包并导入：
+
+```bash
+mkdir -p outputs/team-results
+tar -xzf /path/to/full-mixed-results.tar.gz -C outputs/team-results
+PYTHONPATH=src python -m si650_retrieval experiment import \
+  --source outputs/team-results --split test --variant full mixed
+```
+
+导入时核对数据、查询覆盖、索引版本和参数，并刷新统一总表。主表里的 `imported` 项可点开看指标。队友用 512-token 索引时，加 `--index bge-m3-512`，结果进入 512 的总表。已经有不同结果的同名实验可加 `--tag <名称>` 单独汇总。
 
 ## 新探索和结果目录
 
@@ -60,6 +84,8 @@ runs/experiments/v3/<index>/
 ```
 
 同一配置在新目录里的结果显示为 `complete`，已有的可复用结果显示为 `saved`，识别到旧的重排分块则显示为 `resumable`。已有结果仍可在原目录定位，统一总表会列出路径。旧版入口及 P0、P1、P2 分析命令保留在原目录，便于复现当时的运行方式。移交给队友时优先同步本页和代码，然后共享对应索引及缺少的数据。
+
+已迁入统一目录的旧结果保留 `saved` 状态与原始 manifest，原目录的兼容软链接指向同一份结果。
 
 | 查什么 | 从哪里找 |
 |---|---|

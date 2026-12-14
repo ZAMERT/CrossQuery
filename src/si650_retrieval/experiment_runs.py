@@ -10,7 +10,7 @@ from types import SimpleNamespace
 
 from .data import read_qrels
 from .evaluation import evaluate
-from .experiment_catalog import read_json
+from .experiment_catalog import read_json, same_index
 from .io import file_hash, read_jsonl, unique, write_jsonl
 from .pipeline import execute
 from .reranking import CrossEncoderReranker, RerankPlan, resolve_dense_query
@@ -63,8 +63,9 @@ class ExperimentRuns:
             raise ValueError(f"Inputs have changed for saved run {path}. Use a new --tag.")
         if read_json(path / "metrics.json").get("query_count") != len(self.queries):
             raise ValueError(f"Incomplete query coverage in {path}")
-        for key, index in manifest.get("indexes", {}).items():
-            if key in self.indexes and index != self.indexes[key]:
+        provenance = read_json(path / "import.json") if state == "imported" else manifest
+        for key, index in provenance.get("indexes", {}).items():
+            if key in self.indexes and not same_index(self.indexes[key], index):
                 raise ValueError(f"Index has changed for saved run {path}. Use a new --tag or restore the original index.")
         if state == "complete" and "experiment" in manifest:
             if manifest["experiment"] != self.catalog.systems[name]:
@@ -76,7 +77,12 @@ class ExperimentRuns:
                 if stored != {**current, "batch_size": batch} or manifest.get("device") != self.catalog.device:
                     raise ValueError(f"Reranker settings changed for {path}. Use a new --tag.")
         if state == "complete" and self.catalog.systems[name]["method"] in ("bm25", "dense"):
-            if manifest.get("config") != self.retrieval_config(variant, name, path):
+            current = self.retrieval_config(variant, name, path)
+            saved = manifest.get("config", {})
+            reusable = (path / "scores.jsonl").is_file()
+            fields = ("method", "split", "seed", "top_k", "dense_query", "lexical_query", "query_max_length")
+            matches = saved == current if reusable else all(saved.get(k) == current.get(k) for k in fields)
+            if not matches:
                 raise ValueError(f"Configuration changed for {path}. Use a new --tag.")
         return path, manifest
 
@@ -99,9 +105,9 @@ class ExperimentRuns:
                           query_max_length=cfg["retrieval"]["query_max_length"], device=self.catalog.device)
         return config
 
-    def retrieve(self, variant, name):
+    def retrieve(self, variant, name, *, require_scores=False):
         existing = self.lookup(variant, name)
-        if existing:
+        if existing and (not require_scores or not (existing[0] / "import.json").is_file()):
             return existing
         output = self.catalog.directory(self.split, variant, name)
         config = self.retrieval_config(variant, name, output)
@@ -122,6 +128,8 @@ class ExperimentRuns:
             config = manifest["config"]
             if resolve_dense_query(config) != self.catalog.settings["variants"][variant]["en"]:
                 raise ValueError(f"Wrong first-stage query in {path}")
+        elif existing and (existing[0] / "import.json").is_file():
+            path, manifest = self.retrieve(variant, name, require_scores=True)
         elif existing:
             raise ValueError(f"No candidate scores in {existing[0]}; use a new --tag to rebuild candidates")
         else:

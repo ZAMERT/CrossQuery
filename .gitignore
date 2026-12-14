@@ -15,10 +15,9 @@ data/
 indexes/
 models/
 cache/
-runs/
 logs/
 outputs/
 **/**.sbatch
-
+runs/
 
 # Keep reviewed tables and figures under reports/ for version control.

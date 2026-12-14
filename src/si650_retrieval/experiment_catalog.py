@@ -14,6 +14,21 @@ def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
+def same_index(expected, actual):
+    if expected == actual:
+        return True
+    if expected.get("backend") != "pyserini" or actual.get("backend") != "pyserini":
+        return False
+    if {k: v for k, v in expected.items() if k != "artifacts"} != {
+            k: v for k, v in actual.items() if k != "artifacts"}:
+        return False
+    # Lucene rebuilds can assign different segment IDs to the same indexed collection.
+    expected_files, actual_files = expected.get("artifacts", {}), actual.get("artifacts", {})
+    collections = [f"{forum}_collection/docs.jsonl" for forum in expected.get("forums", [])]
+    return bool(collections) and all(expected_files.get(path) and expected_files[path] == actual_files.get(path)
+                                     for path in collections)
+
+
 class ExperimentCatalog:
     def __init__(self, path, index, tag=None, device=None):
         self.settings = read_json(path)
@@ -54,6 +69,9 @@ class ExperimentCatalog:
 
     def directory(self, split, variant, system):
         return self.output / split / variant / system
+
+    def imported_directory(self, split, variant, system):
+        return self.output / "imported" / split / variant / system
 
     def legacy_paths(self, split, variant, system):
         if self.tag or self.index != "bge-m3-2048":
@@ -107,10 +125,16 @@ class ExperimentCatalog:
     def result(self, split, variant, system):
         path = self.directory(split, variant, system)
         if self.complete(path):
+            if any(old.is_symlink() and old.resolve() == path.resolve()
+                   for old in self.legacy_paths(split, variant, system)):
+                return "saved", path
             return "complete", path
         historical = self.historical(split, variant, system)
         if historical:
             return "saved", historical
+        imported = self.imported_directory(split, variant, system)
+        if self.complete(imported) and (imported / "import.json").is_file():
+            return "imported", imported
         checkpoint = self.legacy_checkpoint(split, variant, system)
         if checkpoint:
             return "resumable", checkpoint
@@ -135,16 +159,22 @@ class ExperimentCatalog:
         return f"{spec['method'].upper()}, {spec['query']} query"
 
     def table(self, splits, jobs, link_from=None):
-        lines = ["| Split | Variant | System | Status | nDCG@10 | MRR@10 | Recall@100 | Location |",
+        lines = ["| Split | Variant | System | Status | nDCG@10 | MRR@10 | Recall@100 | Result files |",
                  "|---|---|---|---|---:|---:|---:|---|"]
         for split in splits:
             for variant, system in jobs:
                 state, path = self.result(split, variant, system)
-                values = read_json(path / "metrics.json")["macro"] if state in ("complete", "saved") else {}
+                complete = state in ("complete", "saved", "imported")
+                metrics = path / "metrics.json"
+                values = read_json(metrics)["macro"] if complete else {}
                 scores = " | ".join(f"{values[key]:.4f}" if key in values else "—" for key in METRICS)
-                location = f"`{self.display(path)}`"
-                if link_from and state in ("complete", "saved"):
-                    location = f"[{self.display(path)}]({relpath(path / 'metrics.json', link_from)})"
+                location = f"`{self.display(metrics)}`" if complete else "—"
+                if link_from and complete:
+                    links = [f"[{self.display(metrics)}]({relpath(metrics, link_from)})"]
+                    for name in ("per_query.jsonl", "manifest.json"):
+                        if (file := path / name).is_file():
+                            links.append(f"[{name}]({relpath(file, link_from)})")
+                    location = " · ".join(links)
                 lines.append(f"| {split} | {variant} | {system} | {state} | {scores} | {location} |")
         return "\n".join(lines)
 
@@ -152,11 +182,15 @@ class ExperimentCatalog:
         self.output.mkdir(parents=True, exist_ok=True)
         path = self.output / "summary.md"
         text = f"# {self.settings['name']} · {self.index} experiment results\n\n"
+        text += "Result links are relative to this report. Use `experiment plan` to see planned output directories.\n\n"
         text += self.table(self.settings["splits"], self.select(None, None), link_from=self.output)
-        text += "\n\n## Archived analyses\n\n"
+        archived = []
         for title, entry in self.settings.get("history", {}).items():
-            text += f"- [{title}]({relpath(self.root / entry, self.output)})\n"
+            if (historical_path := self.root / entry).exists():
+                archived.append(f"- [{title}]({relpath(historical_path, self.output)})")
+        if archived:
+            text += "\n\n## Archived analyses\n\n" + "\n".join(archived)
         with NamedTemporaryFile(mode="w", encoding="utf-8", dir=self.output, delete=False) as stream:
-            stream.write(text)
+            stream.write(text + "\n")
         Path(stream.name).replace(path)
         return path
