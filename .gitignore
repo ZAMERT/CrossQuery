@@ -22,3 +22,10 @@ runs/
 docs/full_mixed_test_**
 
 # Keep reviewed tables and figures under reports/ for version control.
+
+# Generated package metadata
+*.egg-info/
+
+# Translation caches
+data/translation_cache/
+data/translation_cache_v3/
