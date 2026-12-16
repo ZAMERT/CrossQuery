@@ -91,5 +91,5 @@ runs/experiments/v3/<index>/
 |---|---|
 | 当前实验参数和新系统 | `configs/experiments/v3.json` |
 | 当前结果和运行状态 | `experiment status` 或 `runs/experiments/v3/<index>/summary.md` |
-| 早期 dev、P2 和旧交接所用的配置 | `configs/dev/`、`configs/p2/`、`configs/test/`、`runs/repro-v3/configs/` |
+| 早期 dev、P2 和旧交接所用的配置 | `configs/p2/`、`configs/test/`、`runs/repro-v3/configs/` |
 | 历史结果、模型分数和翻译分析 | 统一总表中的历史链接。原始实验主要放在 `runs/repro-v3/` |

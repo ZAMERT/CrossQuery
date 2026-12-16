@@ -29,3 +29,4 @@ docs/full_mixed_test_**
 # Translation caches
 data/translation_cache/
 data/translation_cache_v3/
+runs/repro-v3/p1/preliminary/
