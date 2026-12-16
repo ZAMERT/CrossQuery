@@ -269,7 +269,7 @@ python scripts/translate_queries.py --stage back --split test \
 
 ### Running Experiments
 
-All systems are defined in `configs/experiments/v3.json` and run through one entry point. See the [experiment guide](docs/experiments.md) for details.
+All systems are defined in `configs/experiments/v3.json` and run through one entry point.
 
 ```bash
 python -m si650_retrieval experiment list                      # list systems and parameters
