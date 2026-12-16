@@ -90,6 +90,139 @@ We tested the main comparisons with paired randomization tests (20,000 sign flip
 
 Mean latency per query on one laptop GPU, including about 2 s of live LLM translation: Fast 2.6 s, Balanced 3.2 s, Quality 4.9 s.
 
+## Interactive Search
+
+CrossQuery supports interactive Chinese-to-English technical question
+retrieval with three presets: Fast, Balanced, and Quality.
+
+### Prerequisites
+
+Complete the environment setup, data preparation, and dense index
+construction described in the Reproducing the Experiments section below.
+
+Install the translation dependency:
+
+```bash
+python -m pip install -e '.[translation]'
+```
+
+Install [Ollama](https://ollama.com/) and download the translation model:
+
+```bash
+ollama pull gemma3:12b
+```
+
+Make sure the Ollama server is running:
+
+```bash
+ollama serve
+```
+
+### Start Interactive Search
+
+In another terminal, run:
+
+```bash
+python -m si650_retrieval search --preset fast --device cuda
+```
+
+Enter a Chinese technical question at the prompt. For example:
+
+```text
+Query > 怎么用 grep 搜索多个文件？
+```
+
+The system translates the query into English, retrieves candidate
+documents using BGE-M3, and reranks them using a multilingual
+cross-encoder.
+
+The output includes:
+
+- Translated English query
+- Ranked English Stack Exchange posts
+- Document titles and text snippets
+- Source URLs
+- Dense retrieval scores
+- End-to-end query latency
+
+The models and index are loaded once per session. Users can enter
+multiple queries without restarting the system.
+
+Type `exit` or `quit` to end the session.
+
+### Single-Query Search
+
+To search without starting an interactive session:
+
+```bash
+python -m si650_retrieval search \
+    --preset quality \
+    --forum unix \
+    --query "怎么用 grep 搜索多个文件？" \
+    --top-k 10 \
+    --device cuda
+```
+
+### Search Presets
+
+| Preset | Reranking Depth | Dense Weight | Chinese CE Weight | English CE Weight |
+|---|---:|---:|---:|---:|
+| Fast | 20 | 0.40 | 0.60 | 0 |
+| Balanced | 20 | 0.30 | 0.45 | 0.25 |
+| Quality | 50 | 0.40 | 0.45 | 0.15 |
+
+- **Fast:** Lower computational cost using Chinese-query reranking.
+- **Balanced:** Incorporates both Chinese and English relevance signals.
+- **Quality:** Reranks more candidates with bilingual relevance signals.
+
+### Command-Line Options
+
+| Option | Description | Default |
+|---|---|---|
+| `--preset` | `fast`, `balanced`, or `quality` | `fast` |
+| `--forum` | `all`, `android`, `programmers`, or `unix` | `all` |
+| `--query` | Run a single query instead of an interactive session | None |
+| `--top-k` | Number of returned documents | `10` |
+| `--device` | `cpu` or `cuda` | Automatic |
+| `--index` | Custom dense index path | Automatic |
+| `--catalog` | Experiment configuration file | `configs/experiments/v3.json` |
+| `--translation-model` | Translation model name | `gemma3:12b` |
+| `--base-url` | OpenAI-compatible API endpoint | `http://localhost:11434/v1` |
+| `--api-key-env` | Environment variable containing the API key | `BACK_API_KEY` |
+
+### Translation Backend
+
+By default, CrossQuery uses Gemma3 through a local Ollama instance,
+consistent with the Chinese-to-English translation stage in our
+experiments. No external API key is required.
+
+The system also supports other OpenAI-compatible translation endpoints.
+For example, users with limited GPU memory can use a smaller local
+translation model:
+
+```bash
+ollama pull gemma3:4b
+
+python -m si650_retrieval search \
+    --preset fast \
+    --translation-model gemma3:4b \
+    --device cuda
+```
+
+Using a different translation model may affect retrieval effectiveness
+and latency.
+
+### Notes
+
+- Interactive search does not require the forward translation stage
+  used to construct our benchmark.
+- Unlike benchmark evaluation, which searches within the query's known
+  forum, interactive search can retrieve documents across all three
+  forums.
+- Displayed dense scores are first-stage retrieval scores. The final
+  document order is determined by reranking and score fusion.
+- CPU execution is supported but may be considerably slower.
+
 ## Reproducing the Experiments
 
 ### Setup

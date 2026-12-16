@@ -15,6 +15,7 @@ dense = ["sentence-transformers>=3,<6", "faiss-cpu>=1.8,<2"]
 lucene = ["pyserini>=0.44,<2"]
 eval = ["ir-measures>=0.3,<0.5"]
 dev = ["pytest>=8,<9"]
+translation = ["openai>=1.0,<3"]
 
 [project.scripts]
 si650 = "si650_retrieval.cli:main"

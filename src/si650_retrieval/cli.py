@@ -98,6 +98,23 @@ def main():
             command.add_argument("--write-report", action="store_true")
         if action == "import":
             command.add_argument("--source", type=Path, required=True, help="Extracted result directory")
+    search = sub.add_parser("search", help="Interactive Chinese-to-English technical search")
+
+    search.add_argument("--preset", choices=("fast", "balanced", "quality"), default="fast")
+
+    search.add_argument("--forum", choices=("all", *FORUMS), default="all")
+
+    search.add_argument("--query")
+    search.add_argument("--top-k", type=int, default=10)
+    search.add_argument("--device", choices=("cpu", "cuda"))
+    search.add_argument("--catalog", type=Path, default=DEFAULT_CATALOG)
+    search.add_argument("--index", type=Path)
+
+    search.add_argument("--translation-model", default="gemma3:12b")
+
+    search.add_argument("--base-url", default="http://localhost:11434/v1")
+
+    search.add_argument("--api-key-env", default="BACK_API_KEY")
     args = parser.parse_args()
     try:
         if args.command == "export":
@@ -110,6 +127,10 @@ def main():
                                  args.device, args.max_length, args.batch_size)
         elif args.command == "run":
             result = execute(args.config, args.allow_test)
+        elif args.command == "search":
+            from .interactive import interactive_command
+
+            result = interactive_command(args)
         else:
             result = experiment_command(args)
         if result is not None:
